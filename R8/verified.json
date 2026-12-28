@@ -1,0 +1,249 @@
+{
+ "server_utc": "2026-12-28T08:25:07Z",
+ "receipt": "e285a4fb8e8a5c97c68a4fc0930e0001523726e55e1622a3a8446af0da319913",
+ "jobs": {
+  "BankB": {
+   "n": 96,
+   "sha": "1f194e2f220751949f8982942a9cd152d48af9fd94f4fdd575e382343f9566bd"
+  },
+  "BankE": {
+   "n": 96,
+   "sha": "9280b48f94686399b432d2bd47ee7a194b4322ed6f8b5586bedae98731e63f99"
+  },
+  "BankM": {
+   "n": 96,
+   "sha": "54310fcc7f26f9e997295f4596567cd91107c42be04d61369932a10718d04840"
+  },
+  "BankN": {
+   "n": 96,
+   "sha": "83b9ab0405051ef01576aa388e549837ee35f2ced9a992dad26ac96e88b36094"
+  },
+  "CarryB": {
+   "n": 96,
+   "sha": "eb4f10a3d2af3f41a18216d4c3f1d2a8ad07ac3b87ee49ffa06e22fffb16bf7b"
+  },
+  "CarryE": {
+   "n": 96,
+   "sha": "f59370b4ef2ecd7a6bf292f1923db63c49b2afbb55070a765f86fbfd58507171"
+  },
+  "CarryM": {
+   "n": 96,
+   "sha": "638233ef10282d747eba5b5d735748c4de4dbab2e7801f4f29d89b1a14165a48"
+  },
+  "CarryN": {
+   "n": 96,
+   "sha": "32ab3616b0d418c539093a878b0f8aab6825cefd82b6456dbcfbfe27f9f6c64e"
+  },
+  "DevB": {
+   "n": 96,
+   "sha": "880e8d35f62dbdf752cf9b74eb793fb1a280053557b1c89de378e85273aae2ce"
+  },
+  "DevE": {
+   "n": 96,
+   "sha": "06c5fe577a683cc875d85610ef34631f15627786741d74dbdd3791762a068057"
+  },
+  "DevM": {
+   "n": 96,
+   "sha": "5c7e0e56443a1c22f7f91d012fb0570dbf473dd0fca63597d7cb10b5c94429eb"
+  },
+  "DevN": {
+   "n": 96,
+   "sha": "3e02bec00524db13aa8bfa1125d176c25818b885d94d8a188ef85d35c01afbc0"
+  },
+  "DriftB": {
+   "n": 96,
+   "sha": "d09c48c900b13d422a80635a17d1ae4420d25caa3c0bf6b2c716f0059e569c59"
+  },
+  "DriftN": {
+   "n": 96,
+   "sha": "b351749eb0d0a63f425e2d1f1cf7e976146e62e22cc75ce6f37beaa3a84232ac"
+  },
+  "ExtraB": {
+   "n": 64,
+   "sha": "768781490109d4341236cb8ca8b29156c307bb9b1c6e14a0cde34133f5b48bd0"
+  },
+  "ExtraE": {
+   "n": 64,
+   "sha": "3b619401a107919329bd814170aaa05c468a53173ebbb8be0ec01840fac88a96"
+  },
+  "ExtraM": {
+   "n": 64,
+   "sha": "3d09f9c90c8ece47abe89c5ac27a649e84b268f4ec1d267e85fa3a6afbcee810"
+  },
+  "ExtraN": {
+   "n": 64,
+   "sha": "f512e1591497a149a65c714c5a0944655c2dcb4ab4be0116407d0f744438edd4"
+  },
+  "KVBench": {
+   "n": 24,
+   "sha": "1fbee7c7a532177f26e33980987ef7a83795e742acba5a990ee0028351429cf0"
+  },
+  "LowB": {
+   "n": 96,
+   "sha": "f0a285eb9e5002b91120c51f79236ab830703d905dfd19ec5b3b78cd435beb6c"
+  },
+  "LowE": {
+   "n": 96,
+   "sha": "d11aba28087677b573529a7c16d4ca8d45767629b78ef3d5365e12abc8e632d6"
+  },
+  "LowM": {
+   "n": 96,
+   "sha": "5551e661f864bb51744c22c132ca3be076d92b065e5f8ae78ac7b890d48df309"
+  },
+  "LowN": {
+   "n": 96,
+   "sha": "c3c9773ac552163a3216dad3f382e1c67b64d267cc052d1869c7beafa035a25d"
+  },
+  "NatB": {
+   "n": 64,
+   "sha": "b9c43e2073fb1243df75c5a8ad99255650dfa1a426d557d6924df466b0ac6399"
+  },
+  "NatE": {
+   "n": 64,
+   "sha": "893a6b402bba4ff4e3083209e6e9f2aec12f782ad6c4b3eb567000f15de6f6d6"
+  },
+  "NatM": {
+   "n": 64,
+   "sha": "1e9e05749359e94dca4d7e9727d1bd6b440f88f8881cceaf0331bafdea63d270"
+  },
+  "NatN": {
+   "n": 64,
+   "sha": "b16d0ce95ab6b7ccf57faaba02ae305777520eff836d7788691b92c03eccce9e"
+  },
+  "ObjectB": {
+   "n": 96,
+   "sha": "e5180a4a32f688e4607ad2729e6ec72c60bec023861212b68876626765003060"
+  },
+  "ObjectN": {
+   "n": 96,
+   "sha": "18879bfb57563bef645d80bef8b46d13ee6dbb68367fd7d47509239ece992a32"
+  },
+  "PJBuildB": {
+   "n": 24,
+   "sha": "3784703594450d1ff62e5be9b28a2e5b687d9e34b21fe6d2ce3d1a1475aaddf2"
+  },
+  "PJReadB": {
+   "n": 24,
+   "sha": "9078d25b6b22e31967a099a77cd4c1fb1635003849b610461dfd67a99f07b7fb"
+  },
+  "PairB": {
+   "n": 96,
+   "sha": "8ebb5fd3213ed5d68a2617e85e789a163bba6828d1ea55e3b7142723acbb1b7b"
+  },
+  "PairE": {
+   "n": 96,
+   "sha": "24fba6e3eaaff4e793a8c245b2c283c325c5f6db3ede55b7dd32b9838dab5af9"
+  },
+  "PairM": {
+   "n": 96,
+   "sha": "dccedb129b612dbef6cf53c5f173b64eb596b81f950cdd829d61b3778214195d"
+  },
+  "PairN": {
+   "n": 96,
+   "sha": "cb261329f75fe212f5f5502568d946e0066ce4cfa7221284f6ae2ffbca4b2be1"
+  },
+  "PathB": {
+   "n": 96,
+   "sha": "b12aac4379d0157ad8994dc29eb4d511f108af32c72eaf7457f30ab1a45b9bd2"
+  },
+  "PathE": {
+   "n": 96,
+   "sha": "a4076bd60cf2b0b40fc99b199cbeefca1df998ed50cb04a547bf2a7f111f9a7d"
+  },
+  "PathM": {
+   "n": 96,
+   "sha": "71f656302f7b820d87a973be57a93015a0451994f3cba04b40d7b59685d3da81"
+  },
+  "PathN": {
+   "n": 96,
+   "sha": "a1c34522670fea4da3b13935d28eb85b09f7502c3cfc4a7c969b705dd4cfbfd7"
+  },
+  "SceneB": {
+   "n": 96,
+   "sha": "42640dc23f1f56c0ce3762d765654ef6131f9e776508bd23c52c8144e9953e17"
+  },
+  "SceneN": {
+   "n": 96,
+   "sha": "732caeae0bf835715ef364b7386595c6b236dd94899ba095525ff87842e5d32a"
+  },
+  "TalkB": {
+   "n": 96,
+   "sha": "2604c58ee98706316e07fbae1a79e449d76b7e8abeae253cc39dd03b9dc7aa9d"
+  },
+  "TalkE": {
+   "n": 96,
+   "sha": "dd331c1c80fed4443a54e15cd707e67887fd5b94d12e716e6681acf62996ce6d"
+  },
+  "TalkM": {
+   "n": 96,
+   "sha": "055d146a8c334aff665c2737250cd7a38a632f6e382890f3da6e68b71efa4118"
+  },
+  "TalkN": {
+   "n": 96,
+   "sha": "01a383cd43cc6d082b98bbc5df74b4925423d69d10a905c28d9b05dfe4249402"
+  },
+  "ThreeB": {
+   "n": 66,
+   "sha": "c67d44c90b536bfb37e014190384142bd00aa82bcf8861c284231bbec7eee2b2"
+  },
+  "ThreeE": {
+   "n": 66,
+   "sha": "8ec105681196a5001483c418c7a3a7416968b9531a6ee021428da180e09e6bfd"
+  },
+  "ThreeM": {
+   "n": 66,
+   "sha": "c1ca09cd17c8b89b5404334786326ef7c11de9beafec778708c36cef823ac4af"
+  },
+  "ThreeN": {
+   "n": 66,
+   "sha": "791338515838c7706c14a24ddb139ec7fa3c6dd2febfa0417f0dddd429bf4150"
+  },
+  "TinyRead": {
+   "n": 24,
+   "sha": "089ab1e3da6d5f979379a43224534e638a68c46875f74c4630eb1dc1a3d435b5"
+  },
+  "TinyWrite": {
+   "n": 24,
+   "sha": "9f1201f66bba65c863ab8b7287606f3ad6468e2e9fa9aeecc2f8dc16cbd966b8"
+  },
+  "VizB": {
+   "n": 64,
+   "sha": "398654a3805884b2f6bd74d27b36f8b048ba036f77b7eed42a1617f25045e2ce"
+  },
+  "VizN": {
+   "n": 64,
+   "sha": "a2fb3aff9bb0f7181c5eb06b1e9c761850b2685523bd4d05019eec6e5b055046"
+  }
+ },
+ "pending": [],
+ "banks": {
+  "N": {
+   "files": 1440,
+   "unique_digests": 1344,
+   "bytes": 4153155840
+  },
+  "M": {
+   "files": 1440,
+   "unique_digests": 1344,
+   "bytes": 4153184640
+  },
+  "B": {
+   "files": 1440,
+   "unique_digests": 1440,
+   "bytes": 1861521444
+  },
+  "E": {
+   "files": 1440,
+   "unique_digests": 1440,
+   "bytes": 5791460416
+  }
+ },
+ "deps": {
+  "R7/CHECKSUMS.sha256": "4a2aa1554717029677d4f62f86502756c0a705a56c26c86b61d3d2ae21aade42",
+  "R6/CHECKSUMS.sha256": "47f6f906e5ec6f821c14f894ad24c8217540ef42c991ccee736c24a2471cba8b",
+  "R6/score.py": "5b935c5632a3d29613bed6245cd18608c145da2cc9cef541f996e194fc7f40b4",
+  "R6/Doc_test/score_r6doc.py": "bc8ba091f9c1879c1c00430fec852f41c4a1747aa896214cb0cacc77b8146ae6",
+  "机制测量论文写作与审稿资料包_20261228/SOURCE_MANIFEST.json": "5157019a0a92fe14267a0e76fb14a78c73692c790471daaa257a896037d02106"
+ },
+ "interim_prefixes": 30
+}

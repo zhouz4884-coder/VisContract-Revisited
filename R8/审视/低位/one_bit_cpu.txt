@@ -1,0 +1,10 @@
+cov max error 3.0531133177191805e-16 coherent risk 0.3628951294730153 reader-diagonal risk 0.8810284029541166
+mean-absolute sign limit vs stored max err 0 1.3969838619232178e-08
+K bits 1 V bits 3 k0 [1.0, 0.0] attention logits [-10.0, 10.0] KL 19.999999835107705 Fisher 1.6489230135060873e-06 top changed True
+K bits 2 V bits 2 k0 [0.984375, 0.53125] attention logits [11.40625, -11.40625] KL 1.5972884684921716e-16 Fisher 6.189083175208029e-24 top changed False
+mean-absolute sign limit vs stored max err 1 1.3969838619232178e-08
+K bits 3 V bits 1 k0 [0.91015625, 0.62890625] attention logits [16.0546875, -16.0546875] KL 1.6993324865515507e-16 Fisher 7.005132054035637e-24 top changed False
+K bits 4 V bits 4 k0 [0.98828125, 0.5234375] attention logits [11.0546875, -11.0546875] KL 1.4931883125162687e-16 Fisher 5.4086486532102024e-24 top changed False
+K bits 5 V bits 5 k0 [1.0, 0.49609375] attention logits [9.84375, -9.84375] KL 1.5970630102236636e-16 Fisher 9.426914157620721e-25 top changed False
+26 direct attention vs frozen costs 3.952201794277244e-06 BF16 difference vector rel-L2 0.0016578351909672443
+PASS synthetic checks

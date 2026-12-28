@@ -1,0 +1,873 @@
+{
+ "B": {
+  "checked_native": 8,
+  "native_miss": [],
+  "teacher_miss": [
+   40,
+   67
+  ],
+  "suffix33": 9,
+  "teacher33": 11,
+  "n_teacher_cal": 46,
+  "same_R7_joint_outputs": 94,
+  "same_R7_joint_scores": 95,
+  "fit_vs_R7_joint": {
+   "n": 96,
+   "mean": -5.964128549146931,
+   "lo": -11.310919479060564,
+   "hi": -1.386822366257107,
+   "positive": 4,
+   "negative": 9
+  },
+  "score": {
+   "full": 90.53343362281782,
+   "joint": 75.01430138148889,
+   "fit": 68.98704151921065,
+   "temp": 74.77755895724646,
+   "mean": 74.70680148759193,
+   "writer": 70.36044531448944,
+   "negative": 72.46304476773226,
+   "last": 75.46630962991257,
+   "oracle_q": 87.33849126771922,
+   "oracle_m": 85.59761712450131,
+   "joint_fp": 75.01430138148889
+  },
+  "deltas": {
+   "fit-joint": {
+    "full": {
+     "n": 96,
+     "mean": -6.027259862278245,
+     "lo": -11.371527777777777,
+     "hi": -1.4643768965919686,
+     "positive": 3,
+     "negative": 9
+    },
+    "sensitivity": {
+     "n": 73,
+     "mean": -6.106490541422048,
+     "lo": -11.712451076320939,
+     "hi": -1.4954337899543377,
+     "positive": 1,
+     "negative": 7
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.0006475090623531873,
+     "lo": -0.14389747158169822,
+     "hi": 0.10132985565212412,
+     "positive": 58,
+     "negative": 34
+    },
+    "positive_part": 0.8483601774042953,
+    "negative_part": -6.875620039682539,
+    "evaluation_loo_range": [
+     -6.7098997493734345,
+     -5.038073123986437
+    ]
+   },
+   "negative-joint": {
+    "full": {
+     "n": 96,
+     "mean": -2.551256613756614,
+     "lo": -5.725859788359789,
+     "hi": -0.10416666666666667,
+     "positive": 0,
+     "negative": 4
+    },
+    "sensitivity": {
+     "n": 73,
+     "mean": -3.355077190693629,
+     "lo": -7.479886931941726,
+     "hi": -0.136986301369863,
+     "positive": 0,
+     "negative": 4
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": 0.05699645941092594,
+     "lo": -0.03882310660094203,
+     "hi": 0.16811299862757864,
+     "positive": 44,
+     "negative": 47
+    },
+    "positive_part": 0.0,
+    "negative_part": -2.551256613756614,
+    "evaluation_loo_range": [
+     -2.5781119465329994,
+     -1.525480367585631
+    ]
+   },
+   "mean-joint": {
+    "full": {
+     "n": 96,
+     "mean": -0.3074998938969524,
+     "lo": -3.1261273448773443,
+     "hi": 2.0931478652066886,
+     "positive": 3,
+     "negative": 3
+    },
+    "sensitivity": {
+     "n": 73,
+     "mean": -1.4855008005692933,
+     "lo": -4.586965545869655,
+     "hi": 0.33801814623732507,
+     "positive": 1,
+     "negative": 3
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.04656719237819829,
+     "lo": -0.09232141068375511,
+     "hi": -0.01122757194611582,
+     "positive": 39,
+     "negative": 47
+    },
+    "positive_part": 0.9709091970121383,
+    "negative_part": -1.2784090909090906,
+    "evaluation_loo_range": [
+     -1.0537707906128955,
+     0.741894844062027
+    ]
+   },
+   "temp-joint": {
+    "full": {
+     "n": 96,
+     "mean": -0.236742424242424,
+     "lo": -3.2986111111111107,
+     "hi": 2.8882575757575757,
+     "positive": 1,
+     "negative": 3
+    },
+    "sensitivity": {
+     "n": 73,
+     "mean": -1.6811955168119548,
+     "lo": -4.73225404732254,
+     "hi": 0.0,
+     "positive": 0,
+     "negative": 3
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.001799600624796877,
+     "lo": -0.014207930410008666,
+     "hi": 0.010287019730515356,
+     "positive": 64,
+     "negative": 28
+    },
+    "positive_part": 1.0416666666666667,
+    "negative_part": -1.2784090909090906,
+    "evaluation_loo_range": [
+     -1.2918660287081338,
+     0.8133971291866031
+    ]
+   },
+   "writer-joint": {
+    "full": {
+     "n": 96,
+     "mean": -4.65385606699945,
+     "lo": -9.556641349782435,
+     "hi": -0.5094098269649739,
+     "positive": 2,
+     "negative": 6
+    },
+    "sensitivity": {
+     "n": 73,
+     "mean": -5.556078244434409,
+     "lo": -11.132854968471408,
+     "hi": -1.053740779768177,
+     "positive": 1,
+     "negative": 5
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": 0.024559126623844185,
+     "lo": -0.05554535262265223,
+     "hi": 0.09061831342858313,
+     "positive": 48,
+     "negative": 42
+    },
+    "positive_part": 0.8531297134238311,
+    "negative_part": -5.506985780423281,
+    "evaluation_loo_range": [
+     -5.322039072039072,
+     -3.650212446652075
+    ]
+   },
+   "oracle_q-joint": {
+    "full": {
+     "n": 96,
+     "mean": 12.324189886230329,
+     "lo": 5.182674494197932,
+     "hi": 20.037148659908315,
+     "positive": 20,
+     "negative": 3
+    },
+    "sensitivity": {
+     "n": 73,
+     "mean": 12.043844663707679,
+     "lo": 4.3854442741429045,
+     "hi": 20.482304510557935,
+     "positive": 14,
+     "negative": 2
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.7400460972907691,
+     "lo": -1.0984782009182847,
+     "hi": -0.42828152036060535,
+     "positive": 10,
+     "negative": 84
+    },
+    "positive_part": 14.622470309510751,
+    "negative_part": -2.2982804232804237,
+    "evaluation_loo_range": [
+     11.401286621874858,
+     13.506549779769596
+    ]
+   },
+   "oracle_m-joint_fp": {
+    "full": {
+     "n": 96,
+     "mean": 10.583315743012434,
+     "lo": 3.9977211990079633,
+     "hi": 17.695354962473534,
+     "positive": 20,
+     "negative": 2
+    },
+    "sensitivity": {
+     "n": 73,
+     "mean": 9.79157638404214,
+     "lo": 3.0577174917928343,
+     "hi": 17.40273938390377,
+     "positive": 13,
+     "negative": 1
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.7110476107973542,
+     "lo": -1.0659929140907212,
+     "hi": -0.4030361857101595,
+     "positive": 14,
+     "negative": 77
+    },
+    "positive_part": 12.435167594864284,
+    "negative_part": -1.8518518518518519,
+    "evaluation_loo_range": [
+     9.642087487675724,
+     11.74735064557046
+    ]
+   },
+   "joint_fp-joint": {
+    "full": {
+     "n": 96,
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "positive": 0,
+     "negative": 0
+    },
+    "sensitivity": {
+     "n": 73,
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "positive": 0,
+     "negative": 0
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.003903670194045679,
+     "lo": -0.008223622312224003,
+     "hi": 0.00018084073726506124,
+     "positive": 32,
+     "negative": 45
+    }
+   }
+  },
+  "metric_delta": {
+   "q_mse": {
+    "n": 96,
+    "mean": 0.004001473700433659,
+    "lo": 0.0020182804542855596,
+    "hi": 0.005869173248841737,
+    "positive": 72,
+    "negative": 24
+   },
+   "score_mse": {
+    "n": 96,
+    "mean": 0.04613908447014789,
+    "lo": 0.025799108634237202,
+    "hi": 0.0678298578337611,
+    "positive": 76,
+    "negative": 20
+   },
+   "visual_kl": {
+    "n": 96,
+    "mean": 0.019103511003777385,
+    "lo": 0.006350524342439406,
+    "hi": 0.032491032211595064,
+    "positive": 72,
+    "negative": 24
+   },
+   "m_mse": {
+    "n": 96,
+    "mean": 0.0029209855968171422,
+    "lo": 0.0011471602046913176,
+    "hi": 0.0049619502476222505,
+    "positive": 72,
+    "negative": 24
+   },
+   "alpha_mae": {
+    "n": 96,
+    "mean": 0.0016161924286279827,
+    "lo": -1.1667813426660121e-06,
+    "hi": 0.0032202172701848524,
+    "positive": 54,
+    "negative": 42
+   }
+  },
+  "first_reader": {
+   "layer": 14,
+   "mse": {
+    "joint": 0.184989303854915,
+    "fit": 0.1992377229811003,
+    "temp": 0.1831451949935096,
+    "mean": 0.1776553507661447,
+    "writer": 0.19741871929727495,
+    "negative": 0.2508037795778364,
+    "last": 0.17789398622699082
+   },
+   "slope": {
+    "n": 96,
+    "mean": -0.025783028298368055,
+    "lo": -0.03443019775440916,
+    "hi": -0.016603800588927693,
+    "positive": 18,
+    "negative": 78
+   },
+   "curvature": {
+    "n": 96,
+    "mean": 0.040031447424553335,
+    "lo": 0.0368023055033215,
+    "hi": 0.04339359720033826,
+    "positive": 96,
+    "negative": 0
+   },
+   "mse_fit_minus_joint": {
+    "n": 96,
+    "mean": 0.014248419126185278,
+    "lo": 0.004540221551239181,
+    "hi": 0.024832607951248066,
+    "positive": 56,
+    "negative": 40
+   },
+   "slope_surrogate_cosine": 0.14980626421132526,
+   "stationary": 0.3220346747011951,
+   "mse_stationary": 0.18083778928947666,
+   "fractional_reduction": 0.022441916796953395,
+   "fractional_reduction_per_item": 0.06758381205302043
+  },
+  "strict_zero": 12,
+  "fit_to_full": 0,
+  "oracle_m_to_full": 8,
+  "losses_with_worse_kl": 9,
+  "full_and_joint_perfect_then_harmed": 5,
+  "switch_ceiling": {
+   "rank8": {
+    "options": [
+     "joint",
+     "fit"
+    ],
+    "gain": 0.8483601774042953,
+    "improved": 3,
+    "exact_rescues_from_zero": 0
+   },
+   "simple": {
+    "options": [
+     "joint",
+     "mean",
+     "temp"
+    ],
+    "gain": 2.012575863678805,
+    "improved": 4,
+    "exact_rescues_from_zero": 1
+   },
+   "all_key_changes": {
+    "options": [
+     "joint",
+     "fit",
+     "negative",
+     "temp",
+     "writer",
+     "mean"
+    ],
+    "gain": 2.25296047906342,
+    "improved": 5,
+    "exact_rescues_from_zero": 1
+   },
+   "last_only": {
+    "options": [
+     "joint",
+     "last"
+    ],
+    "gain": 1.8889971854126266,
+    "improved": 4,
+    "exact_rescues_from_zero": 0
+   },
+   "all_plus_last": {
+    "options": [
+     "joint",
+     "fit",
+     "negative",
+     "temp",
+     "writer",
+     "mean",
+     "last"
+    ],
+    "gain": 3.2406836933491348,
+    "improved": 7,
+    "exact_rescues_from_zero": 1
+   }
+  },
+  "teacher_kl_effect": {
+   "sum": 0.062160869985905975,
+   "largest_two_sum": 6.255382318049669,
+   "without_two_largest_mean": -0.06588533455386983
+  }
+ },
+ "N": {
+  "checked_native": 8,
+  "native_miss": [
+   36
+  ],
+  "teacher_miss": [],
+  "suffix33": 13,
+  "teacher33": 3,
+  "n_teacher_cal": 47,
+  "same_R7_joint_outputs": 95,
+  "same_R7_joint_scores": 95,
+  "fit_vs_R7_joint": {
+   "n": 96,
+   "mean": 0.3063725490196081,
+   "lo": -2.818627450980392,
+   "hi": 3.431372549019608,
+   "positive": 2,
+   "negative": 1
+  },
+  "score": {
+   "full": 84.30103291316527,
+   "joint": 79.37947645097746,
+   "fit": 80.72751566666373,
+   "temp": 79.37947645097746,
+   "mean": 79.68584899999706,
+   "writer": 79.37947645097746,
+   "negative": 79.27757427706442,
+   "last": 81.80387356893668,
+   "oracle_q": 85.8518615779645,
+   "oracle_m": 85.76505602240896,
+   "joint_fp": 79.37947645097746
+  },
+  "deltas": {
+   "fit-joint": {
+    "full": {
+     "n": 96,
+     "mean": 1.3480392156862748,
+     "lo": 0.0,
+     "hi": 3.737745098039216,
+     "positive": 2,
+     "negative": 0
+    },
+    "sensitivity": {
+     "n": 78,
+     "mean": 0.3770739064856713,
+     "lo": 0.0,
+     "hi": 1.131221719457014,
+     "positive": 1,
+     "negative": 0
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.008253526071620287,
+     "lo": -0.036886382175824496,
+     "hi": 0.014692647976783145,
+     "positive": 50,
+     "negative": 45
+    },
+    "positive_part": 1.3480392156862748,
+    "negative_part": 0.0,
+    "evaluation_loo_range": [
+     0.3095975232198145,
+     1.3622291021671828
+    ]
+   },
+   "negative-joint": {
+    "full": {
+     "n": 96,
+     "mean": -0.10190217391304346,
+     "lo": -3.993055555555555,
+     "hi": 3.528834541062802,
+     "positive": 3,
+     "negative": 2
+    },
+    "sensitivity": {
+     "n": 78,
+     "mean": -0.9615384615384616,
+     "lo": -5.5555555555555545,
+     "hi": 2.991452991452991,
+     "positive": 2,
+     "negative": 2
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": 0.017421865837805736,
+     "lo": -0.0038033861564884335,
+     "hi": 0.04405453435470522,
+     "positive": 53,
+     "negative": 39
+    },
+    "positive_part": 1.8946256038647344,
+    "negative_part": -1.9965277777777777,
+    "evaluation_loo_range": [
+     -1.1556064073226544,
+     0.9496567505720824
+    ]
+   },
+   "mean-joint": {
+    "full": {
+     "n": 96,
+     "mean": 0.3063725490196079,
+     "lo": 0.0,
+     "hi": 0.9191176470588238,
+     "positive": 1,
+     "negative": 0
+    },
+    "sensitivity": {
+     "n": 78,
+     "mean": 0.3770739064856713,
+     "lo": 0.0,
+     "hi": 1.131221719457014,
+     "positive": 1,
+     "negative": 0
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.006878374406248184,
+     "lo": -0.02451760205753431,
+     "hi": 0.007195676577132725,
+     "positive": 45,
+     "negative": 49
+    },
+    "positive_part": 0.3063725490196079,
+    "negative_part": 0.0,
+    "evaluation_loo_range": [
+     0.0,
+     0.3095975232198143
+    ]
+   },
+   "temp-joint": {
+    "full": {
+     "n": 96,
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "positive": 0,
+     "negative": 0
+    },
+    "sensitivity": {
+     "n": 78,
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "positive": 0,
+     "negative": 0
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.001702655587464712,
+     "lo": -0.006363614996529825,
+     "hi": 0.002354160397989494,
+     "positive": 63,
+     "negative": 30
+    },
+    "positive_part": 0.0,
+    "negative_part": 0.0,
+    "evaluation_loo_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "writer-joint": {
+    "full": {
+     "n": 96,
+     "mean": 0.0,
+     "lo": -3.125,
+     "hi": 3.125,
+     "positive": 1,
+     "negative": 1
+    },
+    "sensitivity": {
+     "n": 78,
+     "mean": -1.2820512820512822,
+     "lo": -3.8461538461538463,
+     "hi": 0.0,
+     "positive": 0,
+     "negative": 1
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.02922192975307386,
+     "lo": -0.07930432027643554,
+     "hi": 0.0069197139902145354,
+     "positive": 51,
+     "negative": 42
+    },
+    "positive_part": 1.0416666666666667,
+    "negative_part": -1.0416666666666667,
+    "evaluation_loo_range": [
+     -1.0526315789473684,
+     1.0526315789473684
+    ]
+   },
+   "oracle_q-joint": {
+    "full": {
+     "n": 96,
+     "mean": 6.472385126987054,
+     "lo": 2.420339158390629,
+     "hi": 11.213427377220482,
+     "positive": 11,
+     "negative": 1
+    },
+    "sensitivity": {
+     "n": 78,
+     "mean": 5.628154243772904,
+     "lo": 1.8969429263546913,
+     "hi": 10.277134193843121,
+     "positive": 9,
+     "negative": 0
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.26613484688546446,
+     "lo": -0.46658529297791285,
+     "hi": -0.10536131102744072,
+     "positive": 20,
+     "negative": 75
+    },
+    "positive_part": 6.65620865639882,
+    "negative_part": -0.1838235294117648,
+    "evaluation_loo_range": [
+     5.487883917797444,
+     6.7262740106767005
+    ]
+   },
+   "oracle_m-joint_fp": {
+    "full": {
+     "n": 96,
+     "mean": 6.3855795714314985,
+     "lo": 2.315855508870215,
+     "hi": 11.119612503439205,
+     "positive": 11,
+     "negative": 2
+    },
+    "sensitivity": {
+     "n": 78,
+     "mean": 5.521316636935298,
+     "lo": 1.7704517704517702,
+     "hi": 10.177263687405677,
+     "positive": 9,
+     "negative": 1
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.26049549812022565,
+     "lo": -0.4601539015965007,
+     "hi": -0.10070379598925172,
+     "positive": 15,
+     "negative": 78
+    },
+    "positive_part": 6.65620865639882,
+    "negative_part": -0.27062908496732047,
+    "evaluation_loo_range": [
+     5.40016461955183,
+     6.638554712431087
+    ]
+   },
+   "joint_fp-joint": {
+    "full": {
+     "n": 96,
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "positive": 0,
+     "negative": 0
+    },
+    "sensitivity": {
+     "n": 78,
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "positive": 0,
+     "negative": 0
+    },
+    "teacher_kl_change": {
+     "n": 96,
+     "mean": -0.0001314046824715026,
+     "lo": -0.00262394958407015,
+     "hi": 0.002464499448962157,
+     "positive": 45,
+     "negative": 46
+    }
+   }
+  },
+  "metric_delta": {
+   "q_mse": {
+    "n": 96,
+    "mean": 8.79256019996117e-05,
+    "lo": 2.2692349426102333e-05,
+    "hi": 0.00016573636978844464,
+    "positive": 61,
+    "negative": 35
+   },
+   "score_mse": {
+    "n": 96,
+    "mean": 0.01712902126989017,
+    "lo": 0.009552193877203132,
+    "hi": 0.024509638063641936,
+    "positive": 75,
+    "negative": 21
+   },
+   "visual_kl": {
+    "n": 96,
+    "mean": 0.0029518449801899903,
+    "lo": -0.0006871720746858044,
+    "hi": 0.0065578879169253135,
+    "positive": 65,
+    "negative": 31
+   },
+   "m_mse": {
+    "n": 96,
+    "mean": 0.0002514159599134776,
+    "lo": -0.00028781648376126313,
+    "hi": 0.000809472977061887,
+    "positive": 58,
+    "negative": 38
+   },
+   "alpha_mae": {
+    "n": 96,
+    "mean": 0.001952924154466018,
+    "lo": 0.0010083195278032995,
+    "hi": 0.002924669970848805,
+    "positive": 65,
+    "negative": 31
+   }
+  },
+  "first_reader": {
+   "layer": 19,
+   "mse": {
+    "joint": 0.17582547321217135,
+    "fit": 0.18980296305380762,
+    "temp": 0.17686069019449255,
+    "mean": 0.17433266741378853,
+    "writer": 0.19748688015776375,
+    "negative": 0.24229869801395884,
+    "last": 0.13760460713335002
+   },
+   "slope": {
+    "n": 96,
+    "mean": -0.02624786748007561,
+    "lo": -0.03385565853435158,
+    "hi": -0.0190019330426973,
+    "positive": 14,
+    "negative": 82
+   },
+   "curvature": {
+    "n": 96,
+    "mean": 0.040225357321711876,
+    "lo": 0.03622768307395745,
+    "hi": 0.04453905348200351,
+    "positive": 96,
+    "negative": 0
+   },
+   "mse_fit_minus_joint": {
+    "n": 96,
+    "mean": 0.01397748984163627,
+    "lo": 0.006076659966493026,
+    "hi": 0.021833395434077835,
+    "positive": 69,
+    "negative": 27
+   },
+   "slope_surrogate_cosine": 0.15605337880705944,
+   "stationary": 0.3262602152934533,
+   "mse_stationary": 0.1715436557646496,
+   "fractional_reduction": 0.02435265703709959,
+   "fractional_reduction_per_item": 0.05890913308997997
+  },
+  "strict_zero": 3,
+  "fit_to_full": 1,
+  "oracle_m_to_full": 3,
+  "losses_with_worse_kl": 0,
+  "full_and_joint_perfect_then_harmed": 0,
+  "switch_ceiling": {
+   "rank8": {
+    "options": [
+     "joint",
+     "fit"
+    ],
+    "gain": 1.3480392156862748,
+    "improved": 2,
+    "exact_rescues_from_zero": 1
+   },
+   "simple": {
+    "options": [
+     "joint",
+     "mean",
+     "temp"
+    ],
+    "gain": 0.3063725490196079,
+    "improved": 1,
+    "exact_rescues_from_zero": 0
+   },
+   "all_key_changes": {
+    "options": [
+     "joint",
+     "fit",
+     "negative",
+     "temp",
+     "writer",
+     "mean"
+    ],
+    "gain": 3.2426648195510093,
+    "improved": 5,
+    "exact_rescues_from_zero": 2
+   },
+   "last_only": {
+    "options": [
+     "joint",
+     "last"
+    ],
+    "gain": 4.552188629074818,
+    "improved": 8,
+    "exact_rescues_from_zero": 3
+   },
+   "all_plus_last": {
+    "options": [
+     "joint",
+     "fit",
+     "negative",
+     "temp",
+     "writer",
+     "mean",
+     "last"
+    ],
+    "gain": 4.552188629074818,
+    "improved": 8,
+    "exact_rescues_from_zero": 3
+   }
+  },
+  "teacher_kl_effect": {
+   "sum": 0.7923385028755475,
+   "largest_two_sum": 1.575562538549221,
+   "without_two_largest_mean": -0.008332170592273121
+  }
+ }
+}

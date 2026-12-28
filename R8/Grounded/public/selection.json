@@ -1,0 +1,5762 @@
+[
+  {
+    "iid": "414",
+    "g": "apart",
+    "c": {
+      "iid": "414",
+      "sid": "08149474",
+      "answer": "tan",
+      "q": "What color do you think is the pillow?",
+      "cat": "color",
+      "ids": [
+        "4295552"
+      ],
+      "boxes": [
+        [
+          0.11328125,
+          0.30078125,
+          0.22265625,
+          0.5546875
+        ]
+      ],
+      "area": 0.02777099609375,
+      "wh": [
+        256,
+        256
+      ],
+      "oid": "4295552",
+      "att": true,
+      "direct": true,
+      "program": "select: pillow (4295552)->query: color [0]"
+    },
+    "h": {
+      "iid": "414",
+      "sid": "08149429",
+      "answer": "right",
+      "q": "Which side is the blanket on?",
+      "cat": "hposition",
+      "ids": [
+        "4295540"
+      ],
+      "boxes": [
+        [
+          0.7265625,
+          0.2421875,
+          0.99609375,
+          0.8984375
+        ]
+      ],
+      "area": 0.1768798828125,
+      "wh": [
+        256,
+        256
+      ],
+      "oid": "4295540",
+      "att": true,
+      "direct": true,
+      "program": "select: blanket (4295540)->query: hposition [0]"
+    },
+    "pair": 27,
+    "order": "hc"
+  },
+  {
+    "iid": "2317735",
+    "g": "same",
+    "c": {
+      "iid": "2317735",
+      "sid": "18874035",
+      "answer": "brown",
+      "q": "Which color is that tennis racket?",
+      "cat": "color",
+      "ids": [
+        "2818761"
+      ],
+      "boxes": [
+        [
+          0.1596009975062344,
+          0.1022964509394572,
+          0.40399002493765584,
+          0.23799582463465555
+        ]
+      ],
+      "area": 0.03316343796042254,
+      "wh": [
+        401,
+        479
+      ],
+      "oid": "2818761",
+      "att": true,
+      "direct": true,
+      "program": "select: racket (2818761)->query: color [0]"
+    },
+    "h": {
+      "iid": "2317735",
+      "sid": "18874028",
+      "answer": "left",
+      "q": "On which side of the photo is the tennis racket?",
+      "cat": "hposition",
+      "ids": [
+        "2818761"
+      ],
+      "boxes": [
+        [
+          0.1596009975062344,
+          0.1022964509394572,
+          0.40399002493765584,
+          0.23799582463465555
+        ]
+      ],
+      "area": 0.03316343796042254,
+      "wh": [
+        401,
+        479
+      ],
+      "oid": "2818761",
+      "att": true,
+      "direct": true,
+      "program": "select: racket (2818761)->query: hposition [0]"
+    },
+    "pair": 11,
+    "order": "hc"
+  },
+  {
+    "iid": "2389320",
+    "g": "same",
+    "c": {
+      "iid": "2389320",
+      "sid": "16572882",
+      "answer": "orange",
+      "q": "What color is the vending machine?",
+      "cat": "color",
+      "ids": [
+        "1262096"
+      ],
+      "boxes": [
+        [
+          0.886,
+          0.7717717717717718,
+          0.954,
+          0.993993993993994
+        ]
+      ],
+      "area": 0.0151111111111111,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1262096",
+      "att": true,
+      "direct": true,
+      "program": "select: vending machine (1262096)->query: color [0]"
+    },
+    "h": {
+      "iid": "2389320",
+      "sid": "16572874",
+      "answer": "right",
+      "q": "On which side of the image is the vending machine?",
+      "cat": "hposition",
+      "ids": [
+        "1262096"
+      ],
+      "boxes": [
+        [
+          0.886,
+          0.7717717717717718,
+          0.954,
+          0.993993993993994
+        ]
+      ],
+      "area": 0.0151111111111111,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1262096",
+      "att": true,
+      "direct": true,
+      "program": "select: vending machine (1262096)->query: hposition [0]"
+    },
+    "pair": 34,
+    "order": "ch"
+  },
+  {
+    "iid": "2409323",
+    "g": "same",
+    "c": {
+      "iid": "2409323",
+      "sid": "1413461",
+      "answer": "yellow",
+      "q": "What color does the cone have?",
+      "cat": "color",
+      "ids": [
+        "1089011"
+      ],
+      "boxes": [
+        [
+          0.174,
+          0.2912912912912913,
+          0.284,
+          0.43843843843843844
+        ]
+      ],
+      "area": 0.016186186186186186,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1089011",
+      "att": true,
+      "direct": true,
+      "program": "select: cone (1089011)->query: color [0]"
+    },
+    "h": {
+      "iid": "2409323",
+      "sid": "1413454",
+      "answer": "left",
+      "q": "Which side of the image is the traffic cone on?",
+      "cat": "hposition",
+      "ids": [
+        "1089011"
+      ],
+      "boxes": [
+        [
+          0.174,
+          0.2912912912912913,
+          0.284,
+          0.43843843843843844
+        ]
+      ],
+      "area": 0.016186186186186186,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1089011",
+      "att": true,
+      "direct": true,
+      "program": "select: cone (1089011)->query: hposition [0]"
+    },
+    "pair": 10,
+    "order": "ch"
+  },
+  {
+    "iid": "2371845",
+    "g": "apart",
+    "c": {
+      "iid": "2371845",
+      "sid": "101024515",
+      "answer": "purple",
+      "q": "Which color does the sofa have?",
+      "cat": "color",
+      "ids": [
+        "595644"
+      ],
+      "boxes": [
+        [
+          0.79,
+          0.0,
+          1.0,
+          0.14133333333333334
+        ]
+      ],
+      "area": 0.029679999999999995,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "595644",
+      "att": true,
+      "direct": true,
+      "program": "select: sofa (595644)->query: color [0]"
+    },
+    "h": {
+      "iid": "2371845",
+      "sid": "101024621",
+      "answer": "right",
+      "q": "Which side of the image is the bread on?",
+      "cat": "hposition",
+      "ids": [
+        "595638"
+      ],
+      "boxes": [
+        [
+          0.664,
+          0.14666666666666667,
+          0.994,
+          0.45866666666666667
+        ]
+      ],
+      "area": 0.10295999999999998,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "595638",
+      "att": true,
+      "direct": true,
+      "program": "select: bread (595638)->query: hposition [0]"
+    },
+    "pair": 37,
+    "order": "hc"
+  },
+  {
+    "iid": "2343545",
+    "g": "same",
+    "c": {
+      "iid": "2343545",
+      "sid": "17736171",
+      "answer": "white",
+      "q": "Which color do you think the dish washer is?",
+      "cat": "color",
+      "ids": [
+        "922508"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.7226666666666667,
+          0.244,
+          0.9973333333333333
+        ]
+      ],
+      "area": 0.06701866666666666,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "922508",
+      "att": true,
+      "direct": true,
+      "program": "select: dishwasher (922508)->query: color [0]"
+    },
+    "h": {
+      "iid": "2343545",
+      "sid": "17736161",
+      "answer": "left",
+      "q": "Which side of the image is the dishwasher on?",
+      "cat": "hposition",
+      "ids": [
+        "922508"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.7226666666666667,
+          0.244,
+          0.9973333333333333
+        ]
+      ],
+      "area": 0.06701866666666666,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "922508",
+      "att": true,
+      "direct": true,
+      "program": "select: dishwasher (922508)->query: hposition [0]"
+    },
+    "pair": 15,
+    "order": "hc"
+  },
+  {
+    "iid": "2409810",
+    "g": "same",
+    "c": {
+      "iid": "2409810",
+      "sid": "10278731",
+      "answer": "gray",
+      "q": "What color is the fence?",
+      "cat": "color",
+      "ids": [
+        "233027"
+      ],
+      "boxes": [
+        [
+          0.004,
+          0.7597597597597597,
+          0.434,
+          0.8798798798798799
+        ]
+      ],
+      "area": 0.05165165165165168,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "233027",
+      "att": true,
+      "direct": true,
+      "program": "select: fence (233027)->query: color [0]"
+    },
+    "h": {
+      "iid": "2409810",
+      "sid": "10278722",
+      "answer": "left",
+      "q": "On which side is the fence?",
+      "cat": "hposition",
+      "ids": [
+        "233027"
+      ],
+      "boxes": [
+        [
+          0.004,
+          0.7597597597597597,
+          0.434,
+          0.8798798798798799
+        ]
+      ],
+      "area": 0.05165165165165168,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "233027",
+      "att": true,
+      "direct": true,
+      "program": "select: fence (233027)->query: hposition [0]"
+    },
+    "pair": 2,
+    "order": "ch"
+  },
+  {
+    "iid": "3314",
+    "g": "apart",
+    "c": {
+      "iid": "3314",
+      "sid": "07386705",
+      "answer": "red",
+      "q": "What is the color of the door?",
+      "cat": "color",
+      "ids": [
+        "1035205"
+      ],
+      "boxes": [
+        [
+          0.2675,
+          0.4633333333333333,
+          0.3525,
+          0.61
+        ]
+      ],
+      "area": 0.012466666666666662,
+      "wh": [
+        800,
+        600
+      ],
+      "oid": "1035205",
+      "att": true,
+      "direct": true,
+      "program": "select: door (1035205)->query: color [0]"
+    },
+    "h": {
+      "iid": "3314",
+      "sid": "07386420",
+      "answer": "right",
+      "q": "On which side is the car?",
+      "cat": "hposition",
+      "ids": [
+        "1035198"
+      ],
+      "boxes": [
+        [
+          0.60875,
+          0.5666666666666667,
+          0.89125,
+          0.7033333333333334
+        ]
+      ],
+      "area": 0.03860833333333334,
+      "wh": [
+        800,
+        600
+      ],
+      "oid": "1035198",
+      "att": true,
+      "direct": true,
+      "program": "select: car (1035198)->query: hposition [0]"
+    },
+    "pair": 42,
+    "order": "ch"
+  },
+  {
+    "iid": "2352791",
+    "g": "same",
+    "c": {
+      "iid": "2352791",
+      "sid": "16773901",
+      "answer": "yellow",
+      "q": "What is the color of the skateboard?",
+      "cat": "color",
+      "ids": [
+        "851667"
+      ],
+      "boxes": [
+        [
+          0.06325301204819277,
+          0.244,
+          0.2469879518072289,
+          0.394
+        ]
+      ],
+      "area": 0.027560240963855426,
+      "wh": [
+        332,
+        500
+      ],
+      "oid": "851667",
+      "att": true,
+      "direct": true,
+      "program": "select: skateboard (851667)->query: color [0]"
+    },
+    "h": {
+      "iid": "2352791",
+      "sid": "16773896",
+      "answer": "left",
+      "q": "On which side of the picture is the skateboard?",
+      "cat": "hposition",
+      "ids": [
+        "851667"
+      ],
+      "boxes": [
+        [
+          0.06325301204819277,
+          0.244,
+          0.2469879518072289,
+          0.394
+        ]
+      ],
+      "area": 0.027560240963855426,
+      "wh": [
+        332,
+        500
+      ],
+      "oid": "851667",
+      "att": true,
+      "direct": true,
+      "program": "select: skateboard (851667)->query: hposition [0]"
+    },
+    "pair": 20,
+    "order": "ch"
+  },
+  {
+    "iid": "2408872",
+    "g": "same",
+    "c": {
+      "iid": "2408872",
+      "sid": "18218095",
+      "answer": "red",
+      "q": "What color is the couch?",
+      "cat": "color",
+      "ids": [
+        "253388"
+      ],
+      "boxes": [
+        [
+          0.676,
+          0.38235294117647056,
+          0.996,
+          0.820855614973262
+        ]
+      ],
+      "area": 0.14032085561497323,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "253388",
+      "att": true,
+      "direct": true,
+      "program": "select: couch (253388)->query: color [0]"
+    },
+    "h": {
+      "iid": "2408872",
+      "sid": "18218091",
+      "answer": "right",
+      "q": "Which side of the photo is the couch on?",
+      "cat": "hposition",
+      "ids": [
+        "253388"
+      ],
+      "boxes": [
+        [
+          0.676,
+          0.38235294117647056,
+          0.996,
+          0.820855614973262
+        ]
+      ],
+      "area": 0.14032085561497323,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "253388",
+      "att": true,
+      "direct": true,
+      "program": "select: couch (253388)->query: hposition [0]"
+    },
+    "pair": 45,
+    "order": "hc"
+  },
+  {
+    "iid": "2345050",
+    "g": "same",
+    "c": {
+      "iid": "2345050",
+      "sid": "19104220",
+      "answer": "yellow",
+      "q": "What color do you think the tennis racket is?",
+      "cat": "color",
+      "ids": [
+        "2146327"
+      ],
+      "boxes": [
+        [
+          0.08459214501510574,
+          0.414,
+          0.44410876132930516,
+          0.532
+        ]
+      ],
+      "area": 0.042422960725075544,
+      "wh": [
+        331,
+        500
+      ],
+      "oid": "2146327",
+      "att": true,
+      "direct": true,
+      "program": "select: racket (2146327)->query: color [0]"
+    },
+    "h": {
+      "iid": "2345050",
+      "sid": "19104213",
+      "answer": "left",
+      "q": "On which side of the image is the tennis racket?",
+      "cat": "hposition",
+      "ids": [
+        "2146327"
+      ],
+      "boxes": [
+        [
+          0.08459214501510574,
+          0.414,
+          0.44410876132930516,
+          0.532
+        ]
+      ],
+      "area": 0.042422960725075544,
+      "wh": [
+        331,
+        500
+      ],
+      "oid": "2146327",
+      "att": true,
+      "direct": true,
+      "program": "select: racket (2146327)->query: hposition [0]"
+    },
+    "pair": 21,
+    "order": "hc"
+  },
+  {
+    "iid": "2331930",
+    "g": "apart",
+    "c": {
+      "iid": "2331930",
+      "sid": "0826048",
+      "answer": "pink",
+      "q": "What is the color of the hat?",
+      "cat": "color",
+      "ids": [
+        "3297189"
+      ],
+      "boxes": [
+        [
+          0.042666666666666665,
+          0.752,
+          0.37066666666666664,
+          1.0
+        ]
+      ],
+      "area": 0.08134399999999999,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "3297189",
+      "att": true,
+      "direct": true,
+      "program": "select: hat (3297189)->query: color [0]"
+    },
+    "h": {
+      "iid": "2331930",
+      "sid": "0826198",
+      "answer": "right",
+      "q": "On which side are the kids?",
+      "cat": "hposition",
+      "ids": [
+        "3714574"
+      ],
+      "boxes": [
+        [
+          0.648,
+          0.364,
+          0.912,
+          0.512
+        ]
+      ],
+      "area": 0.03907200000000001,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "3714574",
+      "att": true,
+      "direct": true,
+      "program": "select: children (3714574)->query: hposition [0]"
+    },
+    "pair": 26,
+    "order": "ch"
+  },
+  {
+    "iid": "2377863",
+    "g": "apart",
+    "c": {
+      "iid": "2377863",
+      "sid": "19402746",
+      "answer": "gray",
+      "q": "Which color is the hair?",
+      "cat": "color",
+      "ids": [
+        "3674145"
+      ],
+      "boxes": [
+        [
+          0.59,
+          0.224,
+          0.83,
+          0.5226666666666666
+        ]
+      ],
+      "area": 0.07168,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "3674145",
+      "att": true,
+      "direct": true,
+      "program": "select: hair (3674145)->query: color [0]"
+    },
+    "h": {
+      "iid": "2377863",
+      "sid": "19402574",
+      "answer": "right",
+      "q": "On which side of the picture is the baby?",
+      "cat": "hposition",
+      "ids": [
+        "1738768"
+      ],
+      "boxes": [
+        [
+          0.626,
+          0.608,
+          0.8,
+          0.9973333333333333
+        ]
+      ],
+      "area": 0.06774400000000001,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "1738768",
+      "att": true,
+      "direct": true,
+      "program": "select: baby (1738768)->query: hposition [0]"
+    },
+    "pair": 44,
+    "order": "ch"
+  },
+  {
+    "iid": "2379172",
+    "g": "same",
+    "c": {
+      "iid": "2379172",
+      "sid": "03405130",
+      "answer": "white",
+      "q": "What color is that curtain?",
+      "cat": "color",
+      "ids": [
+        "554479"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.0026666666666666666,
+          0.306,
+          0.4
+        ]
+      ],
+      "area": 0.12158400000000001,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "554479",
+      "att": true,
+      "direct": true,
+      "program": "select: curtain (554479)->query: color [0]"
+    },
+    "h": {
+      "iid": "2379172",
+      "sid": "03405125",
+      "answer": "left",
+      "q": "On which side of the image is the curtain?",
+      "cat": "hposition",
+      "ids": [
+        "554479"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.0026666666666666666,
+          0.306,
+          0.4
+        ]
+      ],
+      "area": 0.12158400000000001,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "554479",
+      "att": true,
+      "direct": true,
+      "program": "select: curtain (554479)->query: hposition [0]"
+    },
+    "pair": 9,
+    "order": "hc"
+  },
+  {
+    "iid": "2390480",
+    "g": "same",
+    "c": {
+      "iid": "2390480",
+      "sid": "06146233",
+      "answer": "white",
+      "q": "Which color do you think the toilet paper is?",
+      "cat": "color",
+      "ids": [
+        "496928"
+      ],
+      "boxes": [
+        [
+          0.69,
+          0.12698412698412698,
+          0.865,
+          0.30158730158730157
+        ]
+      ],
+      "area": 0.03055555555555556,
+      "wh": [
+        200,
+        189
+      ],
+      "oid": "496928",
+      "att": true,
+      "direct": true,
+      "program": "select: toilet paper (496928)->query: color [0]"
+    },
+    "h": {
+      "iid": "2390480",
+      "sid": "06146226",
+      "answer": "right",
+      "q": "Which side of the image is the toilet paper on?",
+      "cat": "hposition",
+      "ids": [
+        "496928"
+      ],
+      "boxes": [
+        [
+          0.69,
+          0.12698412698412698,
+          0.865,
+          0.30158730158730157
+        ]
+      ],
+      "area": 0.03055555555555556,
+      "wh": [
+        200,
+        189
+      ],
+      "oid": "496928",
+      "att": true,
+      "direct": true,
+      "program": "select: toilet paper (496928)->query: hposition [0]"
+    },
+    "pair": 29,
+    "order": "hc"
+  },
+  {
+    "iid": "2394367",
+    "g": "same",
+    "c": {
+      "iid": "2394367",
+      "sid": "11714298",
+      "answer": "beige",
+      "q": "The rug is which color?",
+      "cat": "color",
+      "ids": [
+        "464833"
+      ],
+      "boxes": [
+        [
+          0.718,
+          0.8613333333333333,
+          1.0,
+          0.9973333333333333
+        ]
+      ],
+      "area": 0.038352000000000004,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "464833",
+      "att": true,
+      "direct": true,
+      "program": "select: rug (464833)->query: color [0]"
+    },
+    "h": {
+      "iid": "2394367",
+      "sid": "11714292",
+      "answer": "right",
+      "q": "On which side of the picture is the rug?",
+      "cat": "hposition",
+      "ids": [
+        "464833"
+      ],
+      "boxes": [
+        [
+          0.718,
+          0.8613333333333333,
+          1.0,
+          0.9973333333333333
+        ]
+      ],
+      "area": 0.038352000000000004,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "464833",
+      "att": true,
+      "direct": true,
+      "program": "select: rug (464833)->query: hposition [0]"
+    },
+    "pair": 39,
+    "order": "hc"
+  },
+  {
+    "iid": "2334624",
+    "g": "same",
+    "c": {
+      "iid": "2334624",
+      "sid": "19279697",
+      "answer": "gray",
+      "q": "What color do you think is the printer?",
+      "cat": "color",
+      "ids": [
+        "2548174"
+      ],
+      "boxes": [
+        [
+          0.88,
+          0.6133333333333333,
+          0.996,
+          0.7733333333333333
+        ]
+      ],
+      "area": 0.018560000000000004,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "2548174",
+      "att": true,
+      "direct": true,
+      "program": "select: printer (2548174)->query: color [0]"
+    },
+    "h": {
+      "iid": "2334624",
+      "sid": "19279691",
+      "answer": "right",
+      "q": "In which part of the photo is the printer?",
+      "cat": "hposition",
+      "ids": [
+        "2548174"
+      ],
+      "boxes": [
+        [
+          0.88,
+          0.6133333333333333,
+          0.996,
+          0.7733333333333333
+        ]
+      ],
+      "area": 0.018560000000000004,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "2548174",
+      "att": true,
+      "direct": true,
+      "program": "select: printer (2548174)->query: hposition [0]"
+    },
+    "pair": 25,
+    "order": "hc"
+  },
+  {
+    "iid": "2317588",
+    "g": "apart",
+    "c": {
+      "iid": "2317588",
+      "sid": "111008473",
+      "answer": "pink",
+      "q": "The boots are what color?",
+      "cat": "color",
+      "ids": [
+        "1019490"
+      ],
+      "boxes": [
+        [
+          0.6246246246246246,
+          0.716,
+          0.8618618618618619,
+          0.934
+        ]
+      ],
+      "area": 0.051717717717717736,
+      "wh": [
+        333,
+        500
+      ],
+      "oid": "1019490",
+      "att": true,
+      "direct": true,
+      "program": "select: boots (1019490)->query: color [0]"
+    },
+    "h": {
+      "iid": "2317588",
+      "sid": "111008682",
+      "answer": "left",
+      "q": "On which side is the curtain?",
+      "cat": "hposition",
+      "ids": [
+        "1019509"
+      ],
+      "boxes": [
+        [
+          0.2132132132132132,
+          0.0,
+          0.36036036036036034,
+          0.224
+        ]
+      ],
+      "area": 0.03296096096096096,
+      "wh": [
+        333,
+        500
+      ],
+      "oid": "1019509",
+      "att": true,
+      "direct": true,
+      "program": "select: curtain (1019509)->query: hposition [0]"
+    },
+    "pair": 4,
+    "order": "ch"
+  },
+  {
+    "iid": "2326965",
+    "g": "apart",
+    "c": {
+      "iid": "2326965",
+      "sid": "13435994",
+      "answer": "orange",
+      "q": "What is the color of the costume?",
+      "cat": "color",
+      "ids": [
+        "1046306"
+      ],
+      "boxes": [
+        [
+          0.462,
+          0.3993993993993994,
+          0.888,
+          0.9369369369369369
+        ]
+      ],
+      "area": 0.228990990990991,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1046306",
+      "att": true,
+      "direct": true,
+      "program": "select: costume (1046306)->query: color [0]"
+    },
+    "h": {
+      "iid": "2326965",
+      "sid": "13436060",
+      "answer": "left",
+      "q": "On which side is the umbrella?",
+      "cat": "hposition",
+      "ids": [
+        "1046310"
+      ],
+      "boxes": [
+        [
+          0.042,
+          0.44144144144144143,
+          0.388,
+          0.9459459459459459
+        ]
+      ],
+      "area": 0.17455855855855856,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1046310",
+      "att": true,
+      "direct": true,
+      "program": "select: umbrella (1046310)->query: hposition [0]"
+    },
+    "pair": 3,
+    "order": "hc"
+  },
+  {
+    "iid": "2362719",
+    "g": "same",
+    "c": {
+      "iid": "2362719",
+      "sid": "151032282",
+      "answer": "red",
+      "q": "The doll is of what color?",
+      "cat": "color",
+      "ids": [
+        "2093569"
+      ],
+      "boxes": [
+        [
+          0.726,
+          0.696,
+          0.844,
+          0.8773333333333333
+        ]
+      ],
+      "area": 0.021397333333333334,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "2093569",
+      "att": true,
+      "direct": true,
+      "program": "select: doll (2093569)->query: color [0]"
+    },
+    "h": {
+      "iid": "2362719",
+      "sid": "151032268",
+      "answer": "right",
+      "q": "Which side of the picture is the doll on?",
+      "cat": "hposition",
+      "ids": [
+        "2093569"
+      ],
+      "boxes": [
+        [
+          0.726,
+          0.696,
+          0.844,
+          0.8773333333333333
+        ]
+      ],
+      "area": 0.021397333333333334,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "2093569",
+      "att": true,
+      "direct": true,
+      "program": "select: doll (2093569)->query: hposition [0]"
+    },
+    "pair": 42,
+    "order": "ch"
+  },
+  {
+    "iid": "2389268",
+    "g": "apart",
+    "c": {
+      "iid": "2389268",
+      "sid": "18469380",
+      "answer": "white",
+      "q": "What color is the cheese?",
+      "cat": "color",
+      "ids": [
+        "1262549"
+      ],
+      "boxes": [
+        [
+          0.16,
+          0.164,
+          0.514,
+          0.386
+        ]
+      ],
+      "area": 0.07858799999999999,
+      "wh": [
+        500,
+        500
+      ],
+      "oid": "1262549",
+      "att": true,
+      "direct": true,
+      "program": "select: cheese (1262549)->query: color [0]"
+    },
+    "h": {
+      "iid": "2389268",
+      "sid": "18469526",
+      "answer": "right",
+      "q": "On which side of the picture are the pickles?",
+      "cat": "hposition",
+      "ids": [
+        "1262538"
+      ],
+      "boxes": [
+        [
+          0.706,
+          0.094,
+          0.966,
+          0.438
+        ]
+      ],
+      "area": 0.08943999999999999,
+      "wh": [
+        500,
+        500
+      ],
+      "oid": "1262538",
+      "att": true,
+      "direct": true,
+      "program": "select: pickles (1262538)->query: hposition [0]"
+    },
+    "pair": 46,
+    "order": "ch"
+  },
+  {
+    "iid": "2348932",
+    "g": "apart",
+    "c": {
+      "iid": "2348932",
+      "sid": "17724140",
+      "answer": "brown",
+      "q": "What color does the table have?",
+      "cat": "color",
+      "ids": [
+        "2424050"
+      ],
+      "boxes": [
+        [
+          0.74,
+          0.5645645645645646,
+          0.992,
+          0.9369369369369369
+        ]
+      ],
+      "area": 0.09383783783783782,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "2424050",
+      "att": true,
+      "direct": true,
+      "program": "select: table (2424050)->query: color [0]"
+    },
+    "h": {
+      "iid": "2348932",
+      "sid": "17723960",
+      "answer": "left",
+      "q": "On which side of the picture is the curtain?",
+      "cat": "hposition",
+      "ids": [
+        "1840081"
+      ],
+      "boxes": [
+        [
+          0.004,
+          0.0,
+          0.12,
+          0.993993993993994
+        ]
+      ],
+      "area": 0.1153033033033033,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1840081",
+      "att": true,
+      "direct": true,
+      "program": "select: curtain (1840081)->query: hposition [0]"
+    },
+    "pair": 23,
+    "order": "hc"
+  },
+  {
+    "iid": "2376437",
+    "g": "same",
+    "c": {
+      "iid": "2376437",
+      "sid": "07405914",
+      "answer": "brown",
+      "q": "Which color do you think the cabinet is?",
+      "cat": "color",
+      "ids": [
+        "2635517"
+      ],
+      "boxes": [
+        [
+          0.10133333333333333,
+          0.682,
+          0.37866666666666665,
+          0.998
+        ]
+      ],
+      "area": 0.08763733333333332,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "2635517",
+      "att": true,
+      "direct": true,
+      "program": "select: cabinet (2635517)->query: color [0]"
+    },
+    "h": {
+      "iid": "2376437",
+      "sid": "07405905",
+      "answer": "left",
+      "q": "In which part of the photo is the cabinet?",
+      "cat": "hposition",
+      "ids": [
+        "2635517"
+      ],
+      "boxes": [
+        [
+          0.10133333333333333,
+          0.682,
+          0.37866666666666665,
+          0.998
+        ]
+      ],
+      "area": 0.08763733333333332,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "2635517",
+      "att": true,
+      "direct": true,
+      "program": "select: cabinet (2635517)->query: hposition [0]"
+    },
+    "pair": 23,
+    "order": "hc"
+  },
+  {
+    "iid": "498126",
+    "g": "apart",
+    "c": {
+      "iid": "498126",
+      "sid": "1399382",
+      "answer": "gray",
+      "q": "What color is the floor?",
+      "cat": "color",
+      "ids": [
+        "1573968"
+      ],
+      "boxes": [
+        [
+          0.31640625,
+          0.6376953125,
+          0.7786458333333334,
+          0.921875
+        ]
+      ],
+      "area": 0.13135910034179688,
+      "wh": [
+        768,
+        1024
+      ],
+      "oid": "1573968",
+      "att": true,
+      "direct": true,
+      "program": "select: floor (1573968)->query: color [0]"
+    },
+    "h": {
+      "iid": "498126",
+      "sid": "1399434",
+      "answer": "right",
+      "q": "Which side of the image is the cabinet on?",
+      "cat": "hposition",
+      "ids": [
+        "1573979"
+      ],
+      "boxes": [
+        [
+          0.8111979166666666,
+          0.4345703125,
+          1.0,
+          0.998046875
+        ]
+      ],
+      "area": 0.10638554890950523,
+      "wh": [
+        768,
+        1024
+      ],
+      "oid": "1573979",
+      "att": true,
+      "direct": true,
+      "program": "select: cabinet (1573979)->query: hposition [0]"
+    },
+    "pair": 40,
+    "order": "ch"
+  },
+  {
+    "iid": "150282",
+    "g": "apart",
+    "c": {
+      "iid": "150282",
+      "sid": "14150690",
+      "answer": "red",
+      "q": "What color are the sheets?",
+      "cat": "color",
+      "ids": [
+        "1060082"
+      ],
+      "boxes": [
+        [
+          0.0087890625,
+          0.5052083333333334,
+          0.119140625,
+          0.6184895833333334
+        ]
+      ],
+      "area": 0.012500762939453125,
+      "wh": [
+        1024,
+        768
+      ],
+      "oid": "1060082",
+      "att": true,
+      "direct": true,
+      "program": "select: sheets (1060082)->query: color [0]"
+    },
+    "h": {
+      "iid": "150282",
+      "sid": "14150842",
+      "answer": "left",
+      "q": "Which side is the lamp on?",
+      "cat": "hposition",
+      "ids": [
+        "1060066"
+      ],
+      "boxes": [
+        [
+          0.197265625,
+          0.061197916666666664,
+          0.3447265625,
+          0.19140625
+        ]
+      ],
+      "area": 0.019200642903645836,
+      "wh": [
+        1024,
+        768
+      ],
+      "oid": "1060066",
+      "att": true,
+      "direct": true,
+      "program": "select: lamp (1060066)->query: hposition [0]"
+    },
+    "pair": 18,
+    "order": "ch"
+  },
+  {
+    "iid": "2376384",
+    "g": "same",
+    "c": {
+      "iid": "2376384",
+      "sid": "1979435",
+      "answer": "pink",
+      "q": "Which color is the towel?",
+      "cat": "color",
+      "ids": [
+        "573359"
+      ],
+      "boxes": [
+        [
+          0.094,
+          0.0026666666666666666,
+          0.216,
+          0.472
+        ]
+      ],
+      "area": 0.057258666666666666,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "573359",
+      "att": true,
+      "direct": true,
+      "program": "select: towel (573359)->query: color [0]"
+    },
+    "h": {
+      "iid": "2376384",
+      "sid": "1979430",
+      "answer": "left",
+      "q": "On which side of the image is the towel?",
+      "cat": "hposition",
+      "ids": [
+        "573359"
+      ],
+      "boxes": [
+        [
+          0.094,
+          0.0026666666666666666,
+          0.216,
+          0.472
+        ]
+      ],
+      "area": 0.057258666666666666,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "573359",
+      "att": true,
+      "direct": true,
+      "program": "select: towel (573359)->query: hposition [0]"
+    },
+    "pair": 4,
+    "order": "ch"
+  },
+  {
+    "iid": "2386784",
+    "g": "apart",
+    "c": {
+      "iid": "2386784",
+      "sid": "07639528",
+      "answer": "white",
+      "q": "Which color is the water?",
+      "cat": "color",
+      "ids": [
+        "1282493"
+      ],
+      "boxes": [
+        [
+          0.674,
+          0.2830188679245283,
+          0.808,
+          0.47547169811320755
+        ]
+      ],
+      "area": 0.02578867924528302,
+      "wh": [
+        500,
+        265
+      ],
+      "oid": "1282493",
+      "att": true,
+      "direct": true,
+      "program": "select: water (1282493)->query: color [0]"
+    },
+    "h": {
+      "iid": "2386784",
+      "sid": "07639613",
+      "answer": "right",
+      "q": "Which side of the photo is the person on?",
+      "cat": "hposition",
+      "ids": [
+        "1282485"
+      ],
+      "boxes": [
+        [
+          0.838,
+          0.35094339622641507,
+          0.982,
+          0.5924528301886792
+        ]
+      ],
+      "area": 0.03477735849056604,
+      "wh": [
+        500,
+        265
+      ],
+      "oid": "1282485",
+      "att": true,
+      "direct": true,
+      "program": "select: person (1282485)->query: hposition [0]"
+    },
+    "pair": 29,
+    "order": "hc"
+  },
+  {
+    "iid": "2371684",
+    "g": "apart",
+    "c": {
+      "iid": "2371684",
+      "sid": "091058170",
+      "answer": "blue",
+      "q": "What color is the lamp?",
+      "cat": "color",
+      "ids": [
+        "1854614"
+      ],
+      "boxes": [
+        [
+          0.744,
+          0.0,
+          1.0,
+          0.5878594249201278
+        ]
+      ],
+      "area": 0.1504920127795527,
+      "wh": [
+        500,
+        313
+      ],
+      "oid": "1854614",
+      "att": true,
+      "direct": true,
+      "program": "select: lamp (1854614)->query: color [0]"
+    },
+    "h": {
+      "iid": "2371684",
+      "sid": "091057856",
+      "answer": "left",
+      "q": "On which side of the picture is the computer?",
+      "cat": "hposition",
+      "ids": [
+        "3519483"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.0,
+          0.426,
+          0.6070287539936102
+        ]
+      ],
+      "area": 0.25859424920127794,
+      "wh": [
+        500,
+        313
+      ],
+      "oid": "3519483",
+      "att": true,
+      "direct": true,
+      "program": "select: computer (3519483)->query: hposition [0]"
+    },
+    "pair": 12,
+    "order": "ch"
+  },
+  {
+    "iid": "2391685",
+    "g": "same",
+    "c": {
+      "iid": "2391685",
+      "sid": "07940201",
+      "answer": "black",
+      "q": "What color is the zebra?",
+      "cat": "color",
+      "ids": [
+        "487094"
+      ],
+      "boxes": [
+        [
+          0.048,
+          0.36,
+          0.27,
+          0.6026666666666667
+        ]
+      ],
+      "area": 0.05387200000000002,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "487094",
+      "att": true,
+      "direct": true,
+      "program": "select: zebra (487094)->query: color [0]"
+    },
+    "h": {
+      "iid": "2391685",
+      "sid": "07940175",
+      "answer": "left",
+      "q": "On which side of the picture is the zebra?",
+      "cat": "hposition",
+      "ids": [
+        "487094"
+      ],
+      "boxes": [
+        [
+          0.048,
+          0.36,
+          0.27,
+          0.6026666666666667
+        ]
+      ],
+      "area": 0.05387200000000002,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "487094",
+      "att": true,
+      "direct": true,
+      "program": "select: zebra (487094)->query: hposition [0]"
+    },
+    "pair": 22,
+    "order": "ch"
+  },
+  {
+    "iid": "2396677",
+    "g": "apart",
+    "c": {
+      "iid": "2396677",
+      "sid": "15606450",
+      "answer": "white",
+      "q": "What is the color of the coat?",
+      "cat": "color",
+      "ids": [
+        "1196074"
+      ],
+      "boxes": [
+        [
+          0.674,
+          0.4471299093655589,
+          0.788,
+          0.6435045317220544
+        ]
+      ],
+      "area": 0.022386706948640478,
+      "wh": [
+        500,
+        331
+      ],
+      "oid": "1196074",
+      "att": true,
+      "direct": true,
+      "program": "select: coat (1196074)->query: color [0]"
+    },
+    "h": {
+      "iid": "2396677",
+      "sid": "15606421",
+      "answer": "right",
+      "q": "On which side is the tablecloth?",
+      "cat": "hposition",
+      "ids": [
+        "1196077"
+      ],
+      "boxes": [
+        [
+          0.616,
+          0.05740181268882175,
+          0.88,
+          0.1691842900302115
+        ]
+      ],
+      "area": 0.029510574018126894,
+      "wh": [
+        500,
+        331
+      ],
+      "oid": "1196077",
+      "att": true,
+      "direct": true,
+      "program": "select: tablecloth (1196077)->query: hposition [0]"
+    },
+    "pair": 47,
+    "order": "hc"
+  },
+  {
+    "iid": "2364725",
+    "g": "same",
+    "c": {
+      "iid": "2364725",
+      "sid": "021025653",
+      "answer": "white",
+      "q": "What color do you think the curtain is?",
+      "cat": "color",
+      "ids": [
+        "639427"
+      ],
+      "boxes": [
+        [
+          0.122,
+          0.41317365269461076,
+          0.178,
+          0.6437125748502994
+        ]
+      ],
+      "area": 0.012910179640718564,
+      "wh": [
+        500,
+        334
+      ],
+      "oid": "639427",
+      "att": true,
+      "direct": true,
+      "program": "select: curtain (639427)->query: color [0]"
+    },
+    "h": {
+      "iid": "2364725",
+      "sid": "021025648",
+      "answer": "left",
+      "q": "On which side of the image is the curtain?",
+      "cat": "hposition",
+      "ids": [
+        "639427"
+      ],
+      "boxes": [
+        [
+          0.122,
+          0.41317365269461076,
+          0.178,
+          0.6437125748502994
+        ]
+      ],
+      "area": 0.012910179640718564,
+      "wh": [
+        500,
+        334
+      ],
+      "oid": "639427",
+      "att": true,
+      "direct": true,
+      "program": "select: curtain (639427)->query: hposition [0]"
+    },
+    "pair": 13,
+    "order": "hc"
+  },
+  {
+    "iid": "2374372",
+    "g": "same",
+    "c": {
+      "iid": "2374372",
+      "sid": "17846027",
+      "answer": "orange",
+      "q": "What color does that plate have?",
+      "cat": "color",
+      "ids": [
+        "727307"
+      ],
+      "boxes": [
+        [
+          0.192,
+          0.6869565217391305,
+          0.362,
+          0.8608695652173913
+        ]
+      ],
+      "area": 0.029565217391304344,
+      "wh": [
+        500,
+        345
+      ],
+      "oid": "727307",
+      "att": true,
+      "direct": true,
+      "program": "select: plate (727307)->query: color [0]"
+    },
+    "h": {
+      "iid": "2374372",
+      "sid": "17846019",
+      "answer": "left",
+      "q": "Which side of the image is the plate on?",
+      "cat": "hposition",
+      "ids": [
+        "727307"
+      ],
+      "boxes": [
+        [
+          0.192,
+          0.6869565217391305,
+          0.362,
+          0.8608695652173913
+        ]
+      ],
+      "area": 0.029565217391304344,
+      "wh": [
+        500,
+        345
+      ],
+      "oid": "727307",
+      "att": true,
+      "direct": true,
+      "program": "select: plate (727307)->query: hposition [0]"
+    },
+    "pair": 19,
+    "order": "hc"
+  },
+  {
+    "iid": "2384182",
+    "g": "apart",
+    "c": {
+      "iid": "2384182",
+      "sid": "11941467",
+      "answer": "white",
+      "q": "What color are the chairs?",
+      "cat": "color",
+      "ids": [
+        "1312402"
+      ],
+      "boxes": [
+        [
+          0.08132530120481928,
+          0.574,
+          0.3674698795180723,
+          0.706
+        ]
+      ],
+      "area": 0.0377710843373494,
+      "wh": [
+        332,
+        500
+      ],
+      "oid": "1312402",
+      "att": true,
+      "direct": true,
+      "program": "select: chairs (1312402)->query: color [0]"
+    },
+    "h": {
+      "iid": "2384182",
+      "sid": "11941209",
+      "answer": "right",
+      "q": "On which side of the picture is the TV?",
+      "cat": "hposition",
+      "ids": [
+        "1312403"
+      ],
+      "boxes": [
+        [
+          0.7801204819277109,
+          0.348,
+          0.9969879518072289,
+          0.508
+        ]
+      ],
+      "area": 0.034698795180722886,
+      "wh": [
+        332,
+        500
+      ],
+      "oid": "1312403",
+      "att": true,
+      "direct": true,
+      "program": "select: television (1312403)->query: hposition [0]"
+    },
+    "pair": 41,
+    "order": "hc"
+  },
+  {
+    "iid": "2352617",
+    "g": "apart",
+    "c": {
+      "iid": "2352617",
+      "sid": "15586314",
+      "answer": "brown",
+      "q": "Which color do you think is the armchair?",
+      "cat": "color",
+      "ids": [
+        "1742009"
+      ],
+      "boxes": [
+        [
+          0.752,
+          0.27466666666666667,
+          0.96,
+          0.47733333333333333
+        ]
+      ],
+      "area": 0.04215466666666666,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "1742009",
+      "att": true,
+      "direct": true,
+      "program": "select: armchair (1742009)->query: color [0]"
+    },
+    "h": {
+      "iid": "2352617",
+      "sid": "15586504",
+      "answer": "left",
+      "q": "On which side is the nightstand?",
+      "cat": "hposition",
+      "ids": [
+        "1972539"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.4186666666666667,
+          0.088,
+          0.8053333333333333
+        ]
+      ],
+      "area": 0.03402666666666666,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "1972539",
+      "att": true,
+      "direct": true,
+      "program": "select: nightstand (1972539)->query: hposition [0]"
+    },
+    "pair": 17,
+    "order": "hc"
+  },
+  {
+    "iid": "498003",
+    "g": "apart",
+    "c": {
+      "iid": "498003",
+      "sid": "16916151",
+      "answer": "red",
+      "q": "What color is the robe?",
+      "cat": "color",
+      "ids": [
+        "1039228"
+      ],
+      "boxes": [
+        [
+          0.3876953125,
+          0.40702781844802344,
+          0.6572265625,
+          0.7525622254758418
+        ]
+      ],
+      "area": 0.09313232064421668,
+      "wh": [
+        1024,
+        683
+      ],
+      "oid": "1039228",
+      "att": true,
+      "direct": true,
+      "program": "select: robe (1039228)->query: color [0]"
+    },
+    "h": {
+      "iid": "498003",
+      "sid": "16916166",
+      "answer": "right",
+      "q": "Which side is the house on?",
+      "cat": "hposition",
+      "ids": [
+        "1039234"
+      ],
+      "boxes": [
+        [
+          0.7373046875,
+          0.465592972181552,
+          1.0,
+          0.7144948755490483
+        ]
+      ],
+      "area": 0.06538536328696926,
+      "wh": [
+        1024,
+        683
+      ],
+      "oid": "1039234",
+      "att": true,
+      "direct": true,
+      "program": "select: house (1039234)->query: hposition [0]"
+    },
+    "pair": 28,
+    "order": "ch"
+  },
+  {
+    "iid": "2366967",
+    "g": "same",
+    "c": {
+      "iid": "2366967",
+      "sid": "08443962",
+      "answer": "white",
+      "q": "What is the color of the clock?",
+      "cat": "color",
+      "ids": [
+        "753242"
+      ],
+      "boxes": [
+        [
+          0.666,
+          0.3315508021390374,
+          0.812,
+          0.5240641711229946
+        ]
+      ],
+      "area": 0.028106951871657758,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "753242",
+      "att": true,
+      "direct": true,
+      "program": "select: clock (753242)->query: color [0]"
+    },
+    "h": {
+      "iid": "2366967",
+      "sid": "08443936",
+      "answer": "right",
+      "q": "On which side of the picture is the clock?",
+      "cat": "hposition",
+      "ids": [
+        "753242"
+      ],
+      "boxes": [
+        [
+          0.666,
+          0.3315508021390374,
+          0.812,
+          0.5240641711229946
+        ]
+      ],
+      "area": 0.028106951871657758,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "753242",
+      "att": true,
+      "direct": true,
+      "program": "select: clock (753242)->query: hposition [0]"
+    },
+    "pair": 47,
+    "order": "hc"
+  },
+  {
+    "iid": "2340541",
+    "g": "apart",
+    "c": {
+      "iid": "2340541",
+      "sid": "12701569",
+      "answer": "purple",
+      "q": "What is the color of the book?",
+      "cat": "color",
+      "ids": [
+        "2705037"
+      ],
+      "boxes": [
+        [
+          0.742,
+          0.6227544910179641,
+          0.964,
+          1.0
+        ]
+      ],
+      "area": 0.08374850299401196,
+      "wh": [
+        500,
+        334
+      ],
+      "oid": "2705037",
+      "att": true,
+      "direct": true,
+      "program": "select: book (2705037)->query: color [0]"
+    },
+    "h": {
+      "iid": "2340541",
+      "sid": "12701682",
+      "answer": "left",
+      "q": "In which part of the photo is the cabbage?",
+      "cat": "hposition",
+      "ids": [
+        "2118822"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.11077844311377245,
+          0.232,
+          0.5179640718562875
+        ]
+      ],
+      "area": 0.09446706586826349,
+      "wh": [
+        500,
+        334
+      ],
+      "oid": "2118822",
+      "att": true,
+      "direct": true,
+      "program": "select: cabbage (2118822)->query: hposition [0]"
+    },
+    "pair": 14,
+    "order": "ch"
+  },
+  {
+    "iid": "1591829",
+    "g": "same",
+    "c": {
+      "iid": "1591829",
+      "sid": "10918418",
+      "answer": "brown",
+      "q": "What is the color of the hydrant?",
+      "cat": "color",
+      "ids": [
+        "1604075"
+      ],
+      "boxes": [
+        [
+          0.14453125,
+          0.5380859375,
+          0.2877604166666667,
+          0.83984375
+        ]
+      ],
+      "area": 0.04322052001953126,
+      "wh": [
+        768,
+        1024
+      ],
+      "oid": "1604075",
+      "att": true,
+      "direct": true,
+      "program": "select: fire hydrant (1604075)->query: color [0]"
+    },
+    "h": {
+      "iid": "1591829",
+      "sid": "10918413",
+      "answer": "left",
+      "q": "On which side is the fire hydrant?",
+      "cat": "hposition",
+      "ids": [
+        "1604075"
+      ],
+      "boxes": [
+        [
+          0.14453125,
+          0.5380859375,
+          0.2877604166666667,
+          0.83984375
+        ]
+      ],
+      "area": 0.04322052001953126,
+      "wh": [
+        768,
+        1024
+      ],
+      "oid": "1604075",
+      "att": true,
+      "direct": true,
+      "program": "select: fire hydrant (1604075)->query: hposition [0]"
+    },
+    "pair": 17,
+    "order": "hc"
+  },
+  {
+    "iid": "2388665",
+    "g": "apart",
+    "c": {
+      "iid": "2388665",
+      "sid": "17107753",
+      "answer": "black",
+      "q": "What color is the headboard?",
+      "cat": "color",
+      "ids": [
+        "1267467"
+      ],
+      "boxes": [
+        [
+          0.116,
+          0.2732732732732733,
+          0.424,
+          0.6186186186186187
+        ]
+      ],
+      "area": 0.10636636636636637,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1267467",
+      "att": true,
+      "direct": true,
+      "program": "select: headboard (1267467)->query: color [0]"
+    },
+    "h": {
+      "iid": "2388665",
+      "sid": "17107947",
+      "answer": "right",
+      "q": "Which side of the photo are the blinds on?",
+      "cat": "hposition",
+      "ids": [
+        "1267470"
+      ],
+      "boxes": [
+        [
+          0.606,
+          0.2912912912912913,
+          0.852,
+          0.5885885885885885
+        ]
+      ],
+      "area": 0.07313513513513513,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1267470",
+      "att": true,
+      "direct": true,
+      "program": "select: blinds (1267470)->query: hposition [0]"
+    },
+    "pair": 32,
+    "order": "ch"
+  },
+  {
+    "iid": "2355481",
+    "g": "apart",
+    "c": {
+      "iid": "2355481",
+      "sid": "0038529",
+      "answer": "green",
+      "q": "What color are the curtains?",
+      "cat": "color",
+      "ids": [
+        "1667436"
+      ],
+      "boxes": [
+        [
+          0.72,
+          0.04804804804804805,
+          0.818,
+          0.1981981981981982
+        ]
+      ],
+      "area": 0.014714714714714711,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1667436",
+      "att": true,
+      "direct": true,
+      "program": "select: curtains (1667436)->query: color [0]"
+    },
+    "h": {
+      "iid": "2355481",
+      "sid": "0038628",
+      "answer": "left",
+      "q": "On which side of the picture is the train?",
+      "cat": "hposition",
+      "ids": [
+        "2508963"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.3003003003003003,
+          0.256,
+          0.3663663663663664
+        ]
+      ],
+      "area": 0.016912912912912914,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "2508963",
+      "att": true,
+      "direct": true,
+      "program": "select: train (2508963)->query: hposition [0]"
+    },
+    "pair": 5,
+    "order": "hc"
+  },
+  {
+    "iid": "2374179",
+    "g": "same",
+    "c": {
+      "iid": "2374179",
+      "sid": "08967578",
+      "answer": "white",
+      "q": "What color is the umbrella?",
+      "cat": "color",
+      "ids": [
+        "728321"
+      ],
+      "boxes": [
+        [
+          0.582,
+          0.21066666666666667,
+          0.828,
+          0.3546666666666667
+        ]
+      ],
+      "area": 0.035424000000000004,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "728321",
+      "att": true,
+      "direct": true,
+      "program": "select: umbrella (728321)->query: color [0]"
+    },
+    "h": {
+      "iid": "2374179",
+      "sid": "08967571",
+      "answer": "right",
+      "q": "On which side of the picture is the umbrella?",
+      "cat": "hposition",
+      "ids": [
+        "728321"
+      ],
+      "boxes": [
+        [
+          0.582,
+          0.21066666666666667,
+          0.828,
+          0.3546666666666667
+        ]
+      ],
+      "area": 0.035424000000000004,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "728321",
+      "att": true,
+      "direct": true,
+      "program": "select: umbrella (728321)->query: hposition [0]"
+    },
+    "pair": 41,
+    "order": "hc"
+  },
+  {
+    "iid": "2385866",
+    "g": "same",
+    "c": {
+      "iid": "2385866",
+      "sid": "17336118",
+      "answer": "gray",
+      "q": "What is the color of the telephone?",
+      "cat": "color",
+      "ids": [
+        "1292060"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.6453333333333333,
+          0.084,
+          0.8026666666666666
+        ]
+      ],
+      "area": 0.013216,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "1292060",
+      "att": true,
+      "direct": true,
+      "program": "select: phone (1292060)->query: color [0]"
+    },
+    "h": {
+      "iid": "2385866",
+      "sid": "17336110",
+      "answer": "left",
+      "q": "On which side of the image is the telephone?",
+      "cat": "hposition",
+      "ids": [
+        "1292060"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.6453333333333333,
+          0.084,
+          0.8026666666666666
+        ]
+      ],
+      "area": 0.013216,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "1292060",
+      "att": true,
+      "direct": true,
+      "program": "select: phone (1292060)->query: hposition [0]"
+    },
+    "pair": 6,
+    "order": "ch"
+  },
+  {
+    "iid": "2370435",
+    "g": "apart",
+    "c": {
+      "iid": "2370435",
+      "sid": "0693364",
+      "answer": "white",
+      "q": "What color is the toilet seat?",
+      "cat": "color",
+      "ids": [
+        "2288338"
+      ],
+      "boxes": [
+        [
+          0.36,
+          0.472,
+          0.5333333333333333,
+          0.53
+        ]
+      ],
+      "area": 0.010053333333333343,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "2288338",
+      "att": true,
+      "direct": true,
+      "program": "select: toilet seat (2288338)->query: color [0]"
+    },
+    "h": {
+      "iid": "2370435",
+      "sid": "0693265",
+      "answer": "left",
+      "q": "On which side is the towel dispenser?",
+      "cat": "hposition",
+      "ids": [
+        "1775985"
+      ],
+      "boxes": [
+        [
+          0.22666666666666666,
+          0.072,
+          0.3626666666666667,
+          0.172
+        ]
+      ],
+      "area": 0.013600000000000003,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "1775985",
+      "att": true,
+      "direct": true,
+      "program": "select: towel dispenser (1775985)->query: hposition [0]"
+    },
+    "pair": 13,
+    "order": "hc"
+  },
+  {
+    "iid": "1592361",
+    "g": "apart",
+    "c": {
+      "iid": "1592361",
+      "sid": "021009175",
+      "answer": "white",
+      "q": "What is the color of the shirt?",
+      "cat": "color",
+      "ids": [
+        "1608755"
+      ],
+      "boxes": [
+        [
+          0.57421875,
+          0.4927536231884058,
+          0.8193359375,
+          0.9826086956521739
+        ]
+      ],
+      "area": 0.12007189764492752,
+      "wh": [
+        1024,
+        690
+      ],
+      "oid": "1608755",
+      "att": true,
+      "direct": true,
+      "program": "select: shirt (1608755)->query: color [0]"
+    },
+    "h": {
+      "iid": "1592361",
+      "sid": "021009106",
+      "answer": "left",
+      "q": "On which side is the man?",
+      "cat": "hposition",
+      "ids": [
+        "1608760"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.3333333333333333,
+          0.1689453125,
+          0.9710144927536232
+        ]
+      ],
+      "area": 0.10773324275362318,
+      "wh": [
+        1024,
+        690
+      ],
+      "oid": "1608760",
+      "att": true,
+      "direct": true,
+      "program": "select: man (1608760)->query: hposition [0]"
+    },
+    "pair": 9,
+    "order": "hc"
+  },
+  {
+    "iid": "2327598",
+    "g": "same",
+    "c": {
+      "iid": "2327598",
+      "sid": "011021728",
+      "answer": "gray",
+      "q": "Which color is the umbrella?",
+      "cat": "color",
+      "ids": [
+        "3968604"
+      ],
+      "boxes": [
+        [
+          0.15,
+          0.074,
+          0.408,
+          0.254
+        ]
+      ],
+      "area": 0.04644,
+      "wh": [
+        500,
+        500
+      ],
+      "oid": "3968604",
+      "att": true,
+      "direct": true,
+      "program": "select: umbrella (3968604)->query: color [0]"
+    },
+    "h": {
+      "iid": "2327598",
+      "sid": "011021720",
+      "answer": "left",
+      "q": "On which side of the image is the umbrella?",
+      "cat": "hposition",
+      "ids": [
+        "3968604"
+      ],
+      "boxes": [
+        [
+          0.15,
+          0.074,
+          0.408,
+          0.254
+        ]
+      ],
+      "area": 0.04644,
+      "wh": [
+        500,
+        500
+      ],
+      "oid": "3968604",
+      "att": true,
+      "direct": true,
+      "program": "select: umbrella (3968604)->query: hposition [0]"
+    },
+    "pair": 7,
+    "order": "hc"
+  },
+  {
+    "iid": "2346071",
+    "g": "apart",
+    "c": {
+      "iid": "2346071",
+      "sid": "05864015",
+      "answer": "brown",
+      "q": "What color is the jacket?",
+      "cat": "color",
+      "ids": [
+        "2468355"
+      ],
+      "boxes": [
+        [
+          0.136,
+          0.30133333333333334,
+          0.382,
+          0.688
+        ]
+      ],
+      "area": 0.09511999999999998,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "2468355",
+      "att": true,
+      "direct": true,
+      "program": "select: jacket (2468355)->query: color [0]"
+    },
+    "h": {
+      "iid": "2346071",
+      "sid": "05863878",
+      "answer": "right",
+      "q": "In which part of the picture is the end table?",
+      "cat": "hposition",
+      "ids": [
+        "2316644"
+      ],
+      "boxes": [
+        [
+          0.732,
+          0.536,
+          0.936,
+          0.8186666666666667
+        ]
+      ],
+      "area": 0.057664000000000014,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "2316644",
+      "att": true,
+      "direct": true,
+      "program": "select: end table (2316644)->query: hposition [0]"
+    },
+    "pair": 36,
+    "order": "ch"
+  },
+  {
+    "iid": "2373283",
+    "g": "apart",
+    "c": {
+      "iid": "2373283",
+      "sid": "07649894",
+      "answer": "orange",
+      "q": "What is the color of the shirt?",
+      "cat": "color",
+      "ids": [
+        "1709705"
+      ],
+      "boxes": [
+        [
+          0.486,
+          0.26331360946745563,
+          0.64,
+          0.5118343195266272
+        ]
+      ],
+      "area": 0.038272189349112425,
+      "wh": [
+        500,
+        338
+      ],
+      "oid": "1709705",
+      "att": true,
+      "direct": true,
+      "program": "select: shirt (1709705)->query: color [0]"
+    },
+    "h": {
+      "iid": "2373283",
+      "sid": "07649838",
+      "answer": "left",
+      "q": "On which side is the guy?",
+      "cat": "hposition",
+      "ids": [
+        "2062352"
+      ],
+      "boxes": [
+        [
+          0.112,
+          0.3165680473372781,
+          0.204,
+          0.5591715976331361
+        ]
+      ],
+      "area": 0.02231952662721893,
+      "wh": [
+        500,
+        338
+      ],
+      "oid": "2062352",
+      "att": true,
+      "direct": true,
+      "program": "select: guy (2062352)->query: hposition [0]"
+    },
+    "pair": 19,
+    "order": "hc"
+  },
+  {
+    "iid": "2387032",
+    "g": "apart",
+    "c": {
+      "iid": "2387032",
+      "sid": "14305498",
+      "answer": "gray",
+      "q": "What do you think is the color of the table?",
+      "cat": "color",
+      "ids": [
+        "679526"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.23466666666666666,
+          0.258,
+          0.6213333333333333
+        ]
+      ],
+      "area": 0.09975999999999999,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "679526",
+      "att": true,
+      "direct": true,
+      "program": "select: table (679526)->query: color [0]"
+    },
+    "h": {
+      "iid": "2387032",
+      "sid": "14305703",
+      "answer": "left",
+      "q": "On which side of the photo is the rug?",
+      "cat": "hposition",
+      "ids": [
+        "679528"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.696,
+          0.306,
+          1.0
+        ]
+      ],
+      "area": 0.09302400000000001,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "679528",
+      "att": true,
+      "direct": true,
+      "program": "select: rug (679528)->query: hposition [0]"
+    },
+    "pair": 8,
+    "order": "ch"
+  },
+  {
+    "iid": "2369789",
+    "g": "same",
+    "c": {
+      "iid": "2369789",
+      "sid": "13454995",
+      "answer": "brown",
+      "q": "What color are the cabinets?",
+      "cat": "color",
+      "ids": [
+        "2434720"
+      ],
+      "boxes": [
+        [
+          0.724,
+          0.7297297297297297,
+          0.956,
+          0.990990990990991
+        ]
+      ],
+      "area": 0.06061261261261261,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "2434720",
+      "att": true,
+      "direct": true,
+      "program": "select: cabinets (2434720)->query: color [0]"
+    },
+    "h": {
+      "iid": "2369789",
+      "sid": "13454988",
+      "answer": "right",
+      "q": "Which side of the image are the cabinets on?",
+      "cat": "hposition",
+      "ids": [
+        "2434720"
+      ],
+      "boxes": [
+        [
+          0.724,
+          0.7297297297297297,
+          0.956,
+          0.990990990990991
+        ]
+      ],
+      "area": 0.06061261261261261,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "2434720",
+      "att": true,
+      "direct": true,
+      "program": "select: cabinets (2434720)->query: hposition [0]"
+    },
+    "pair": 36,
+    "order": "ch"
+  },
+  {
+    "iid": "2359495",
+    "g": "apart",
+    "c": {
+      "iid": "2359495",
+      "sid": "18895875",
+      "answer": "red",
+      "q": "Which color is the vest?",
+      "cat": "color",
+      "ids": [
+        "792887"
+      ],
+      "boxes": [
+        [
+          0.028,
+          0.4186666666666667,
+          0.202,
+          0.736
+        ]
+      ],
+      "area": 0.055216,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "792887",
+      "att": true,
+      "direct": true,
+      "program": "select: vest (792887)->query: color [0]"
+    },
+    "h": {
+      "iid": "2359495",
+      "sid": "18895951",
+      "answer": "right",
+      "q": "On which side of the photo is the woman?",
+      "cat": "hposition",
+      "ids": [
+        "792891"
+      ],
+      "boxes": [
+        [
+          0.638,
+          0.344,
+          0.852,
+          0.9973333333333333
+        ]
+      ],
+      "area": 0.13981333333333332,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "792891",
+      "att": true,
+      "direct": true,
+      "program": "select: woman (792891)->query: hposition [0]"
+    },
+    "pair": 45,
+    "order": "hc"
+  },
+  {
+    "iid": "1592403",
+    "g": "same",
+    "c": {
+      "iid": "1592403",
+      "sid": "05280918",
+      "answer": "orange",
+      "q": "What is the color of the bag?",
+      "cat": "color",
+      "ids": [
+        "4442170"
+      ],
+      "boxes": [
+        [
+          0.20353982300884957,
+          0.53515625,
+          0.3274336283185841,
+          0.7255859375
+        ]
+      ],
+      "area": 0.023593058628318585,
+      "wh": [
+        904,
+        1024
+      ],
+      "oid": "4442170",
+      "att": true,
+      "direct": true,
+      "program": "select: bag (4442170)->query: color [0]"
+    },
+    "h": {
+      "iid": "1592403",
+      "sid": "05280912",
+      "answer": "left",
+      "q": "Which side of the image is the bag on?",
+      "cat": "hposition",
+      "ids": [
+        "4442170"
+      ],
+      "boxes": [
+        [
+          0.20353982300884957,
+          0.53515625,
+          0.3274336283185841,
+          0.7255859375
+        ]
+      ],
+      "area": 0.023593058628318585,
+      "wh": [
+        904,
+        1024
+      ],
+      "oid": "4442170",
+      "att": true,
+      "direct": true,
+      "program": "select: bag (4442170)->query: hposition [0]"
+    },
+    "pair": 16,
+    "order": "ch"
+  },
+  {
+    "iid": "2383696",
+    "g": "apart",
+    "c": {
+      "iid": "2383696",
+      "sid": "15887013",
+      "answer": "gray",
+      "q": "Which color is the sail?",
+      "cat": "color",
+      "ids": [
+        "530848"
+      ],
+      "boxes": [
+        [
+          0.504,
+          0.39520958083832336,
+          0.604,
+          0.6946107784431138
+        ]
+      ],
+      "area": 0.02994011976047904,
+      "wh": [
+        500,
+        334
+      ],
+      "oid": "530848",
+      "att": true,
+      "direct": true,
+      "program": "select: sail (530848)->query: color [0]"
+    },
+    "h": {
+      "iid": "2383696",
+      "sid": "15887159",
+      "answer": "left",
+      "q": "Which side of the picture is the bench on?",
+      "cat": "hposition",
+      "ids": [
+        "530843"
+      ],
+      "boxes": [
+        [
+          0.122,
+          0.7514970059880239,
+          0.342,
+          0.9011976047904192
+        ]
+      ],
+      "area": 0.03293413173652696,
+      "wh": [
+        500,
+        334
+      ],
+      "oid": "530843",
+      "att": true,
+      "direct": true,
+      "program": "select: bench (530843)->query: hposition [0]"
+    },
+    "pair": 7,
+    "order": "hc"
+  },
+  {
+    "iid": "2354084",
+    "g": "same",
+    "c": {
+      "iid": "2354084",
+      "sid": "02180902",
+      "answer": "black",
+      "q": "What color does the baseball have?",
+      "cat": "color",
+      "ids": [
+        "2254391"
+      ],
+      "boxes": [
+        [
+          0.6857749469214437,
+          0.576,
+          1.0,
+          0.844
+        ]
+      ],
+      "area": 0.0842123142250531,
+      "wh": [
+        471,
+        500
+      ],
+      "oid": "2254391",
+      "att": true,
+      "direct": true,
+      "program": "select: baseball (2254391)->query: color [0]"
+    },
+    "h": {
+      "iid": "2354084",
+      "sid": "02180898",
+      "answer": "right",
+      "q": "On which side of the photo is the baseball?",
+      "cat": "hposition",
+      "ids": [
+        "2254391"
+      ],
+      "boxes": [
+        [
+          0.6857749469214437,
+          0.576,
+          1.0,
+          0.844
+        ]
+      ],
+      "area": 0.0842123142250531,
+      "wh": [
+        471,
+        500
+      ],
+      "oid": "2254391",
+      "att": true,
+      "direct": true,
+      "program": "select: baseball (2254391)->query: hposition [0]"
+    },
+    "pair": 32,
+    "order": "ch"
+  },
+  {
+    "iid": "2337232",
+    "g": "same",
+    "c": {
+      "iid": "2337232",
+      "sid": "18582073",
+      "answer": "brown",
+      "q": "The curtains have what color?",
+      "cat": "color",
+      "ids": [
+        "2513982"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.14933333333333335,
+          0.164,
+          0.6026666666666667
+        ]
+      ],
+      "area": 0.07434666666666667,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "2513982",
+      "att": true,
+      "direct": true,
+      "program": "select: curtains (2513982)->query: color [0]"
+    },
+    "h": {
+      "iid": "2337232",
+      "sid": "18582070",
+      "answer": "left",
+      "q": "On which side of the photo are the curtains?",
+      "cat": "hposition",
+      "ids": [
+        "2513982"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.14933333333333335,
+          0.164,
+          0.6026666666666667
+        ]
+      ],
+      "area": 0.07434666666666667,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "2513982",
+      "att": true,
+      "direct": true,
+      "program": "select: curtains (2513982)->query: hposition [0]"
+    },
+    "pair": 1,
+    "order": "hc"
+  },
+  {
+    "iid": "2400997",
+    "g": "apart",
+    "c": {
+      "iid": "2400997",
+      "sid": "12318597",
+      "answer": "gray",
+      "q": "What is the color of the scarf?",
+      "cat": "color",
+      "ids": [
+        "1152795"
+      ],
+      "boxes": [
+        [
+          0.534,
+          0.23466666666666666,
+          0.644,
+          0.432
+        ]
+      ],
+      "area": 0.021706666666666662,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "1152795",
+      "att": true,
+      "direct": true,
+      "program": "select: scarf (1152795)->query: color [0]"
+    },
+    "h": {
+      "iid": "2400997",
+      "sid": "12318726",
+      "answer": "left",
+      "q": "On which side of the picture are the children?",
+      "cat": "hposition",
+      "ids": [
+        "1152811"
+      ],
+      "boxes": [
+        [
+          0.042,
+          0.37066666666666664,
+          0.098,
+          0.5893333333333334
+        ]
+      ],
+      "area": 0.012245333333333337,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "1152811",
+      "att": true,
+      "direct": true,
+      "program": "select: children (1152811)->query: hposition [0]"
+    },
+    "pair": 6,
+    "order": "ch"
+  },
+  {
+    "iid": "2377013",
+    "g": "apart",
+    "c": {
+      "iid": "2377013",
+      "sid": "19108283",
+      "answer": "beige",
+      "q": "What color are the chairs?",
+      "cat": "color",
+      "ids": [
+        "568392"
+      ],
+      "boxes": [
+        [
+          0.378,
+          0.6927710843373494,
+          0.682,
+          0.9969879518072289
+        ]
+      ],
+      "area": 0.09248192771084339,
+      "wh": [
+        500,
+        332
+      ],
+      "oid": "568392",
+      "att": true,
+      "direct": true,
+      "program": "select: chairs (568392)->query: color [0]"
+    },
+    "h": {
+      "iid": "2377013",
+      "sid": "19108353",
+      "answer": "right",
+      "q": "On which side of the photo is the lamp?",
+      "cat": "hposition",
+      "ids": [
+        "568390"
+      ],
+      "boxes": [
+        [
+          0.866,
+          0.3674698795180723,
+          0.94,
+          0.7710843373493976
+        ]
+      ],
+      "area": 0.029867469879518056,
+      "wh": [
+        500,
+        332
+      ],
+      "oid": "568390",
+      "att": true,
+      "direct": true,
+      "program": "select: lamp (568390)->query: hposition [0]"
+    },
+    "pair": 39,
+    "order": "hc"
+  },
+  {
+    "iid": "2356290",
+    "g": "same",
+    "c": {
+      "iid": "2356290",
+      "sid": "05580154",
+      "answer": "tan",
+      "q": "What color does the couch have?",
+      "cat": "color",
+      "ids": [
+        "821882"
+      ],
+      "boxes": [
+        [
+          0.698,
+          0.49866666666666665,
+          0.998,
+          0.7546666666666667
+        ]
+      ],
+      "area": 0.07680000000000003,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "821882",
+      "att": true,
+      "direct": true,
+      "program": "select: couch (821882)->query: color [0]"
+    },
+    "h": {
+      "iid": "2356290",
+      "sid": "05580149",
+      "answer": "right",
+      "q": "On which side of the picture is the couch?",
+      "cat": "hposition",
+      "ids": [
+        "821882"
+      ],
+      "boxes": [
+        [
+          0.698,
+          0.49866666666666665,
+          0.998,
+          0.7546666666666667
+        ]
+      ],
+      "area": 0.07680000000000003,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "821882",
+      "att": true,
+      "direct": true,
+      "program": "select: couch (821882)->query: hposition [0]"
+    },
+    "pair": 27,
+    "order": "hc"
+  },
+  {
+    "iid": "2362153",
+    "g": "same",
+    "c": {
+      "iid": "2362153",
+      "sid": "14114120",
+      "answer": "blue",
+      "q": "What is the color of the bookshelf?",
+      "cat": "color",
+      "ids": [
+        "776766"
+      ],
+      "boxes": [
+        [
+          0.756,
+          0.15315315315315314,
+          0.958,
+          0.7537537537537538
+        ]
+      ],
+      "area": 0.1213213213213213,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "776766",
+      "att": true,
+      "direct": true,
+      "program": "select: bookshelf (776766)->query: color [0]"
+    },
+    "h": {
+      "iid": "2362153",
+      "sid": "14114115",
+      "answer": "right",
+      "q": "On which side of the picture is the bookshelf?",
+      "cat": "hposition",
+      "ids": [
+        "776766"
+      ],
+      "boxes": [
+        [
+          0.756,
+          0.15315315315315314,
+          0.958,
+          0.7537537537537538
+        ]
+      ],
+      "area": 0.1213213213213213,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "776766",
+      "att": true,
+      "direct": true,
+      "program": "select: bookshelf (776766)->query: hposition [0]"
+    },
+    "pair": 31,
+    "order": "hc"
+  },
+  {
+    "iid": "2371554",
+    "g": "apart",
+    "c": {
+      "iid": "2371554",
+      "sid": "03297682",
+      "answer": "orange",
+      "q": "What is the color of the couch?",
+      "cat": "color",
+      "ids": [
+        "739238"
+      ],
+      "boxes": [
+        [
+          0.852,
+          0.5662650602409639,
+          0.998,
+          0.7188755020080321
+        ]
+      ],
+      "area": 0.022281124497991956,
+      "wh": [
+        500,
+        249
+      ],
+      "oid": "739238",
+      "att": true,
+      "direct": true,
+      "program": "select: couch (739238)->query: color [0]"
+    },
+    "h": {
+      "iid": "2371554",
+      "sid": "03297849",
+      "answer": "right",
+      "q": "Which side of the image is the dresser on?",
+      "cat": "hposition",
+      "ids": [
+        "739231"
+      ],
+      "boxes": [
+        [
+          0.69,
+          0.6144578313253012,
+          0.744,
+          0.8032128514056225
+        ]
+      ],
+      "area": 0.01019277108433736,
+      "wh": [
+        500,
+        249
+      ],
+      "oid": "739231",
+      "att": true,
+      "direct": true,
+      "program": "select: dresser (739231)->query: hposition [0]"
+    },
+    "pair": 34,
+    "order": "ch"
+  },
+  {
+    "iid": "2407481",
+    "g": "same",
+    "c": {
+      "iid": "2407481",
+      "sid": "12962513",
+      "answer": "red",
+      "q": "That chair is what color?",
+      "cat": "color",
+      "ids": [
+        "278667"
+      ],
+      "boxes": [
+        [
+          0.67,
+          0.7327327327327328,
+          0.896,
+          0.996996996996997
+        ]
+      ],
+      "area": 0.059723723723723705,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "278667",
+      "att": true,
+      "direct": true,
+      "program": "select: chair (278667)->query: color [0]"
+    },
+    "h": {
+      "iid": "2407481",
+      "sid": "12962486",
+      "answer": "right",
+      "q": "Which side is the chair on?",
+      "cat": "hposition",
+      "ids": [
+        "278667"
+      ],
+      "boxes": [
+        [
+          0.67,
+          0.7327327327327328,
+          0.896,
+          0.996996996996997
+        ]
+      ],
+      "area": 0.059723723723723705,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "278667",
+      "att": true,
+      "direct": true,
+      "program": "select: chair (278667)->query: hposition [0]"
+    },
+    "pair": 43,
+    "order": "hc"
+  },
+  {
+    "iid": "2386918",
+    "g": "same",
+    "c": {
+      "iid": "2386918",
+      "sid": "08842707",
+      "answer": "red",
+      "q": "Which color is that frisbee?",
+      "cat": "color",
+      "ids": [
+        "1281142"
+      ],
+      "boxes": [
+        [
+          0.102,
+          0.142,
+          0.216,
+          0.256
+        ]
+      ],
+      "area": 0.012996000000000002,
+      "wh": [
+        500,
+        500
+      ],
+      "oid": "1281142",
+      "att": true,
+      "direct": true,
+      "program": "select: frisbee (1281142)->query: color [0]"
+    },
+    "h": {
+      "iid": "2386918",
+      "sid": "08842697",
+      "answer": "left",
+      "q": "On which side of the image is the frisbee?",
+      "cat": "hposition",
+      "ids": [
+        "1281142"
+      ],
+      "boxes": [
+        [
+          0.102,
+          0.142,
+          0.216,
+          0.256
+        ]
+      ],
+      "area": 0.012996000000000002,
+      "wh": [
+        500,
+        500
+      ],
+      "oid": "1281142",
+      "att": true,
+      "direct": true,
+      "program": "select: frisbee (1281142)->query: hposition [0]"
+    },
+    "pair": 18,
+    "order": "ch"
+  },
+  {
+    "iid": "2385222",
+    "g": "apart",
+    "c": {
+      "iid": "2385222",
+      "sid": "10590269",
+      "answer": "blue",
+      "q": "What color is the tablecloth?",
+      "cat": "color",
+      "ids": [
+        "689249"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.794,
+          0.6133333333333333,
+          0.998
+        ]
+      ],
+      "area": 0.12511999999999995,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "689249",
+      "att": true,
+      "direct": true,
+      "program": "select: tablecloth (689249)->query: color [0]"
+    },
+    "h": {
+      "iid": "2385222",
+      "sid": "10590302",
+      "answer": "right",
+      "q": "On which side is the chair?",
+      "cat": "hposition",
+      "ids": [
+        "689259"
+      ],
+      "boxes": [
+        [
+          0.7466666666666667,
+          0.554,
+          0.888,
+          0.998
+        ]
+      ],
+      "area": 0.06275199999999999,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "689259",
+      "att": true,
+      "direct": true,
+      "program": "select: chair (689259)->query: hposition [0]"
+    },
+    "pair": 31,
+    "order": "hc"
+  },
+  {
+    "iid": "2334194",
+    "g": "apart",
+    "c": {
+      "iid": "2334194",
+      "sid": "06206219",
+      "answer": "green",
+      "q": "What color is the art work?",
+      "cat": "color",
+      "ids": [
+        "4657975"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.294,
+          0.112,
+          0.488
+        ]
+      ],
+      "area": 0.021728,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "4657975",
+      "att": true,
+      "direct": true,
+      "program": "select: artwork (4657975)->query: color [0]"
+    },
+    "h": {
+      "iid": "2334194",
+      "sid": "06206229",
+      "answer": "right",
+      "q": "Which side of the picture is the shelf on?",
+      "cat": "hposition",
+      "ids": [
+        "4657963"
+      ],
+      "boxes": [
+        [
+          0.8986666666666666,
+          0.646,
+          1.0,
+          0.782
+        ]
+      ],
+      "area": 0.013781333333333342,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "4657963",
+      "att": true,
+      "direct": true,
+      "program": "select: shelf (4657963)->query: hposition [0]"
+    },
+    "pair": 33,
+    "order": "hc"
+  },
+  {
+    "iid": "2321180",
+    "g": "apart",
+    "c": {
+      "iid": "2321180",
+      "sid": "1827723",
+      "answer": "silver",
+      "q": "What color is the mixer?",
+      "cat": "color",
+      "ids": [
+        "4209990"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.393048128342246,
+          0.072,
+          0.606951871657754
+        ]
+      ],
+      "area": 0.015401069518716575,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "4209990",
+      "att": true,
+      "direct": true,
+      "program": "select: mixer (4209990)->query: color [0]"
+    },
+    "h": {
+      "iid": "2321180",
+      "sid": "1827558",
+      "answer": "right",
+      "q": "Which side of the image is the kettle on?",
+      "cat": "hposition",
+      "ids": [
+        "4209941"
+      ],
+      "boxes": [
+        [
+          0.902,
+          0.4411764705882353,
+          1.0,
+          0.6550802139037433
+        ]
+      ],
+      "area": 0.02096256684491978,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "4209941",
+      "att": true,
+      "direct": true,
+      "program": "select: kettle (4209941)->query: hposition [0]"
+    },
+    "pair": 30,
+    "order": "ch"
+  },
+  {
+    "iid": "2379799",
+    "g": "same",
+    "c": {
+      "iid": "2379799",
+      "sid": "1669120",
+      "answer": "white",
+      "q": "Which color is the snowboard?",
+      "cat": "color",
+      "ids": [
+        "1354166"
+      ],
+      "boxes": [
+        [
+          0.604,
+          0.5641711229946524,
+          0.874,
+          0.8449197860962567
+        ]
+      ],
+      "area": 0.07580213903743316,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "1354166",
+      "att": true,
+      "direct": true,
+      "program": "select: snowboard (1354166)->query: color [0]"
+    },
+    "h": {
+      "iid": "2379799",
+      "sid": "1669113",
+      "answer": "right",
+      "q": "Which side of the photo is the snowboard on?",
+      "cat": "hposition",
+      "ids": [
+        "1354166"
+      ],
+      "boxes": [
+        [
+          0.604,
+          0.5641711229946524,
+          0.874,
+          0.8449197860962567
+        ]
+      ],
+      "area": 0.07580213903743316,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "1354166",
+      "att": true,
+      "direct": true,
+      "program": "select: snowboard (1354166)->query: hposition [0]"
+    },
+    "pair": 46,
+    "order": "ch"
+  },
+  {
+    "iid": "2357490",
+    "g": "same",
+    "c": {
+      "iid": "2357490",
+      "sid": "05474597",
+      "answer": "gray",
+      "q": "What color is that mouse pad?",
+      "cat": "color",
+      "ids": [
+        "2570575"
+      ],
+      "boxes": [
+        [
+          0.79,
+          0.3502673796791444,
+          0.96,
+          0.7406417112299465
+        ]
+      ],
+      "area": 0.06636363636363633,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "2570575",
+      "att": true,
+      "direct": true,
+      "program": "select: mouse pad (2570575)->query: color [0]"
+    },
+    "h": {
+      "iid": "2357490",
+      "sid": "05474594",
+      "answer": "right",
+      "q": "On which side of the photo is the mouse pad?",
+      "cat": "hposition",
+      "ids": [
+        "2570575"
+      ],
+      "boxes": [
+        [
+          0.79,
+          0.3502673796791444,
+          0.96,
+          0.7406417112299465
+        ]
+      ],
+      "area": 0.06636363636363633,
+      "wh": [
+        500,
+        374
+      ],
+      "oid": "2570575",
+      "att": true,
+      "direct": true,
+      "program": "select: mouse pad (2570575)->query: hposition [0]"
+    },
+    "pair": 44,
+    "order": "ch"
+  },
+  {
+    "iid": "2371241",
+    "g": "apart",
+    "c": {
+      "iid": "2371241",
+      "sid": "13324523",
+      "answer": "white",
+      "q": "Of which color is the ground?",
+      "cat": "color",
+      "ids": [
+        "2255212"
+      ],
+      "boxes": [
+        [
+          0.7094188376753507,
+          0.316,
+          0.9438877755511023,
+          0.54
+        ]
+      ],
+      "area": 0.05252104208416835,
+      "wh": [
+        499,
+        500
+      ],
+      "oid": "2255212",
+      "att": true,
+      "direct": true,
+      "program": "select: ground (2255212)->query: color [0]"
+    },
+    "h": {
+      "iid": "2371241",
+      "sid": "13324644",
+      "answer": "left",
+      "q": "On which side is the cauliflower?",
+      "cat": "hposition",
+      "ids": [
+        "2109202"
+      ],
+      "boxes": [
+        [
+          0.02404809619238477,
+          0.0,
+          0.4228456913827655,
+          0.17
+        ]
+      ],
+      "area": 0.06779559118236472,
+      "wh": [
+        499,
+        500
+      ],
+      "oid": "2109202",
+      "att": true,
+      "direct": true,
+      "program": "select: cauliflower (2109202)->query: hposition [0]"
+    },
+    "pair": 15,
+    "order": "hc"
+  },
+  {
+    "iid": "2347438",
+    "g": "apart",
+    "c": {
+      "iid": "2347438",
+      "sid": "13273429",
+      "answer": "red",
+      "q": "What color is the blanket?",
+      "cat": "color",
+      "ids": [
+        "1711713"
+      ],
+      "boxes": [
+        [
+          0.27627627627627627,
+          0.568,
+          0.6876876876876877,
+          0.652
+        ]
+      ],
+      "area": 0.03455855855855859,
+      "wh": [
+        333,
+        500
+      ],
+      "oid": "1711713",
+      "att": true,
+      "direct": true,
+      "program": "select: blanket (1711713)->query: color [0]"
+    },
+    "h": {
+      "iid": "2347438",
+      "sid": "13273608",
+      "answer": "right",
+      "q": "On which side of the image is the closet?",
+      "cat": "hposition",
+      "ids": [
+        "3611312"
+      ],
+      "boxes": [
+        [
+          0.918918918918919,
+          0.32,
+          0.990990990990991,
+          0.568
+        ]
+      ],
+      "area": 0.017873873873873854,
+      "wh": [
+        333,
+        500
+      ],
+      "oid": "3611312",
+      "att": true,
+      "direct": true,
+      "program": "select: closet (3611312)->query: hposition [0]"
+    },
+    "pair": 35,
+    "order": "hc"
+  },
+  {
+    "iid": "2336932",
+    "g": "apart",
+    "c": {
+      "iid": "2336932",
+      "sid": "11364209",
+      "answer": "green",
+      "q": "What color do you think the bowl is?",
+      "cat": "color",
+      "ids": [
+        "2684682"
+      ],
+      "boxes": [
+        [
+          0.46,
+          0.322,
+          0.566,
+          0.444
+        ]
+      ],
+      "area": 0.01293199999999999,
+      "wh": [
+        500,
+        500
+      ],
+      "oid": "2684682",
+      "att": true,
+      "direct": true,
+      "program": "select: bowl (2684682)->query: color [0]"
+    },
+    "h": {
+      "iid": "2336932",
+      "sid": "11364035",
+      "answer": "right",
+      "q": "On which side of the image is the lime?",
+      "cat": "hposition",
+      "ids": [
+        "2142129"
+      ],
+      "boxes": [
+        [
+          0.896,
+          0.368,
+          0.99,
+          0.502
+        ]
+      ],
+      "area": 0.012595999999999998,
+      "wh": [
+        500,
+        500
+      ],
+      "oid": "2142129",
+      "att": true,
+      "direct": true,
+      "program": "select: lime (2142129)->query: hposition [0]"
+    },
+    "pair": 38,
+    "order": "ch"
+  },
+  {
+    "iid": "2373210",
+    "g": "apart",
+    "c": {
+      "iid": "2373210",
+      "sid": "01906061",
+      "answer": "red",
+      "q": "What is the color of that hair?",
+      "cat": "color",
+      "ids": [
+        "733811"
+      ],
+      "boxes": [
+        [
+          0.3978494623655914,
+          0.16,
+          0.5440860215053763,
+          0.274
+        ]
+      ],
+      "area": 0.016670967741935487,
+      "wh": [
+        465,
+        500
+      ],
+      "oid": "733811",
+      "att": true,
+      "direct": true,
+      "program": "select: hair (733811)->query: color [0]"
+    },
+    "h": {
+      "iid": "2373210",
+      "sid": "01906037",
+      "answer": "left",
+      "q": "Which side of the photo is the ball on?",
+      "cat": "hposition",
+      "ids": [
+        "733800"
+      ],
+      "boxes": [
+        [
+          0.0967741935483871,
+          0.642,
+          0.3010752688172043,
+          0.822
+        ]
+      ],
+      "area": 0.03677419354838709,
+      "wh": [
+        465,
+        500
+      ],
+      "oid": "733800",
+      "att": true,
+      "direct": true,
+      "program": "select: ball (733800)->query: hposition [0]"
+    },
+    "pair": 0,
+    "order": "ch"
+  },
+  {
+    "iid": "2386698",
+    "g": "apart",
+    "c": {
+      "iid": "2386698",
+      "sid": "14446008",
+      "answer": "black",
+      "q": "What color is the shirt?",
+      "cat": "color",
+      "ids": [
+        "1283438"
+      ],
+      "boxes": [
+        [
+          0.256,
+          0.6044776119402985,
+          0.386,
+          0.9626865671641791
+        ]
+      ],
+      "area": 0.04656716417910448,
+      "wh": [
+        500,
+        134
+      ],
+      "oid": "1283438",
+      "att": true,
+      "direct": true,
+      "program": "select: shirt (1283438)->query: color [0]"
+    },
+    "h": {
+      "iid": "2386698",
+      "sid": "14446119",
+      "answer": "left",
+      "q": "On which side of the photo is the mirror?",
+      "cat": "hposition",
+      "ids": [
+        "1283433"
+      ],
+      "boxes": [
+        [
+          0.148,
+          0.0,
+          0.274,
+          0.3880597014925373
+        ]
+      ],
+      "area": 0.04889552238805971,
+      "wh": [
+        500,
+        134
+      ],
+      "oid": "1283433",
+      "att": true,
+      "direct": true,
+      "program": "select: mirror (1283433)->query: hposition [0]"
+    },
+    "pair": 22,
+    "order": "ch"
+  },
+  {
+    "iid": "85",
+    "g": "same",
+    "c": {
+      "iid": "85",
+      "sid": "07886749",
+      "answer": "gray",
+      "q": "What color is the chair?",
+      "cat": "color",
+      "ids": [
+        "4290368"
+      ],
+      "boxes": [
+        [
+          0.1825,
+          0.4785046728971963,
+          0.39,
+          0.8373831775700935
+        ]
+      ],
+      "area": 0.07446728971962618,
+      "wh": [
+        800,
+        535
+      ],
+      "oid": "4290368",
+      "att": true,
+      "direct": true,
+      "program": "select: chair (4290368)->query: color [0]"
+    },
+    "h": {
+      "iid": "85",
+      "sid": "07886746",
+      "answer": "left",
+      "q": "On which side of the photo is the chair?",
+      "cat": "hposition",
+      "ids": [
+        "4290368"
+      ],
+      "boxes": [
+        [
+          0.1825,
+          0.4785046728971963,
+          0.39,
+          0.8373831775700935
+        ]
+      ],
+      "area": 0.07446728971962618,
+      "wh": [
+        800,
+        535
+      ],
+      "oid": "4290368",
+      "att": true,
+      "direct": true,
+      "program": "select: chair (4290368)->query: hposition [0]"
+    },
+    "pair": 8,
+    "order": "ch"
+  },
+  {
+    "iid": "2358367",
+    "g": "same",
+    "c": {
+      "iid": "2358367",
+      "sid": "02946019",
+      "answer": "gray",
+      "q": "Which color is the container?",
+      "cat": "color",
+      "ids": [
+        "1695945"
+      ],
+      "boxes": [
+        [
+          0.7546666666666667,
+          0.18,
+          0.9973333333333333,
+          0.674
+        ]
+      ],
+      "area": 0.11987733333333331,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "1695945",
+      "att": true,
+      "direct": true,
+      "program": "select: container (1695945)->query: color [0]"
+    },
+    "h": {
+      "iid": "2358367",
+      "sid": "02946011",
+      "answer": "right",
+      "q": "On which side of the picture is the container?",
+      "cat": "hposition",
+      "ids": [
+        "1695945"
+      ],
+      "boxes": [
+        [
+          0.7546666666666667,
+          0.18,
+          0.9973333333333333,
+          0.674
+        ]
+      ],
+      "area": 0.11987733333333331,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "1695945",
+      "att": true,
+      "direct": true,
+      "program": "select: container (1695945)->query: hposition [0]"
+    },
+    "pair": 40,
+    "order": "ch"
+  },
+  {
+    "iid": "2390633",
+    "g": "apart",
+    "c": {
+      "iid": "2390633",
+      "sid": "15478470",
+      "answer": "yellow",
+      "q": "What color are the drapes?",
+      "cat": "color",
+      "ids": [
+        "495324"
+      ],
+      "boxes": [
+        [
+          0.554,
+          0.1494661921708185,
+          0.612,
+          0.40569395017793597
+        ]
+      ],
+      "area": 0.0148612099644128,
+      "wh": [
+        500,
+        281
+      ],
+      "oid": "495324",
+      "att": true,
+      "direct": true,
+      "program": "select: drapes (495324)->query: color [0]"
+    },
+    "h": {
+      "iid": "2390633",
+      "sid": "15478221",
+      "answer": "left",
+      "q": "On which side of the picture is the curtain?",
+      "cat": "hposition",
+      "ids": [
+        "495330"
+      ],
+      "boxes": [
+        [
+          0.098,
+          0.14590747330960854,
+          0.15,
+          0.43416370106761565
+        ]
+      ],
+      "area": 0.014989323843416365,
+      "wh": [
+        500,
+        281
+      ],
+      "oid": "495330",
+      "att": true,
+      "direct": true,
+      "program": "select: curtain (495330)->query: hposition [0]"
+    },
+    "pair": 10,
+    "order": "ch"
+  },
+  {
+    "iid": "1159721",
+    "g": "same",
+    "c": {
+      "iid": "1159721",
+      "sid": "10609914",
+      "answer": "green",
+      "q": "What color is that spoon?",
+      "cat": "color",
+      "ids": [
+        "4160738"
+      ],
+      "boxes": [
+        [
+          0.7372549019607844,
+          0.7158203125,
+          0.9006535947712418,
+          0.841796875
+        ]
+      ],
+      "area": 0.020584405637254898,
+      "wh": [
+        765,
+        1024
+      ],
+      "oid": "4160738",
+      "att": true,
+      "direct": true,
+      "program": "select: spoon (4160738)->query: color [0]"
+    },
+    "h": {
+      "iid": "1159721",
+      "sid": "10609904",
+      "answer": "right",
+      "q": "Which side of the picture is the spoon on?",
+      "cat": "hposition",
+      "ids": [
+        "4160738"
+      ],
+      "boxes": [
+        [
+          0.7372549019607844,
+          0.7158203125,
+          0.9006535947712418,
+          0.841796875
+        ]
+      ],
+      "area": 0.020584405637254898,
+      "wh": [
+        765,
+        1024
+      ],
+      "oid": "4160738",
+      "att": true,
+      "direct": true,
+      "program": "select: spoon (4160738)->query: hposition [0]"
+    },
+    "pair": 33,
+    "order": "hc"
+  },
+  {
+    "iid": "2405223",
+    "g": "same",
+    "c": {
+      "iid": "2405223",
+      "sid": "10130033",
+      "answer": "red",
+      "q": "What is the color of the bike?",
+      "cat": "color",
+      "ids": [
+        "333886"
+      ],
+      "boxes": [
+        [
+          0.176,
+          0.6952662721893491,
+          0.344,
+          0.834319526627219
+        ]
+      ],
+      "area": 0.023360946745562137,
+      "wh": [
+        500,
+        338
+      ],
+      "oid": "333886",
+      "att": true,
+      "direct": true,
+      "program": "select: bike (333886)->query: color [0]"
+    },
+    "h": {
+      "iid": "2405223",
+      "sid": "10130026",
+      "answer": "left",
+      "q": "On which side of the image is the bike?",
+      "cat": "hposition",
+      "ids": [
+        "333886"
+      ],
+      "boxes": [
+        [
+          0.176,
+          0.6952662721893491,
+          0.344,
+          0.834319526627219
+        ]
+      ],
+      "area": 0.023360946745562137,
+      "wh": [
+        500,
+        338
+      ],
+      "oid": "333886",
+      "att": true,
+      "direct": true,
+      "program": "select: bike (333886)->query: hposition [0]"
+    },
+    "pair": 0,
+    "order": "ch"
+  },
+  {
+    "iid": "2316836",
+    "g": "apart",
+    "c": {
+      "iid": "2316836",
+      "sid": "19900181",
+      "answer": "green",
+      "q": "What color are the flowers?",
+      "cat": "color",
+      "ids": [
+        "3725178"
+      ],
+      "boxes": [
+        [
+          0.322,
+          0.3736654804270463,
+          0.424,
+          0.5195729537366548
+        ]
+      ],
+      "area": 0.014882562277580065,
+      "wh": [
+        500,
+        281
+      ],
+      "oid": "3725178",
+      "att": true,
+      "direct": true,
+      "program": "select: flowers (3725178)->query: color [0]"
+    },
+    "h": {
+      "iid": "2316836",
+      "sid": "19900154",
+      "answer": "right",
+      "q": "On which side of the image are the bowls?",
+      "cat": "hposition",
+      "ids": [
+        "3337164"
+      ],
+      "boxes": [
+        [
+          0.662,
+          0.797153024911032,
+          0.766,
+          0.9217081850533808
+        ]
+      ],
+      "area": 0.012953736654804272,
+      "wh": [
+        500,
+        281
+      ],
+      "oid": "3337164",
+      "att": true,
+      "direct": true,
+      "program": "select: bowls (3337164)->query: hposition [0]"
+    },
+    "pair": 24,
+    "order": "ch"
+  },
+  {
+    "iid": "2395818",
+    "g": "apart",
+    "c": {
+      "iid": "2395818",
+      "sid": "18333235",
+      "answer": "brown",
+      "q": "What color is that gate?",
+      "cat": "color",
+      "ids": [
+        "450587"
+      ],
+      "boxes": [
+        [
+          0.22,
+          0.504,
+          0.39,
+          0.7333333333333333
+        ]
+      ],
+      "area": 0.03898666666666666,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "450587",
+      "att": true,
+      "direct": true,
+      "program": "select: gate (450587)->query: color [0]"
+    },
+    "h": {
+      "iid": "2395818",
+      "sid": "18333344",
+      "answer": "left",
+      "q": "On which side is the cabinet?",
+      "cat": "hposition",
+      "ids": [
+        "450593"
+      ],
+      "boxes": [
+        [
+          0.002,
+          0.448,
+          0.186,
+          0.5866666666666667
+        ]
+      ],
+      "area": 0.025514666666666665,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "450593",
+      "att": true,
+      "direct": true,
+      "program": "select: cabinet (450593)->query: hposition [0]"
+    },
+    "pair": 11,
+    "order": "hc"
+  },
+  {
+    "iid": "2320676",
+    "g": "same",
+    "c": {
+      "iid": "2320676",
+      "sid": "04547749",
+      "answer": "purple",
+      "q": "What color is the fence?",
+      "cat": "color",
+      "ids": [
+        "4228260"
+      ],
+      "boxes": [
+        [
+          0.692,
+          0.4186666666666667,
+          0.998,
+          0.8666666666666667
+        ]
+      ],
+      "area": 0.13708800000000002,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "4228260",
+      "att": true,
+      "direct": true,
+      "program": "select: fence (4228260)->query: color [0]"
+    },
+    "h": {
+      "iid": "2320676",
+      "sid": "04547744",
+      "answer": "right",
+      "q": "On which side is the fence?",
+      "cat": "hposition",
+      "ids": [
+        "4228260"
+      ],
+      "boxes": [
+        [
+          0.692,
+          0.4186666666666667,
+          0.998,
+          0.8666666666666667
+        ]
+      ],
+      "area": 0.13708800000000002,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "4228260",
+      "att": true,
+      "direct": true,
+      "program": "select: fence (4228260)->query: hposition [0]"
+    },
+    "pair": 37,
+    "order": "hc"
+  },
+  {
+    "iid": "2346877",
+    "g": "same",
+    "c": {
+      "iid": "2346877",
+      "sid": "14806632",
+      "answer": "green",
+      "q": "What is the color of the tent?",
+      "cat": "color",
+      "ids": [
+        "895746"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.3594306049822064,
+          0.122,
+          0.498220640569395
+        ]
+      ],
+      "area": 0.01693238434163701,
+      "wh": [
+        500,
+        281
+      ],
+      "oid": "895746",
+      "att": true,
+      "direct": true,
+      "program": "select: tent (895746)->query: color [0]"
+    },
+    "h": {
+      "iid": "2346877",
+      "sid": "14806612",
+      "answer": "left",
+      "q": "On which side of the image is the tent?",
+      "cat": "hposition",
+      "ids": [
+        "895746"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.3594306049822064,
+          0.122,
+          0.498220640569395
+        ]
+      ],
+      "area": 0.01693238434163701,
+      "wh": [
+        500,
+        281
+      ],
+      "oid": "895746",
+      "att": true,
+      "direct": true,
+      "program": "select: tent (895746)->query: hposition [0]"
+    },
+    "pair": 5,
+    "order": "hc"
+  },
+  {
+    "iid": "2339401",
+    "g": "same",
+    "c": {
+      "iid": "2339401",
+      "sid": "17755839",
+      "answer": "red",
+      "q": "Of what color is the pot?",
+      "cat": "color",
+      "ids": [
+        "951539"
+      ],
+      "boxes": [
+        [
+          0.85,
+          0.44266666666666665,
+          0.978,
+          0.5706666666666667
+        ]
+      ],
+      "area": 0.016384,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "951539",
+      "att": true,
+      "direct": true,
+      "program": "select: pot (951539)->query: color [0]"
+    },
+    "h": {
+      "iid": "2339401",
+      "sid": "17755813",
+      "answer": "right",
+      "q": "On which side is the pot?",
+      "cat": "hposition",
+      "ids": [
+        "951539"
+      ],
+      "boxes": [
+        [
+          0.85,
+          0.44266666666666665,
+          0.978,
+          0.5706666666666667
+        ]
+      ],
+      "area": 0.016384,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "951539",
+      "att": true,
+      "direct": true,
+      "program": "select: pot (951539)->query: hposition [0]"
+    },
+    "pair": 35,
+    "order": "hc"
+  },
+  {
+    "iid": "2378471",
+    "g": "apart",
+    "c": {
+      "iid": "2378471",
+      "sid": "16922088",
+      "answer": "yellow",
+      "q": "What color is that shirt?",
+      "cat": "color",
+      "ids": [
+        "559560"
+      ],
+      "boxes": [
+        [
+          0.304,
+          0.38666666666666666,
+          0.498,
+          0.6133333333333333
+        ]
+      ],
+      "area": 0.04397333333333333,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "559560",
+      "att": true,
+      "direct": true,
+      "program": "select: shirt (559560)->query: color [0]"
+    },
+    "h": {
+      "iid": "2378471",
+      "sid": "16922034",
+      "answer": "left",
+      "q": "On which side of the image is the cabinet?",
+      "cat": "hposition",
+      "ids": [
+        "559564"
+      ],
+      "boxes": [
+        [
+          0.026,
+          0.288,
+          0.242,
+          0.41333333333333333
+        ]
+      ],
+      "area": 0.027072000000000002,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "559564",
+      "att": true,
+      "direct": true,
+      "program": "select: cabinet (559564)->query: hposition [0]"
+    },
+    "pair": 20,
+    "order": "ch"
+  },
+  {
+    "iid": "2383984",
+    "g": "apart",
+    "c": {
+      "iid": "2383984",
+      "sid": "0464582",
+      "answer": "brown",
+      "q": "Which color is that side table?",
+      "cat": "color",
+      "ids": [
+        "1314657"
+      ],
+      "boxes": [
+        [
+          0.002,
+          0.6885593220338984,
+          0.36,
+          0.9216101694915254
+        ]
+      ],
+      "area": 0.08343220338983048,
+      "wh": [
+        500,
+        472
+      ],
+      "oid": "1314657",
+      "att": true,
+      "direct": true,
+      "program": "select: side table (1314657)->query: color [0]"
+    },
+    "h": {
+      "iid": "2383984",
+      "sid": "0464812",
+      "answer": "left",
+      "q": "On which side is the lamp?",
+      "cat": "hposition",
+      "ids": [
+        "1314658"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.1038135593220339,
+          0.426,
+          0.3432203389830508
+        ]
+      ],
+      "area": 0.10198728813559321,
+      "wh": [
+        500,
+        472
+      ],
+      "oid": "1314658",
+      "att": true,
+      "direct": true,
+      "program": "select: lamp (1314658)->query: hposition [0]"
+    },
+    "pair": 1,
+    "order": "hc"
+  },
+  {
+    "iid": "2401586",
+    "g": "apart",
+    "c": {
+      "iid": "2401586",
+      "sid": "18485879",
+      "answer": "gray",
+      "q": "What color is the counter?",
+      "cat": "color",
+      "ids": [
+        "398034"
+      ],
+      "boxes": [
+        [
+          0.658,
+          0.8346666666666667,
+          0.838,
+          0.96
+        ]
+      ],
+      "area": 0.022559999999999986,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "398034",
+      "att": true,
+      "direct": true,
+      "program": "select: counter (398034)->query: color [0]"
+    },
+    "h": {
+      "iid": "2401586",
+      "sid": "18485985",
+      "answer": "right",
+      "q": "On which side of the photo is the cabinet?",
+      "cat": "hposition",
+      "ids": [
+        "398025"
+      ],
+      "boxes": [
+        [
+          0.74,
+          0.31466666666666665,
+          0.808,
+          0.5253333333333333
+        ]
+      ],
+      "area": 0.014325333333333346,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "398025",
+      "att": true,
+      "direct": true,
+      "program": "select: cabinet (398025)->query: hposition [0]"
+    },
+    "pair": 25,
+    "order": "hc"
+  },
+  {
+    "iid": "2365742",
+    "g": "same",
+    "c": {
+      "iid": "2365742",
+      "sid": "1928535",
+      "answer": "red",
+      "q": "What is the color of that refrigerator?",
+      "cat": "color",
+      "ids": [
+        "632265"
+      ],
+      "boxes": [
+        [
+          0.758,
+          0.22522522522522523,
+          0.922,
+          0.5735735735735735
+        ]
+      ],
+      "area": 0.057129129129129125,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "632265",
+      "att": true,
+      "direct": true,
+      "program": "select: refrigerator (632265)->query: color [0]"
+    },
+    "h": {
+      "iid": "2365742",
+      "sid": "1928529",
+      "answer": "right",
+      "q": "On which side of the photo is the freezer?",
+      "cat": "hposition",
+      "ids": [
+        "632265"
+      ],
+      "boxes": [
+        [
+          0.758,
+          0.22522522522522523,
+          0.922,
+          0.5735735735735735
+        ]
+      ],
+      "area": 0.057129129129129125,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "632265",
+      "att": true,
+      "direct": true,
+      "program": "select: refrigerator (632265)->query: hposition [0]"
+    },
+    "pair": 28,
+    "order": "ch"
+  },
+  {
+    "iid": "2322532",
+    "g": "apart",
+    "c": {
+      "iid": "2322532",
+      "sid": "04110646",
+      "answer": "yellow",
+      "q": "What color is the lamp?",
+      "cat": "color",
+      "ids": [
+        "991481"
+      ],
+      "boxes": [
+        [
+          0.816,
+          0.254,
+          0.9333333333333333,
+          0.468
+        ]
+      ],
+      "area": 0.02510933333333335,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "991481",
+      "att": true,
+      "direct": true,
+      "program": "select: lamp (991481)->query: color [0]"
+    },
+    "h": {
+      "iid": "2322532",
+      "sid": "04110699",
+      "answer": "left",
+      "q": "On which side of the image is the mirror?",
+      "cat": "hposition",
+      "ids": [
+        "991472"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.336,
+          0.22133333333333333,
+          0.64
+        ]
+      ],
+      "area": 0.06728533333333334,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "991472",
+      "att": true,
+      "direct": true,
+      "program": "select: mirror (991472)->query: hposition [0]"
+    },
+    "pair": 21,
+    "order": "hc"
+  },
+  {
+    "iid": "2406719",
+    "g": "same",
+    "c": {
+      "iid": "2406719",
+      "sid": "07490017",
+      "answer": "blue",
+      "q": "What color do you think the sheet has?",
+      "cat": "color",
+      "ids": [
+        "291252"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.0026666666666666666,
+          0.39,
+          0.6026666666666667
+        ]
+      ],
+      "area": 0.23399999999999999,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "291252",
+      "att": true,
+      "direct": true,
+      "program": "select: sheet (291252)->query: color [0]"
+    },
+    "h": {
+      "iid": "2406719",
+      "sid": "07490013",
+      "answer": "left",
+      "q": "On which side of the image is the sheet?",
+      "cat": "hposition",
+      "ids": [
+        "291252"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.0026666666666666666,
+          0.39,
+          0.6026666666666667
+        ]
+      ],
+      "area": 0.23399999999999999,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "291252",
+      "att": true,
+      "direct": true,
+      "program": "select: sheet (291252)->query: hposition [0]"
+    },
+    "pair": 12,
+    "order": "ch"
+  },
+  {
+    "iid": "2350116",
+    "g": "apart",
+    "c": {
+      "iid": "2350116",
+      "sid": "05481819",
+      "answer": "orange",
+      "q": "The pants have which color?",
+      "cat": "color",
+      "ids": [
+        "2894468"
+      ],
+      "boxes": [
+        [
+          0.214,
+          0.6606060606060606,
+          0.33,
+          0.896969696969697
+        ]
+      ],
+      "area": 0.02741818181818182,
+      "wh": [
+        500,
+        330
+      ],
+      "oid": "2894468",
+      "att": true,
+      "direct": true,
+      "program": "select: pants (2894468)->query: color [0]"
+    },
+    "h": {
+      "iid": "2350116",
+      "sid": "05481736",
+      "answer": "left",
+      "q": "On which side are the skis?",
+      "cat": "hposition",
+      "ids": [
+        "3304087"
+      ],
+      "boxes": [
+        [
+          0.172,
+          0.9030303030303031,
+          0.4,
+          1.0
+        ]
+      ],
+      "area": 0.022109090909090905,
+      "wh": [
+        500,
+        330
+      ],
+      "oid": "3304087",
+      "att": true,
+      "direct": true,
+      "program": "select: skis (3304087)->query: hposition [0]"
+    },
+    "pair": 16,
+    "order": "ch"
+  },
+  {
+    "iid": "2352581",
+    "g": "same",
+    "c": {
+      "iid": "2352581",
+      "sid": "06621634",
+      "answer": "green",
+      "q": "What color is the bench?",
+      "cat": "color",
+      "ids": [
+        "1676665"
+      ],
+      "boxes": [
+        [
+          0.68,
+          0.7327327327327328,
+          0.824,
+          0.8138138138138138
+        ]
+      ],
+      "area": 0.011675675675675661,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1676665",
+      "att": true,
+      "direct": true,
+      "program": "select: bench (1676665)->query: color [0]"
+    },
+    "h": {
+      "iid": "2352581",
+      "sid": "06621625",
+      "answer": "right",
+      "q": "On which side of the picture is the bench?",
+      "cat": "hposition",
+      "ids": [
+        "1676665"
+      ],
+      "boxes": [
+        [
+          0.68,
+          0.7327327327327328,
+          0.824,
+          0.8138138138138138
+        ]
+      ],
+      "area": 0.011675675675675661,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1676665",
+      "att": true,
+      "direct": true,
+      "program": "select: bench (1676665)->query: hposition [0]"
+    },
+    "pair": 38,
+    "order": "ch"
+  },
+  {
+    "iid": "2368098",
+    "g": "same",
+    "c": {
+      "iid": "2368098",
+      "sid": "181006773",
+      "answer": "green",
+      "q": "What color is the helmet?",
+      "cat": "color",
+      "ids": [
+        "748266"
+      ],
+      "boxes": [
+        [
+          0.876,
+          0.04,
+          0.996,
+          0.168
+        ]
+      ],
+      "area": 0.01536,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "748266",
+      "att": true,
+      "direct": true,
+      "program": "select: helmet (748266)->query: color [0]"
+    },
+    "h": {
+      "iid": "2368098",
+      "sid": "181006767",
+      "answer": "right",
+      "q": "On which side of the picture is the helmet?",
+      "cat": "hposition",
+      "ids": [
+        "748266"
+      ],
+      "boxes": [
+        [
+          0.876,
+          0.04,
+          0.996,
+          0.168
+        ]
+      ],
+      "area": 0.01536,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "748266",
+      "att": true,
+      "direct": true,
+      "program": "select: helmet (748266)->query: hposition [0]"
+    },
+    "pair": 24,
+    "order": "ch"
+  },
+  {
+    "iid": "2410156",
+    "g": "same",
+    "c": {
+      "iid": "2410156",
+      "sid": "16677049",
+      "answer": "pink",
+      "q": "What color is the hydrant?",
+      "cat": "color",
+      "ids": [
+        "224674"
+      ],
+      "boxes": [
+        [
+          0.718,
+          0.5573333333333333,
+          0.858,
+          0.8533333333333334
+        ]
+      ],
+      "area": 0.04144000000000001,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "224674",
+      "att": true,
+      "direct": true,
+      "program": "select: fire hydrant (224674)->query: color [0]"
+    },
+    "h": {
+      "iid": "2410156",
+      "sid": "16677046",
+      "answer": "right",
+      "q": "On which side of the image is the fire hydrant?",
+      "cat": "hposition",
+      "ids": [
+        "224674"
+      ],
+      "boxes": [
+        [
+          0.718,
+          0.5573333333333333,
+          0.858,
+          0.8533333333333334
+        ]
+      ],
+      "area": 0.04144000000000001,
+      "wh": [
+        500,
+        375
+      ],
+      "oid": "224674",
+      "att": true,
+      "direct": true,
+      "program": "select: fire hydrant (224674)->query: hposition [0]"
+    },
+    "pair": 26,
+    "order": "ch"
+  },
+  {
+    "iid": "2407473",
+    "g": "apart",
+    "c": {
+      "iid": "2407473",
+      "sid": "03623508",
+      "answer": "red",
+      "q": "Which color is the shirt?",
+      "cat": "color",
+      "ids": [
+        "278821"
+      ],
+      "boxes": [
+        [
+          0.494,
+          0.45794392523364486,
+          0.674,
+          0.6012461059190031
+        ]
+      ],
+      "area": 0.025794392523364486,
+      "wh": [
+        500,
+        321
+      ],
+      "oid": "278821",
+      "att": true,
+      "direct": true,
+      "program": "select: shirt (278821)->query: color [0]"
+    },
+    "h": {
+      "iid": "2407473",
+      "sid": "03623214",
+      "answer": "right",
+      "q": "On which side of the image is the fence?",
+      "cat": "hposition",
+      "ids": [
+        "278828"
+      ],
+      "boxes": [
+        [
+          0.812,
+          0.3862928348909657,
+          0.97,
+          0.838006230529595
+        ]
+      ],
+      "area": 0.07137071651090339,
+      "wh": [
+        500,
+        321
+      ],
+      "oid": "278828",
+      "att": true,
+      "direct": true,
+      "program": "select: fence (278828)->query: hposition [0]"
+    },
+    "pair": 43,
+    "order": "hc"
+  },
+  {
+    "iid": "2345013",
+    "g": "apart",
+    "c": {
+      "iid": "2345013",
+      "sid": "16448672",
+      "answer": "gray",
+      "q": "What color is the necktie?",
+      "cat": "color",
+      "ids": [
+        "2135118"
+      ],
+      "boxes": [
+        [
+          0.456,
+          0.526,
+          0.6186666666666667,
+          0.808
+        ]
+      ],
+      "area": 0.04587200000000001,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "2135118",
+      "att": true,
+      "direct": true,
+      "program": "select: tie (2135118)->query: color [0]"
+    },
+    "h": {
+      "iid": "2345013",
+      "sid": "16448718",
+      "answer": "left",
+      "q": "Which side of the picture is the woman on?",
+      "cat": "hposition",
+      "ids": [
+        "3029974"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.352,
+          0.16,
+          0.688
+        ]
+      ],
+      "area": 0.053759999999999995,
+      "wh": [
+        375,
+        500
+      ],
+      "oid": "3029974",
+      "att": true,
+      "direct": true,
+      "program": "select: woman (3029974)->query: hposition [0]"
+    },
+    "pair": 2,
+    "order": "ch"
+  },
+  {
+    "iid": "2317835",
+    "g": "same",
+    "c": {
+      "iid": "2317835",
+      "sid": "15138635",
+      "answer": "silver",
+      "q": "The hair dryer has what color?",
+      "cat": "color",
+      "ids": [
+        "1016924"
+      ],
+      "boxes": [
+        [
+          0.8383233532934131,
+          0.8,
+          0.9970059880239521,
+          0.894
+        ]
+      ],
+      "area": 0.014916167664670662,
+      "wh": [
+        334,
+        500
+      ],
+      "oid": "1016924",
+      "att": true,
+      "direct": true,
+      "program": "select: hair dryer (1016924)->query: color [0]"
+    },
+    "h": {
+      "iid": "2317835",
+      "sid": "15138622",
+      "answer": "right",
+      "q": "On which side is the hair dryer?",
+      "cat": "hposition",
+      "ids": [
+        "1016924"
+      ],
+      "boxes": [
+        [
+          0.8383233532934131,
+          0.8,
+          0.9970059880239521,
+          0.894
+        ]
+      ],
+      "area": 0.014916167664670662,
+      "wh": [
+        334,
+        500
+      ],
+      "oid": "1016924",
+      "att": true,
+      "direct": true,
+      "program": "select: hair dryer (1016924)->query: hposition [0]"
+    },
+    "pair": 30,
+    "order": "ch"
+  },
+  {
+    "iid": "2392955",
+    "g": "same",
+    "c": {
+      "iid": "2392955",
+      "sid": "08749110",
+      "answer": "orange",
+      "q": "The chair is which color?",
+      "cat": "color",
+      "ids": [
+        "1224256"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.4624624624624625,
+          0.252,
+          0.996996996996997
+        ]
+      ],
+      "area": 0.13470270270270268,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1224256",
+      "att": true,
+      "direct": true,
+      "program": "select: chair (1224256)->query: color [0]"
+    },
+    "h": {
+      "iid": "2392955",
+      "sid": "08749105",
+      "answer": "left",
+      "q": "On which side of the picture is the chair?",
+      "cat": "hposition",
+      "ids": [
+        "1224256"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.4624624624624625,
+          0.252,
+          0.996996996996997
+        ]
+      ],
+      "area": 0.13470270270270268,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "1224256",
+      "att": true,
+      "direct": true,
+      "program": "select: chair (1224256)->query: hposition [0]"
+    },
+    "pair": 3,
+    "order": "hc"
+  },
+  {
+    "iid": "2414593",
+    "g": "same",
+    "c": {
+      "iid": "2414593",
+      "sid": "18342691",
+      "answer": "purple",
+      "q": "What is the color of the bike?",
+      "cat": "color",
+      "ids": [
+        "155545"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.6546546546546547,
+          0.228,
+          0.996996996996997
+        ]
+      ],
+      "area": 0.07805405405405405,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "155545",
+      "att": true,
+      "direct": true,
+      "program": "select: bike (155545)->query: color [0]"
+    },
+    "h": {
+      "iid": "2414593",
+      "sid": "18342684",
+      "answer": "left",
+      "q": "On which side is the bike?",
+      "cat": "hposition",
+      "ids": [
+        "155545"
+      ],
+      "boxes": [
+        [
+          0.0,
+          0.6546546546546547,
+          0.228,
+          0.996996996996997
+        ]
+      ],
+      "area": 0.07805405405405405,
+      "wh": [
+        500,
+        333
+      ],
+      "oid": "155545",
+      "att": true,
+      "direct": true,
+      "program": "select: bike (155545)->query: hposition [0]"
+    },
+    "pair": 14,
+    "order": "ch"
+  }
+]

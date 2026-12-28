@@ -1,0 +1,211 @@
+{
+  "source": "VisDial v1.0 val2018, original dense-annotated round only",
+  "selection_version": "r8-visdial64-v1",
+  "excluded_previous": {
+    "pilot_manifest": "VisContract_P14_2/results/p182_dataset_audit/visdial/manifest.json",
+    "p192_images": [
+      2480,
+      120309,
+      163747,
+      413906
+    ]
+  },
+  "round_ids": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "minimum_original_relevance": 0.6,
+  "minimum_binary_relevance": 0.6,
+  "maximum_opposite_relevance": 0.2,
+  "required_original_prefix": "^(yes|no)\\b",
+  "required_question_mention": "\\b(he|she|him|her|his|hers|they|them|their|theirs|it|its|those|both|either|other|another|else)\\b",
+  "review": "Independent assistant screening of caption, prior QA and question, no current answer printed in context screen. These are annotations for selection, not an official label of history dependence. Binary outcome and relevance used for eligibility, quotas and tie-breaking. No model predictions.",
+  "review_included": {
+    "dialogue": [
+      42157,
+      188270,
+      297127,
+      302004,
+      545062,
+      391624
+    ],
+    "pronoun": [
+      27419,
+      31059,
+      31706,
+      56454,
+      61005,
+      67435,
+      75077,
+      83289,
+      86940,
+      94488,
+      119524,
+      125960,
+      128578,
+      152435,
+      156344,
+      176020,
+      183324,
+      189060,
+      209271,
+      211229,
+      214432,
+      215159,
+      224171,
+      251568,
+      255059,
+      255061,
+      258434,
+      284024,
+      295627,
+      297579,
+      312260,
+      321392,
+      377386,
+      384075,
+      400960,
+      432039,
+      454202,
+      465135,
+      482925,
+      483886,
+      532136,
+      562671,
+      565262,
+      572738
+    ],
+    "ellipsis": [
+      16092,
+      45442,
+      48187,
+      56847,
+      102060,
+      114981,
+      118025,
+      119431,
+      149373,
+      170315,
+      214573,
+      237956,
+      251385,
+      284112,
+      289233,
+      292100,
+      335022,
+      361734,
+      369282,
+      418086,
+      473943,
+      485516,
+      520026,
+      524006,
+      526084,
+      528995,
+      552716,
+      580183
+    ]
+  },
+  "review_group_meanings": {
+    "dialogue": "Prior turns add or narrow a referent beyond the caption.",
+    "pronoun": "Overt entity reference, often already grounded by the caption.",
+    "ellipsis": "Prior set or object required to interpret other, else or those, usually caption-accessible."
+  },
+  "review_excluded": {
+    "unclear_or_expletive_reference": [
+      5609,
+      23288,
+      32107,
+      51184,
+      288842,
+      301275,
+      306679,
+      313106,
+      441956,
+      485732,
+      505726
+    ],
+    "weather_or_photo_property": [
+      47836,
+      72916,
+      73638,
+      84885,
+      88716,
+      97073,
+      116883,
+      129947,
+      178855,
+      184249,
+      194524,
+      212772,
+      223134,
+      227653,
+      237447,
+      275457,
+      280290,
+      317660,
+      324850,
+      328087,
+      329364,
+      341253,
+      397209,
+      528791,
+      529171,
+      547103,
+      547241
+    ],
+    "judgmental": [
+      83797,
+      84153,
+      416080
+    ],
+    "answer_previously_stated_or_strongly_entailed": [
+      309871,
+      366462,
+      499669,
+      524033
+    ]
+  },
+  "possible_text_hint": {
+    "42157": "counter material",
+    "86940": "close framing",
+    "94488": "upper-body description",
+    "125960": "setting suggested by activity",
+    "176020": "caption identifies equipment",
+    "214432": "setting suggested by activity",
+    "377386": "setting suggested by caption",
+    "384075": "visible body region",
+    "482925": "feet visible",
+    "520026": "caption count within one species"
+  },
+  "ambiguous_reference": [
+    31706,
+    56454,
+    67435,
+    183324,
+    295627,
+    391624,
+    454202,
+    545062
+  ],
+  "quotas": {
+    "dialogue": {
+      "yes": 3,
+      "no": 3
+    },
+    "pronoun": {
+      "yes": 22,
+      "no": 20
+    },
+    "ellipsis": {
+      "yes": 7,
+      "no": 9
+    }
+  },
+  "selection": "Within class and binary label, descending minimum of original and matched yes/no relevance, ascending opposite relevance, SHA256(version|select|image_id). Final order uses SHA256(version|order|image_id) and is not label-alternating.",
+  "id": "visdial:val:<image_id>:rNN",
+  "limits": "All caption and previous original Q/A preserved. No current answer, option, relevance, later turns or audit flags included in the model input. No response dependent selection."
+}

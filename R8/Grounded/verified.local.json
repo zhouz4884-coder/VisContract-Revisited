@@ -1,0 +1,39 @@
+{
+  "images": 96,
+  "unique_rgb": 96,
+  "questions": 192,
+  "same_apart_pairs": 48,
+  "counts": {
+    "apart_hposition_right": 12,
+    "same_hposition_left": 12,
+    "same_color_right": 12,
+    "same_color_left": 12,
+    "apart_color_right": 12,
+    "same_hposition_right": 12,
+    "apart_color_left": 12,
+    "apart_hposition_left": 12
+  },
+  "median_area": {
+    "apart_hposition": 0.03769126344086021,
+    "apart_color": 0.038629428007889544,
+    "same_hposition": 0.042821740372303393,
+    "same_color": 0.042821740372303393
+  },
+  "corrected": 10,
+  "sha256": {
+    "gqa96.zip": "775d1ec2d87a2ed0b6e82fc3d558a2ece2fdf005374f3bcb7cc2f9deebd2666c",
+    "gqa96.json": "274bbd65403cca848792a7fa1f5c3f330a3adbbd4d9577a0bfb43865ea5e6473",
+    "gqa_boxes.json": "41537474ec72c83532e84d700b38941acaa8c645277a9c342d32493c307f7303",
+    "gqa_refs.local.json": "695af7eee386b5558e7a8b9e72499961a7c81be48fe0975fef446f4c698fc292",
+    "score_gqa.py": "7563850172f1d8e2d8b2eb391195c110984139b7d89dbca4dd32af3af801dcdd",
+    "public/selection.json": "4a95a0ffdd4e97cec0813a143be5f922c07f84ed837be46ac8e100bb554e4709",
+    "public/val_balanced_questions.json": "2f675643c0cfffe0485dbae0c0c0dfc16b547443309a98544502bc1ae87c0779",
+    "public/val_sceneGraphs.json": "3224baf1e87e56d0faa52a9d62bbd5cd79a6528e15957d0bd886de7f0d6c9a41",
+    "public/image_ranges.json": "28a02ea5f26d50be17db80382560938cd764a0ab359a0a20d6b18076edfc3815"
+  },
+  "posthoc_text_control": {
+    "apart_as_apart": 48,
+    "same_as_same": 46,
+    "same_as_apart": 2
+  }
+}

@@ -1,0 +1,1730 @@
+{
+  "r8gqa:08149429": {
+    "index": 0,
+    "source_image": "414",
+    "object_id": "4295540",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 27
+  },
+  "r8gqa:08149474": {
+    "index": 0,
+    "source_image": "414",
+    "object_id": "4295552",
+    "task": "color",
+    "answer": "tan",
+    "group": "apart",
+    "pair": 27
+  },
+  "r8gqa:18874028": {
+    "index": 1,
+    "source_image": "2317735",
+    "object_id": "2818761",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 11
+  },
+  "r8gqa:18874035": {
+    "index": 1,
+    "source_image": "2317735",
+    "object_id": "2818761",
+    "task": "color",
+    "answer": "brown",
+    "group": "same",
+    "pair": 11
+  },
+  "r8gqa:16572882": {
+    "index": 2,
+    "source_image": "2389320",
+    "object_id": "1262096",
+    "task": "color",
+    "answer": "orange",
+    "group": "same",
+    "pair": 34
+  },
+  "r8gqa:16572874": {
+    "index": 2,
+    "source_image": "2389320",
+    "object_id": "1262096",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 34
+  },
+  "r8gqa:1413461": {
+    "index": 3,
+    "source_image": "2409323",
+    "object_id": "1089011",
+    "task": "color",
+    "answer": "yellow",
+    "group": "same",
+    "pair": 10
+  },
+  "r8gqa:1413454": {
+    "index": 3,
+    "source_image": "2409323",
+    "object_id": "1089011",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 10
+  },
+  "r8gqa:101024621": {
+    "index": 4,
+    "source_image": "2371845",
+    "object_id": "595638",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 37
+  },
+  "r8gqa:101024515": {
+    "index": 4,
+    "source_image": "2371845",
+    "object_id": "595644",
+    "task": "color",
+    "answer": "purple",
+    "group": "apart",
+    "pair": 37
+  },
+  "r8gqa:17736161": {
+    "index": 5,
+    "source_image": "2343545",
+    "object_id": "922508",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 15
+  },
+  "r8gqa:17736171": {
+    "index": 5,
+    "source_image": "2343545",
+    "object_id": "922508",
+    "task": "color",
+    "answer": "white",
+    "group": "same",
+    "pair": 15
+  },
+  "r8gqa:10278731": {
+    "index": 6,
+    "source_image": "2409810",
+    "object_id": "233027",
+    "task": "color",
+    "answer": "gray",
+    "group": "same",
+    "pair": 2
+  },
+  "r8gqa:10278722": {
+    "index": 6,
+    "source_image": "2409810",
+    "object_id": "233027",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 2
+  },
+  "r8gqa:07386705": {
+    "index": 7,
+    "source_image": "3314",
+    "object_id": "1035205",
+    "task": "color",
+    "answer": "red",
+    "group": "apart",
+    "pair": 42
+  },
+  "r8gqa:07386420": {
+    "index": 7,
+    "source_image": "3314",
+    "object_id": "1035198",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 42
+  },
+  "r8gqa:16773901": {
+    "index": 8,
+    "source_image": "2352791",
+    "object_id": "851667",
+    "task": "color",
+    "answer": "yellow",
+    "group": "same",
+    "pair": 20
+  },
+  "r8gqa:16773896": {
+    "index": 8,
+    "source_image": "2352791",
+    "object_id": "851667",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 20
+  },
+  "r8gqa:18218091": {
+    "index": 9,
+    "source_image": "2408872",
+    "object_id": "253388",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 45
+  },
+  "r8gqa:18218095": {
+    "index": 9,
+    "source_image": "2408872",
+    "object_id": "253388",
+    "task": "color",
+    "answer": "red",
+    "group": "same",
+    "pair": 45
+  },
+  "r8gqa:19104213": {
+    "index": 10,
+    "source_image": "2345050",
+    "object_id": "2146327",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 21
+  },
+  "r8gqa:19104220": {
+    "index": 10,
+    "source_image": "2345050",
+    "object_id": "2146327",
+    "task": "color",
+    "answer": "yellow",
+    "group": "same",
+    "pair": 21
+  },
+  "r8gqa:0826048": {
+    "index": 11,
+    "source_image": "2331930",
+    "object_id": "3297189",
+    "task": "color",
+    "answer": "pink",
+    "group": "apart",
+    "pair": 26
+  },
+  "r8gqa:0826198": {
+    "index": 11,
+    "source_image": "2331930",
+    "object_id": "3714574",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 26
+  },
+  "r8gqa:19402746": {
+    "index": 12,
+    "source_image": "2377863",
+    "object_id": "3674145",
+    "task": "color",
+    "answer": "gray",
+    "group": "apart",
+    "pair": 44
+  },
+  "r8gqa:19402574": {
+    "index": 12,
+    "source_image": "2377863",
+    "object_id": "1738768",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 44
+  },
+  "r8gqa:03405125": {
+    "index": 13,
+    "source_image": "2379172",
+    "object_id": "554479",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 9
+  },
+  "r8gqa:03405130": {
+    "index": 13,
+    "source_image": "2379172",
+    "object_id": "554479",
+    "task": "color",
+    "answer": "white",
+    "group": "same",
+    "pair": 9
+  },
+  "r8gqa:06146226": {
+    "index": 14,
+    "source_image": "2390480",
+    "object_id": "496928",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 29
+  },
+  "r8gqa:06146233": {
+    "index": 14,
+    "source_image": "2390480",
+    "object_id": "496928",
+    "task": "color",
+    "answer": "white",
+    "group": "same",
+    "pair": 29
+  },
+  "r8gqa:11714292": {
+    "index": 15,
+    "source_image": "2394367",
+    "object_id": "464833",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 39
+  },
+  "r8gqa:11714298": {
+    "index": 15,
+    "source_image": "2394367",
+    "object_id": "464833",
+    "task": "color",
+    "answer": "beige",
+    "group": "same",
+    "pair": 39
+  },
+  "r8gqa:19279691": {
+    "index": 16,
+    "source_image": "2334624",
+    "object_id": "2548174",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 25
+  },
+  "r8gqa:19279697": {
+    "index": 16,
+    "source_image": "2334624",
+    "object_id": "2548174",
+    "task": "color",
+    "answer": "gray",
+    "group": "same",
+    "pair": 25
+  },
+  "r8gqa:111008473": {
+    "index": 17,
+    "source_image": "2317588",
+    "object_id": "1019490",
+    "task": "color",
+    "answer": "pink",
+    "group": "apart",
+    "pair": 4
+  },
+  "r8gqa:111008682": {
+    "index": 17,
+    "source_image": "2317588",
+    "object_id": "1019509",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 4
+  },
+  "r8gqa:13436060": {
+    "index": 18,
+    "source_image": "2326965",
+    "object_id": "1046310",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 3
+  },
+  "r8gqa:13435994": {
+    "index": 18,
+    "source_image": "2326965",
+    "object_id": "1046306",
+    "task": "color",
+    "answer": "orange",
+    "group": "apart",
+    "pair": 3
+  },
+  "r8gqa:151032282": {
+    "index": 19,
+    "source_image": "2362719",
+    "object_id": "2093569",
+    "task": "color",
+    "answer": "red",
+    "group": "same",
+    "pair": 42
+  },
+  "r8gqa:151032268": {
+    "index": 19,
+    "source_image": "2362719",
+    "object_id": "2093569",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 42
+  },
+  "r8gqa:18469380": {
+    "index": 20,
+    "source_image": "2389268",
+    "object_id": "1262549",
+    "task": "color",
+    "answer": "white",
+    "group": "apart",
+    "pair": 46
+  },
+  "r8gqa:18469526": {
+    "index": 20,
+    "source_image": "2389268",
+    "object_id": "1262538",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 46
+  },
+  "r8gqa:17723960": {
+    "index": 21,
+    "source_image": "2348932",
+    "object_id": "1840081",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 23
+  },
+  "r8gqa:17724140": {
+    "index": 21,
+    "source_image": "2348932",
+    "object_id": "2424050",
+    "task": "color",
+    "answer": "brown",
+    "group": "apart",
+    "pair": 23
+  },
+  "r8gqa:07405905": {
+    "index": 22,
+    "source_image": "2376437",
+    "object_id": "2635517",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 23
+  },
+  "r8gqa:07405914": {
+    "index": 22,
+    "source_image": "2376437",
+    "object_id": "2635517",
+    "task": "color",
+    "answer": "brown",
+    "group": "same",
+    "pair": 23
+  },
+  "r8gqa:1399382": {
+    "index": 23,
+    "source_image": "498126",
+    "object_id": "1573968",
+    "task": "color",
+    "answer": "gray",
+    "group": "apart",
+    "pair": 40
+  },
+  "r8gqa:1399434": {
+    "index": 23,
+    "source_image": "498126",
+    "object_id": "1573979",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 40
+  },
+  "r8gqa:14150690": {
+    "index": 24,
+    "source_image": "150282",
+    "object_id": "1060082",
+    "task": "color",
+    "answer": "red",
+    "group": "apart",
+    "pair": 18
+  },
+  "r8gqa:14150842": {
+    "index": 24,
+    "source_image": "150282",
+    "object_id": "1060066",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 18
+  },
+  "r8gqa:1979435": {
+    "index": 25,
+    "source_image": "2376384",
+    "object_id": "573359",
+    "task": "color",
+    "answer": "pink",
+    "group": "same",
+    "pair": 4
+  },
+  "r8gqa:1979430": {
+    "index": 25,
+    "source_image": "2376384",
+    "object_id": "573359",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 4
+  },
+  "r8gqa:07639613": {
+    "index": 26,
+    "source_image": "2386784",
+    "object_id": "1282485",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 29
+  },
+  "r8gqa:07639528": {
+    "index": 26,
+    "source_image": "2386784",
+    "object_id": "1282493",
+    "task": "color",
+    "answer": "white",
+    "group": "apart",
+    "pair": 29
+  },
+  "r8gqa:091058170": {
+    "index": 27,
+    "source_image": "2371684",
+    "object_id": "1854614",
+    "task": "color",
+    "answer": "blue",
+    "group": "apart",
+    "pair": 12
+  },
+  "r8gqa:091057856": {
+    "index": 27,
+    "source_image": "2371684",
+    "object_id": "3519483",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 12
+  },
+  "r8gqa:07940201": {
+    "index": 28,
+    "source_image": "2391685",
+    "object_id": "487094",
+    "task": "color",
+    "answer": "black",
+    "group": "same",
+    "pair": 22
+  },
+  "r8gqa:07940175": {
+    "index": 28,
+    "source_image": "2391685",
+    "object_id": "487094",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 22
+  },
+  "r8gqa:15606421": {
+    "index": 29,
+    "source_image": "2396677",
+    "object_id": "1196077",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 47
+  },
+  "r8gqa:15606450": {
+    "index": 29,
+    "source_image": "2396677",
+    "object_id": "1196074",
+    "task": "color",
+    "answer": "white",
+    "group": "apart",
+    "pair": 47
+  },
+  "r8gqa:021025648": {
+    "index": 30,
+    "source_image": "2364725",
+    "object_id": "639427",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 13
+  },
+  "r8gqa:021025653": {
+    "index": 30,
+    "source_image": "2364725",
+    "object_id": "639427",
+    "task": "color",
+    "answer": "white",
+    "group": "same",
+    "pair": 13
+  },
+  "r8gqa:17846019": {
+    "index": 31,
+    "source_image": "2374372",
+    "object_id": "727307",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 19
+  },
+  "r8gqa:17846027": {
+    "index": 31,
+    "source_image": "2374372",
+    "object_id": "727307",
+    "task": "color",
+    "answer": "orange",
+    "group": "same",
+    "pair": 19
+  },
+  "r8gqa:11941209": {
+    "index": 32,
+    "source_image": "2384182",
+    "object_id": "1312403",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 41
+  },
+  "r8gqa:11941467": {
+    "index": 32,
+    "source_image": "2384182",
+    "object_id": "1312402",
+    "task": "color",
+    "answer": "white",
+    "group": "apart",
+    "pair": 41
+  },
+  "r8gqa:15586504": {
+    "index": 33,
+    "source_image": "2352617",
+    "object_id": "1972539",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 17
+  },
+  "r8gqa:15586314": {
+    "index": 33,
+    "source_image": "2352617",
+    "object_id": "1742009",
+    "task": "color",
+    "answer": "brown",
+    "group": "apart",
+    "pair": 17
+  },
+  "r8gqa:16916151": {
+    "index": 34,
+    "source_image": "498003",
+    "object_id": "1039228",
+    "task": "color",
+    "answer": "red",
+    "group": "apart",
+    "pair": 28
+  },
+  "r8gqa:16916166": {
+    "index": 34,
+    "source_image": "498003",
+    "object_id": "1039234",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 28
+  },
+  "r8gqa:08443936": {
+    "index": 35,
+    "source_image": "2366967",
+    "object_id": "753242",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 47
+  },
+  "r8gqa:08443962": {
+    "index": 35,
+    "source_image": "2366967",
+    "object_id": "753242",
+    "task": "color",
+    "answer": "white",
+    "group": "same",
+    "pair": 47
+  },
+  "r8gqa:12701569": {
+    "index": 36,
+    "source_image": "2340541",
+    "object_id": "2705037",
+    "task": "color",
+    "answer": "purple",
+    "group": "apart",
+    "pair": 14
+  },
+  "r8gqa:12701682": {
+    "index": 36,
+    "source_image": "2340541",
+    "object_id": "2118822",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 14
+  },
+  "r8gqa:10918413": {
+    "index": 37,
+    "source_image": "1591829",
+    "object_id": "1604075",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 17
+  },
+  "r8gqa:10918418": {
+    "index": 37,
+    "source_image": "1591829",
+    "object_id": "1604075",
+    "task": "color",
+    "answer": "brown",
+    "group": "same",
+    "pair": 17
+  },
+  "r8gqa:17107753": {
+    "index": 38,
+    "source_image": "2388665",
+    "object_id": "1267467",
+    "task": "color",
+    "answer": "black",
+    "group": "apart",
+    "pair": 32
+  },
+  "r8gqa:17107947": {
+    "index": 38,
+    "source_image": "2388665",
+    "object_id": "1267470",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 32
+  },
+  "r8gqa:0038628": {
+    "index": 39,
+    "source_image": "2355481",
+    "object_id": "2508963",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 5
+  },
+  "r8gqa:0038529": {
+    "index": 39,
+    "source_image": "2355481",
+    "object_id": "1667436",
+    "task": "color",
+    "answer": "green",
+    "group": "apart",
+    "pair": 5
+  },
+  "r8gqa:08967571": {
+    "index": 40,
+    "source_image": "2374179",
+    "object_id": "728321",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 41
+  },
+  "r8gqa:08967578": {
+    "index": 40,
+    "source_image": "2374179",
+    "object_id": "728321",
+    "task": "color",
+    "answer": "white",
+    "group": "same",
+    "pair": 41
+  },
+  "r8gqa:17336118": {
+    "index": 41,
+    "source_image": "2385866",
+    "object_id": "1292060",
+    "task": "color",
+    "answer": "gray",
+    "group": "same",
+    "pair": 6
+  },
+  "r8gqa:17336110": {
+    "index": 41,
+    "source_image": "2385866",
+    "object_id": "1292060",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 6
+  },
+  "r8gqa:0693265": {
+    "index": 42,
+    "source_image": "2370435",
+    "object_id": "1775985",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 13
+  },
+  "r8gqa:0693364": {
+    "index": 42,
+    "source_image": "2370435",
+    "object_id": "2288338",
+    "task": "color",
+    "answer": "white",
+    "group": "apart",
+    "pair": 13
+  },
+  "r8gqa:021009106": {
+    "index": 43,
+    "source_image": "1592361",
+    "object_id": "1608760",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 9
+  },
+  "r8gqa:021009175": {
+    "index": 43,
+    "source_image": "1592361",
+    "object_id": "1608755",
+    "task": "color",
+    "answer": "white",
+    "group": "apart",
+    "pair": 9
+  },
+  "r8gqa:011021720": {
+    "index": 44,
+    "source_image": "2327598",
+    "object_id": "3968604",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 7
+  },
+  "r8gqa:011021728": {
+    "index": 44,
+    "source_image": "2327598",
+    "object_id": "3968604",
+    "task": "color",
+    "answer": "gray",
+    "group": "same",
+    "pair": 7
+  },
+  "r8gqa:05864015": {
+    "index": 45,
+    "source_image": "2346071",
+    "object_id": "2468355",
+    "task": "color",
+    "answer": "brown",
+    "group": "apart",
+    "pair": 36
+  },
+  "r8gqa:05863878": {
+    "index": 45,
+    "source_image": "2346071",
+    "object_id": "2316644",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 36
+  },
+  "r8gqa:07649838": {
+    "index": 46,
+    "source_image": "2373283",
+    "object_id": "2062352",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 19
+  },
+  "r8gqa:07649894": {
+    "index": 46,
+    "source_image": "2373283",
+    "object_id": "1709705",
+    "task": "color",
+    "answer": "orange",
+    "group": "apart",
+    "pair": 19
+  },
+  "r8gqa:14305498": {
+    "index": 47,
+    "source_image": "2387032",
+    "object_id": "679526",
+    "task": "color",
+    "answer": "gray",
+    "group": "apart",
+    "pair": 8
+  },
+  "r8gqa:14305703": {
+    "index": 47,
+    "source_image": "2387032",
+    "object_id": "679528",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 8
+  },
+  "r8gqa:13454995": {
+    "index": 48,
+    "source_image": "2369789",
+    "object_id": "2434720",
+    "task": "color",
+    "answer": "brown",
+    "group": "same",
+    "pair": 36
+  },
+  "r8gqa:13454988": {
+    "index": 48,
+    "source_image": "2369789",
+    "object_id": "2434720",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 36
+  },
+  "r8gqa:18895951": {
+    "index": 49,
+    "source_image": "2359495",
+    "object_id": "792891",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 45
+  },
+  "r8gqa:18895875": {
+    "index": 49,
+    "source_image": "2359495",
+    "object_id": "792887",
+    "task": "color",
+    "answer": "red",
+    "group": "apart",
+    "pair": 45
+  },
+  "r8gqa:05280918": {
+    "index": 50,
+    "source_image": "1592403",
+    "object_id": "4442170",
+    "task": "color",
+    "answer": "orange",
+    "group": "same",
+    "pair": 16
+  },
+  "r8gqa:05280912": {
+    "index": 50,
+    "source_image": "1592403",
+    "object_id": "4442170",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 16
+  },
+  "r8gqa:15887159": {
+    "index": 51,
+    "source_image": "2383696",
+    "object_id": "530843",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 7
+  },
+  "r8gqa:15887013": {
+    "index": 51,
+    "source_image": "2383696",
+    "object_id": "530848",
+    "task": "color",
+    "answer": "gray",
+    "group": "apart",
+    "pair": 7
+  },
+  "r8gqa:02180902": {
+    "index": 52,
+    "source_image": "2354084",
+    "object_id": "2254391",
+    "task": "color",
+    "answer": "black",
+    "group": "same",
+    "pair": 32
+  },
+  "r8gqa:02180898": {
+    "index": 52,
+    "source_image": "2354084",
+    "object_id": "2254391",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 32
+  },
+  "r8gqa:18582070": {
+    "index": 53,
+    "source_image": "2337232",
+    "object_id": "2513982",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 1
+  },
+  "r8gqa:18582073": {
+    "index": 53,
+    "source_image": "2337232",
+    "object_id": "2513982",
+    "task": "color",
+    "answer": "brown",
+    "group": "same",
+    "pair": 1
+  },
+  "r8gqa:12318597": {
+    "index": 54,
+    "source_image": "2400997",
+    "object_id": "1152795",
+    "task": "color",
+    "answer": "gray",
+    "group": "apart",
+    "pair": 6
+  },
+  "r8gqa:12318726": {
+    "index": 54,
+    "source_image": "2400997",
+    "object_id": "1152811",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 6
+  },
+  "r8gqa:19108353": {
+    "index": 55,
+    "source_image": "2377013",
+    "object_id": "568390",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 39
+  },
+  "r8gqa:19108283": {
+    "index": 55,
+    "source_image": "2377013",
+    "object_id": "568392",
+    "task": "color",
+    "answer": "beige",
+    "group": "apart",
+    "pair": 39
+  },
+  "r8gqa:05580149": {
+    "index": 56,
+    "source_image": "2356290",
+    "object_id": "821882",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 27
+  },
+  "r8gqa:05580154": {
+    "index": 56,
+    "source_image": "2356290",
+    "object_id": "821882",
+    "task": "color",
+    "answer": "tan",
+    "group": "same",
+    "pair": 27
+  },
+  "r8gqa:14114115": {
+    "index": 57,
+    "source_image": "2362153",
+    "object_id": "776766",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 31
+  },
+  "r8gqa:14114120": {
+    "index": 57,
+    "source_image": "2362153",
+    "object_id": "776766",
+    "task": "color",
+    "answer": "blue",
+    "group": "same",
+    "pair": 31
+  },
+  "r8gqa:03297682": {
+    "index": 58,
+    "source_image": "2371554",
+    "object_id": "739238",
+    "task": "color",
+    "answer": "orange",
+    "group": "apart",
+    "pair": 34
+  },
+  "r8gqa:03297849": {
+    "index": 58,
+    "source_image": "2371554",
+    "object_id": "739231",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 34
+  },
+  "r8gqa:12962486": {
+    "index": 59,
+    "source_image": "2407481",
+    "object_id": "278667",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 43
+  },
+  "r8gqa:12962513": {
+    "index": 59,
+    "source_image": "2407481",
+    "object_id": "278667",
+    "task": "color",
+    "answer": "red",
+    "group": "same",
+    "pair": 43
+  },
+  "r8gqa:08842707": {
+    "index": 60,
+    "source_image": "2386918",
+    "object_id": "1281142",
+    "task": "color",
+    "answer": "red",
+    "group": "same",
+    "pair": 18
+  },
+  "r8gqa:08842697": {
+    "index": 60,
+    "source_image": "2386918",
+    "object_id": "1281142",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 18
+  },
+  "r8gqa:10590302": {
+    "index": 61,
+    "source_image": "2385222",
+    "object_id": "689259",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 31
+  },
+  "r8gqa:10590269": {
+    "index": 61,
+    "source_image": "2385222",
+    "object_id": "689249",
+    "task": "color",
+    "answer": "blue",
+    "group": "apart",
+    "pair": 31
+  },
+  "r8gqa:06206229": {
+    "index": 62,
+    "source_image": "2334194",
+    "object_id": "4657963",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 33
+  },
+  "r8gqa:06206219": {
+    "index": 62,
+    "source_image": "2334194",
+    "object_id": "4657975",
+    "task": "color",
+    "answer": "green",
+    "group": "apart",
+    "pair": 33
+  },
+  "r8gqa:1827723": {
+    "index": 63,
+    "source_image": "2321180",
+    "object_id": "4209990",
+    "task": "color",
+    "answer": "silver",
+    "group": "apart",
+    "pair": 30
+  },
+  "r8gqa:1827558": {
+    "index": 63,
+    "source_image": "2321180",
+    "object_id": "4209941",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 30
+  },
+  "r8gqa:1669120": {
+    "index": 64,
+    "source_image": "2379799",
+    "object_id": "1354166",
+    "task": "color",
+    "answer": "white",
+    "group": "same",
+    "pair": 46
+  },
+  "r8gqa:1669113": {
+    "index": 64,
+    "source_image": "2379799",
+    "object_id": "1354166",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 46
+  },
+  "r8gqa:05474597": {
+    "index": 65,
+    "source_image": "2357490",
+    "object_id": "2570575",
+    "task": "color",
+    "answer": "gray",
+    "group": "same",
+    "pair": 44
+  },
+  "r8gqa:05474594": {
+    "index": 65,
+    "source_image": "2357490",
+    "object_id": "2570575",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 44
+  },
+  "r8gqa:13324644": {
+    "index": 66,
+    "source_image": "2371241",
+    "object_id": "2109202",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 15
+  },
+  "r8gqa:13324523": {
+    "index": 66,
+    "source_image": "2371241",
+    "object_id": "2255212",
+    "task": "color",
+    "answer": "white",
+    "group": "apart",
+    "pair": 15
+  },
+  "r8gqa:13273608": {
+    "index": 67,
+    "source_image": "2347438",
+    "object_id": "3611312",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 35
+  },
+  "r8gqa:13273429": {
+    "index": 67,
+    "source_image": "2347438",
+    "object_id": "1711713",
+    "task": "color",
+    "answer": "red",
+    "group": "apart",
+    "pair": 35
+  },
+  "r8gqa:11364209": {
+    "index": 68,
+    "source_image": "2336932",
+    "object_id": "2684682",
+    "task": "color",
+    "answer": "green",
+    "group": "apart",
+    "pair": 38
+  },
+  "r8gqa:11364035": {
+    "index": 68,
+    "source_image": "2336932",
+    "object_id": "2142129",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 38
+  },
+  "r8gqa:01906061": {
+    "index": 69,
+    "source_image": "2373210",
+    "object_id": "733811",
+    "task": "color",
+    "answer": "red",
+    "group": "apart",
+    "pair": 0
+  },
+  "r8gqa:01906037": {
+    "index": 69,
+    "source_image": "2373210",
+    "object_id": "733800",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 0
+  },
+  "r8gqa:14446008": {
+    "index": 70,
+    "source_image": "2386698",
+    "object_id": "1283438",
+    "task": "color",
+    "answer": "black",
+    "group": "apart",
+    "pair": 22
+  },
+  "r8gqa:14446119": {
+    "index": 70,
+    "source_image": "2386698",
+    "object_id": "1283433",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 22
+  },
+  "r8gqa:07886749": {
+    "index": 71,
+    "source_image": "85",
+    "object_id": "4290368",
+    "task": "color",
+    "answer": "gray",
+    "group": "same",
+    "pair": 8
+  },
+  "r8gqa:07886746": {
+    "index": 71,
+    "source_image": "85",
+    "object_id": "4290368",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 8
+  },
+  "r8gqa:02946019": {
+    "index": 72,
+    "source_image": "2358367",
+    "object_id": "1695945",
+    "task": "color",
+    "answer": "gray",
+    "group": "same",
+    "pair": 40
+  },
+  "r8gqa:02946011": {
+    "index": 72,
+    "source_image": "2358367",
+    "object_id": "1695945",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 40
+  },
+  "r8gqa:15478470": {
+    "index": 73,
+    "source_image": "2390633",
+    "object_id": "495324",
+    "task": "color",
+    "answer": "yellow",
+    "group": "apart",
+    "pair": 10
+  },
+  "r8gqa:15478221": {
+    "index": 73,
+    "source_image": "2390633",
+    "object_id": "495330",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 10
+  },
+  "r8gqa:10609904": {
+    "index": 74,
+    "source_image": "1159721",
+    "object_id": "4160738",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 33
+  },
+  "r8gqa:10609914": {
+    "index": 74,
+    "source_image": "1159721",
+    "object_id": "4160738",
+    "task": "color",
+    "answer": "green",
+    "group": "same",
+    "pair": 33
+  },
+  "r8gqa:10130033": {
+    "index": 75,
+    "source_image": "2405223",
+    "object_id": "333886",
+    "task": "color",
+    "answer": "red",
+    "group": "same",
+    "pair": 0
+  },
+  "r8gqa:10130026": {
+    "index": 75,
+    "source_image": "2405223",
+    "object_id": "333886",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 0
+  },
+  "r8gqa:19900181": {
+    "index": 76,
+    "source_image": "2316836",
+    "object_id": "3725178",
+    "task": "color",
+    "answer": "green",
+    "group": "apart",
+    "pair": 24
+  },
+  "r8gqa:19900154": {
+    "index": 76,
+    "source_image": "2316836",
+    "object_id": "3337164",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 24
+  },
+  "r8gqa:18333344": {
+    "index": 77,
+    "source_image": "2395818",
+    "object_id": "450593",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 11
+  },
+  "r8gqa:18333235": {
+    "index": 77,
+    "source_image": "2395818",
+    "object_id": "450587",
+    "task": "color",
+    "answer": "brown",
+    "group": "apart",
+    "pair": 11
+  },
+  "r8gqa:04547744": {
+    "index": 78,
+    "source_image": "2320676",
+    "object_id": "4228260",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 37
+  },
+  "r8gqa:04547749": {
+    "index": 78,
+    "source_image": "2320676",
+    "object_id": "4228260",
+    "task": "color",
+    "answer": "purple",
+    "group": "same",
+    "pair": 37
+  },
+  "r8gqa:14806612": {
+    "index": 79,
+    "source_image": "2346877",
+    "object_id": "895746",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 5
+  },
+  "r8gqa:14806632": {
+    "index": 79,
+    "source_image": "2346877",
+    "object_id": "895746",
+    "task": "color",
+    "answer": "green",
+    "group": "same",
+    "pair": 5
+  },
+  "r8gqa:17755813": {
+    "index": 80,
+    "source_image": "2339401",
+    "object_id": "951539",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 35
+  },
+  "r8gqa:17755839": {
+    "index": 80,
+    "source_image": "2339401",
+    "object_id": "951539",
+    "task": "color",
+    "answer": "red",
+    "group": "same",
+    "pair": 35
+  },
+  "r8gqa:16922088": {
+    "index": 81,
+    "source_image": "2378471",
+    "object_id": "559560",
+    "task": "color",
+    "answer": "yellow",
+    "group": "apart",
+    "pair": 20
+  },
+  "r8gqa:16922034": {
+    "index": 81,
+    "source_image": "2378471",
+    "object_id": "559564",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 20
+  },
+  "r8gqa:0464812": {
+    "index": 82,
+    "source_image": "2383984",
+    "object_id": "1314658",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 1
+  },
+  "r8gqa:0464582": {
+    "index": 82,
+    "source_image": "2383984",
+    "object_id": "1314657",
+    "task": "color",
+    "answer": "brown",
+    "group": "apart",
+    "pair": 1
+  },
+  "r8gqa:18485985": {
+    "index": 83,
+    "source_image": "2401586",
+    "object_id": "398025",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 25
+  },
+  "r8gqa:18485879": {
+    "index": 83,
+    "source_image": "2401586",
+    "object_id": "398034",
+    "task": "color",
+    "answer": "gray",
+    "group": "apart",
+    "pair": 25
+  },
+  "r8gqa:1928535": {
+    "index": 84,
+    "source_image": "2365742",
+    "object_id": "632265",
+    "task": "color",
+    "answer": "red",
+    "group": "same",
+    "pair": 28
+  },
+  "r8gqa:1928529": {
+    "index": 84,
+    "source_image": "2365742",
+    "object_id": "632265",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 28
+  },
+  "r8gqa:04110699": {
+    "index": 85,
+    "source_image": "2322532",
+    "object_id": "991472",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 21
+  },
+  "r8gqa:04110646": {
+    "index": 85,
+    "source_image": "2322532",
+    "object_id": "991481",
+    "task": "color",
+    "answer": "yellow",
+    "group": "apart",
+    "pair": 21
+  },
+  "r8gqa:07490017": {
+    "index": 86,
+    "source_image": "2406719",
+    "object_id": "291252",
+    "task": "color",
+    "answer": "blue",
+    "group": "same",
+    "pair": 12
+  },
+  "r8gqa:07490013": {
+    "index": 86,
+    "source_image": "2406719",
+    "object_id": "291252",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 12
+  },
+  "r8gqa:05481819": {
+    "index": 87,
+    "source_image": "2350116",
+    "object_id": "2894468",
+    "task": "color",
+    "answer": "orange",
+    "group": "apart",
+    "pair": 16
+  },
+  "r8gqa:05481736": {
+    "index": 87,
+    "source_image": "2350116",
+    "object_id": "3304087",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 16
+  },
+  "r8gqa:06621634": {
+    "index": 88,
+    "source_image": "2352581",
+    "object_id": "1676665",
+    "task": "color",
+    "answer": "green",
+    "group": "same",
+    "pair": 38
+  },
+  "r8gqa:06621625": {
+    "index": 88,
+    "source_image": "2352581",
+    "object_id": "1676665",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 38
+  },
+  "r8gqa:181006773": {
+    "index": 89,
+    "source_image": "2368098",
+    "object_id": "748266",
+    "task": "color",
+    "answer": "green",
+    "group": "same",
+    "pair": 24
+  },
+  "r8gqa:181006767": {
+    "index": 89,
+    "source_image": "2368098",
+    "object_id": "748266",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 24
+  },
+  "r8gqa:16677049": {
+    "index": 90,
+    "source_image": "2410156",
+    "object_id": "224674",
+    "task": "color",
+    "answer": "pink",
+    "group": "same",
+    "pair": 26
+  },
+  "r8gqa:16677046": {
+    "index": 90,
+    "source_image": "2410156",
+    "object_id": "224674",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 26
+  },
+  "r8gqa:03623214": {
+    "index": 91,
+    "source_image": "2407473",
+    "object_id": "278828",
+    "task": "hposition",
+    "answer": "right",
+    "group": "apart",
+    "pair": 43
+  },
+  "r8gqa:03623508": {
+    "index": 91,
+    "source_image": "2407473",
+    "object_id": "278821",
+    "task": "color",
+    "answer": "red",
+    "group": "apart",
+    "pair": 43
+  },
+  "r8gqa:16448672": {
+    "index": 92,
+    "source_image": "2345013",
+    "object_id": "2135118",
+    "task": "color",
+    "answer": "gray",
+    "group": "apart",
+    "pair": 2
+  },
+  "r8gqa:16448718": {
+    "index": 92,
+    "source_image": "2345013",
+    "object_id": "3029974",
+    "task": "hposition",
+    "answer": "left",
+    "group": "apart",
+    "pair": 2
+  },
+  "r8gqa:15138635": {
+    "index": 93,
+    "source_image": "2317835",
+    "object_id": "1016924",
+    "task": "color",
+    "answer": "silver",
+    "group": "same",
+    "pair": 30
+  },
+  "r8gqa:15138622": {
+    "index": 93,
+    "source_image": "2317835",
+    "object_id": "1016924",
+    "task": "hposition",
+    "answer": "right",
+    "group": "same",
+    "pair": 30
+  },
+  "r8gqa:08749105": {
+    "index": 94,
+    "source_image": "2392955",
+    "object_id": "1224256",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 3
+  },
+  "r8gqa:08749110": {
+    "index": 94,
+    "source_image": "2392955",
+    "object_id": "1224256",
+    "task": "color",
+    "answer": "orange",
+    "group": "same",
+    "pair": 3
+  },
+  "r8gqa:18342691": {
+    "index": 95,
+    "source_image": "2414593",
+    "object_id": "155545",
+    "task": "color",
+    "answer": "purple",
+    "group": "same",
+    "pair": 14
+  },
+  "r8gqa:18342684": {
+    "index": 95,
+    "source_image": "2414593",
+    "object_id": "155545",
+    "task": "hposition",
+    "answer": "left",
+    "group": "same",
+    "pair": 14
+  }
+}
