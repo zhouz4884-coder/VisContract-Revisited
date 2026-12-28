@@ -1,0 +1,33 @@
+{
+  "version": "chartqa|val|r6chart96|v1",
+  "split": "val",
+  "target": 96,
+  "schedule": [
+    "human",
+    "generated"
+  ],
+  "order": "Alternate human and generated, 48 each. Exclude all original R5 image identities and their aliases and skip images used in either group.",
+  "identity": "SHA256(uint32BE(width) || uint32BE(height) || PIL RGB row-major bytes)",
+  "exclusion": [
+    "source_row",
+    "imgname",
+    "sha",
+    "pixel_sha"
+  ],
+  "img_rank": "SHA256(version|img|group|pixel_sha), then pixel_sha",
+  "q_rank": "SHA256(version|question|group|pixel_sha|zero-based original row as decimal), then row",
+  "prefix": "r6chart:",
+  "old_zip_sha256": "6f588d6cfe9978a13a52ca5b8691a4de6122b31957b4d6aeed58c5c2881d408d",
+  "old_lock_sha256": "35166c55a39eb348589ac0fbb622fd7d7f2080fcf97a13a6079df96a37bb5d97",
+  "author": {
+    "url": "https://huggingface.co/datasets/ahmed-masry/ChartQA/resolve/af8b6f5c08c95085271561c2a3f9d15f2b5a9031/data/val-00000-of-00001.parquet",
+    "sha256": "46ee830d03a1f288ef21be3d8d149d307cbf09404f9e056906169e617679fb09"
+  },
+  "mirror": {
+    "url": "https://huggingface.co/datasets/HuggingFaceM4/ChartQA/resolve/b605b6e08b57faf4359aeb2fe6a3ca595f99b6c5/data/val-00000-of-00001-0f11003c77497969.parquet",
+    "sha256": "de58d649aaac8343e6a3fa5ab362a0458d5b5374f4112a95fea5d1d9253dd86e"
+  },
+  "isolation": "No labels, model predictions, or question text for selection. Persist selection lock before projecting query. Reference export is separate and local only.",
+  "fresh_zip_sha256": "7ea2e1f48775cbe35ae5158ef9104121f8af850649b639f05fba6b6785362b78",
+  "fresh_lock_sha256": "8e93a7c3003f25e2b19033abbf25aad165f661ffa64bd4338d2fce5d6c12f8b6"
+}

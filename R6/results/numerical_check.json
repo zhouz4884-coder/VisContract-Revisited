@@ -1,0 +1,893 @@
+{
+ "original": "ee64ff0065b5bf31a112015fcf80d4fd75ebc66d98335878d6aa92d04f36fa85",
+ "fixed": "8bd16593abe87c2c5a5d76662a6c650600ee72d8c4a7137bdbd0e25d764b786d",
+ "target": 18,
+ "before": 18.139257431030273,
+ "after": 0.008427023887634277,
+ "full_after": 0.02824552357196808,
+ "other_unchanged": 174,
+ "reference_changes": 18,
+ "controls": 44,
+ "locations": [
+  {
+   "qid": "r6chart:0272",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 6.0735274913168355e-05,
+   "native_explicit": 6.864477653797536e-05,
+   "explicit_cut": 5.044590748623313e-06
+  },
+  {
+   "qid": "r6chart:0272",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 9.5367431640625e-06,
+   "native_cut": 2.2748077168801346e-13,
+   "native_explicit": 9.72569439408656e-13,
+   "explicit_cut": 2.0665743813904128e-12
+  },
+  {
+   "qid": "r6chart:1375",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 7.120157532552391e-05,
+   "native_explicit": 6.834952181536497e-05,
+   "explicit_cut": 9.026791120689955e-06
+  },
+  {
+   "qid": "r6chart:1375",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 2.055232786254848e-12,
+   "native_explicit": 8.582393047013963e-13,
+   "explicit_cut": 4.1408000639739364e-13
+  },
+  {
+   "qid": "r6chart:1150",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.1369542989829083,
+   "native_explicit": 0.004905111411490451,
+   "explicit_cut": 0.1655992302224599
+  },
+  {
+   "qid": "r6chart:1150",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 1.33514404296875e-05,
+   "native_cut": 4.7999008405476374e-11,
+   "native_explicit": 6.000305933526627e-10,
+   "explicit_cut": 3.484746546898667e-10
+  },
+  {
+   "qid": "r6chart:0033",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.375,
+   "native_cut": 6.825691170206449e-05,
+   "native_explicit": 3.1736392899104706e-05,
+   "explicit_cut": 3.6572996861960113e-05
+  },
+  {
+   "qid": "r6chart:0033",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.52587890625e-05,
+   "native_cut": 5.66786370524308e-13,
+   "native_explicit": 6.554070477666485e-13,
+   "explicit_cut": 2.2577363688713057e-12
+  },
+  {
+   "qid": "r6chart:1410",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.6875,
+   "native_cut": 11.581599346518917,
+   "native_explicit": 0.016395772400489388,
+   "explicit_cut": 12.167304635211838
+  },
+  {
+   "qid": "r6chart:1410",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.702664375305176,
+   "native_cut": 12.245966986970338,
+   "native_explicit": 4.631284527648489e-12,
+   "explicit_cut": 12.245962541439694
+  },
+  {
+   "qid": "r6chart:0167",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.375,
+   "native_cut": 3.7207617190592827e-06,
+   "native_explicit": 1.8061891718179086e-05,
+   "explicit_cut": 5.94310110579513e-06
+  },
+  {
+   "qid": "r6chart:0167",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 4.75265529810767e-13,
+   "native_explicit": 1.063811927504396e-09,
+   "explicit_cut": 1.1094747158009225e-09
+  },
+  {
+   "qid": "r6chart:1331",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.69140625,
+   "native_cut": 10.887194648383684,
+   "native_explicit": 9.718415571416835e-09,
+   "explicit_cut": 10.88719566400991
+  },
+  {
+   "qid": "r6chart:1331",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.694984436035156,
+   "native_cut": 11.036927865113523,
+   "native_explicit": 2.0807260092661094e-14,
+   "explicit_cut": 11.03692788519451
+  },
+  {
+   "qid": "r6chart:0141",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.0014570196548158512,
+   "native_explicit": 0.00017579936873337795,
+   "explicit_cut": 0.0006263886660591977
+  },
+  {
+   "qid": "r6chart:0141",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 9.5367431640625e-06,
+   "native_cut": 8.936447718762303e-12,
+   "native_explicit": 3.605026537003298e-11,
+   "explicit_cut": 9.27927756792221e-12
+  },
+  {
+   "qid": "r6chart:1440",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.265625,
+   "native_cut": 10.688613264339343,
+   "native_explicit": 0.001759561801614514,
+   "explicit_cut": 10.586928011596763
+  },
+  {
+   "qid": "r6chart:1440",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.272239685058594,
+   "native_cut": 10.67923279490108,
+   "native_explicit": 5.172007666052778e-12,
+   "explicit_cut": 10.679227663785953
+  },
+  {
+   "qid": "r6chart:0498",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.0033364940374328387,
+   "native_explicit": 0.0009556183279457908,
+   "explicit_cut": 0.007061042685238303
+  },
+  {
+   "qid": "r6chart:0498",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 4.450654318513234e-12,
+   "native_explicit": 2.2848639370592553e-11,
+   "explicit_cut": 9.514794273549988e-12
+  },
+  {
+   "qid": "r6chart:1580",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.3046875,
+   "native_cut": 12.01159400274665,
+   "native_explicit": 1.9421807758140512e-07,
+   "explicit_cut": 12.011599925255258
+  },
+  {
+   "qid": "r6chart:1580",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.299825191497803,
+   "native_cut": 11.869551615321614,
+   "native_explicit": 1.5917049144267567e-12,
+   "explicit_cut": 11.86955151428497
+  },
+  {
+   "qid": "r6chart:0464",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 4.431014931567183e-05,
+   "native_explicit": 2.5834035603094478e-05,
+   "explicit_cut": 0.00013236151902292905
+  },
+  {
+   "qid": "r6chart:0464",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 5.293849083416592e-13,
+   "native_explicit": 6.2967935773230446e-12,
+   "explicit_cut": 3.1813982992138456e-12
+  },
+  {
+   "qid": "r6chart:1425",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.45703125,
+   "native_cut": 18.07843262746847,
+   "native_explicit": 7.2898233920485835e-06,
+   "explicit_cut": 18.078002005314165
+  },
+  {
+   "qid": "r6chart:1425",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.424681663513184,
+   "native_cut": 17.95874459123688,
+   "native_explicit": 6.959566905706228e-14,
+   "explicit_cut": 17.95874456395264
+  },
+  {
+   "qid": "r6chart:0146",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.125,
+   "native_cut": 0.0004890809394305171,
+   "native_explicit": 0.007790826098727638,
+   "explicit_cut": 0.01212075996827916
+  },
+  {
+   "qid": "r6chart:0146",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 9.5367431640625e-06,
+   "native_cut": 6.012465317674023e-11,
+   "native_explicit": 1.9106546379088095e-10,
+   "explicit_cut": 4.654590745189894e-10
+  },
+  {
+   "qid": "r6chart:1066",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.3984375,
+   "native_cut": 10.697672622196425,
+   "native_explicit": 3.488492809060067e-06,
+   "explicit_cut": 10.697606325865024
+  },
+  {
+   "qid": "r6chart:1066",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.398075103759766,
+   "native_cut": 10.733338259029713,
+   "native_explicit": 1.728853115235753e-14,
+   "explicit_cut": 10.733338244212907
+  },
+  {
+   "qid": "r6chart:0956",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.0002173882120878659,
+   "native_explicit": 4.312280999101402e-05,
+   "explicit_cut": 7.455723607543134e-05
+  },
+  {
+   "qid": "r6chart:0956",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 1.0336943006030159e-11,
+   "native_explicit": 1.2141253790065034e-12,
+   "explicit_cut": 4.467263449139222e-12
+  },
+  {
+   "qid": "r6chart:0349",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.0020786358188275523,
+   "native_explicit": 0.016083029855712725,
+   "explicit_cut": 0.028325111183550637
+  },
+  {
+   "qid": "r6chart:0349",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 9.614068978462369e-11,
+   "native_explicit": 3.7140237359354244e-10,
+   "explicit_cut": 1.301033383907658e-10
+  },
+  {
+   "qid": "r6chart:1342",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 6.713610977060853e-06,
+   "native_explicit": 1.2992565544415508e-06,
+   "explicit_cut": 2.5934550447368786e-06
+  },
+  {
+   "qid": "r6chart:1342",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 1.4276422085932218e-13,
+   "native_explicit": 1.5340346739026322e-13,
+   "explicit_cut": 3.433971479334317e-15
+  },
+  {
+   "qid": "r6chart:1094",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.43359375,
+   "native_cut": 9.993646634293036,
+   "native_explicit": 0.0016693807916759538,
+   "explicit_cut": 9.950880923425828
+  },
+  {
+   "qid": "r6chart:1094",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.46854829788208,
+   "native_cut": 9.998911908553648,
+   "native_explicit": 1.8851758923102923e-10,
+   "explicit_cut": 9.998934359569152
+  },
+  {
+   "qid": "r6chart:0155",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 2.355366260706253e-05,
+   "native_explicit": 5.0389535714334435e-06,
+   "explicit_cut": 2.4439933542452747e-05
+  },
+  {
+   "qid": "r6chart:0155",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.33514404296875e-05,
+   "native_cut": 5.977739803806694e-13,
+   "native_explicit": 5.684049082368401e-12,
+   "explicit_cut": 2.74650147116092e-12
+  },
+  {
+   "qid": "r6chart:0176",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.0234375,
+   "native_cut": 6.117500500353802,
+   "native_explicit": 2.215936826409926e-09,
+   "explicit_cut": 6.117500252479858
+  },
+  {
+   "qid": "r6chart:0176",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.026098728179932,
+   "native_cut": 6.155767567885095,
+   "native_explicit": -2.228661384676309e-16,
+   "explicit_cut": 6.1557675679610275
+  },
+  {
+   "qid": "r6chart:1645",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.0003227455169680009,
+   "native_explicit": 1.55049546862219e-05,
+   "explicit_cut": 0.0003632872523519116
+  },
+  {
+   "qid": "r6chart:1645",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 1.754969945696349e-12,
+   "native_explicit": 5.931284061784489e-12,
+   "explicit_cut": 2.183580243857715e-12
+  },
+  {
+   "qid": "r6chart:1770",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.51953125,
+   "native_cut": 13.413060262958705,
+   "native_explicit": 0.0018520047022830104,
+   "explicit_cut": 13.336309149039568
+  },
+  {
+   "qid": "r6chart:1770",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.543918132781982,
+   "native_cut": 13.368290549992668,
+   "native_explicit": 2.3111079617232376e-10,
+   "explicit_cut": 13.368265268287267
+  },
+  {
+   "qid": "r6chart:0151",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.0009391614289993057,
+   "native_explicit": 0.005815307938607589,
+   "explicit_cut": 0.008807558442036217
+  },
+  {
+   "qid": "r6chart:0151",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 9.5367431640625e-06,
+   "native_cut": 3.8981484170651866e-12,
+   "native_explicit": 1.9594910254269287e-10,
+   "explicit_cut": 1.707152844397853e-10
+  },
+  {
+   "qid": "r6doc:53123",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.09375,
+   "native_cut": 6.830447957636776,
+   "native_explicit": 4.10348509623435e-08,
+   "explicit_cut": 6.8304567131871465
+  },
+  {
+   "qid": "r6doc:53123",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.112565040588379,
+   "native_cut": 6.830301636866879,
+   "native_explicit": 5.90939446902127e-15,
+   "explicit_cut": 6.830301644211785
+  },
+  {
+   "qid": "r6doc:55051",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.125,
+   "native_cut": 2.1388037145975797e-07,
+   "native_explicit": 5.983404930185635e-06,
+   "explicit_cut": 5.523288699643328e-06
+  },
+  {
+   "qid": "r6doc:55051",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 2.0232216902106455e-13,
+   "native_explicit": 1.9454638287481733e-14,
+   "explicit_cut": 2.3003098597285914e-13
+  },
+  {
+   "qid": "r6doc:54772",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.763671875,
+   "native_cut": 15.85471025353456,
+   "native_explicit": 0.0035693799438267157,
+   "explicit_cut": 16.008973553758324
+  },
+  {
+   "qid": "r6doc:54772",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.767955780029297,
+   "native_cut": 15.67830532853074,
+   "native_explicit": 2.061467628561585e-10,
+   "explicit_cut": 15.678335667977613
+  },
+  {
+   "qid": "r6doc:53077",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 5.832320438635722e-09,
+   "native_explicit": 7.382268799330634e-09,
+   "explicit_cut": 1.212937054025189e-10
+  },
+  {
+   "qid": "r6doc:53077",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.33514404296875e-05,
+   "native_cut": 1.877535302246182e-18,
+   "native_explicit": -1.60284291752443e-16,
+   "explicit_cut": 1.6199683461983812e-16
+  },
+  {
+   "qid": "r6doc:51963",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.0007178378555125209,
+   "native_explicit": 0.0007395481431042792,
+   "explicit_cut": 0.0013616720083236633
+  },
+  {
+   "qid": "r6doc:51963",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 1.71661376953125e-05,
+   "native_cut": 5.7522686743184594e-12,
+   "native_explicit": 8.215072433953846e-11,
+   "explicit_cut": 6.550851500517465e-11
+  },
+  {
+   "qid": "r6doc:50094",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 1.5646609563496555e-08,
+   "native_explicit": 1.6921273726182856e-09,
+   "explicit_cut": 9.24383536805939e-09
+  },
+  {
+   "qid": "r6doc:50094",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 7.62939453125e-06,
+   "native_cut": 2.8146171449604344e-16,
+   "native_explicit": 3.824469533203758e-16,
+   "explicit_cut": -5.687381099200341e-17
+  },
+  {
+   "qid": "r6doc:54273",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.591796875,
+   "native_cut": 10.78573038102492,
+   "native_explicit": 6.361214213153463e-09,
+   "explicit_cut": 10.785734282714904
+  },
+  {
+   "qid": "r6doc:54273",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.618646144866943,
+   "native_cut": 10.94056747903435,
+   "native_explicit": 1.5479664337573055e-17,
+   "explicit_cut": 10.940567479218332
+  },
+  {
+   "qid": "r6doc:51037",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 9.581149606551052e-11,
+   "native_explicit": 8.063463124067212e-10,
+   "explicit_cut": 1.1501790690018582e-09
+  },
+  {
+   "qid": "r6doc:51037",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": -3.4761990752827863e-16,
+   "native_explicit": -4.0523130033792774e-17,
+   "explicit_cut": -3.0673861005883264e-16
+  },
+  {
+   "qid": "r6doc:52242",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.0625,
+   "native_cut": 5.36455611447016,
+   "native_explicit": 2.853458332091552e-06,
+   "explicit_cut": 5.364796243661114
+  },
+  {
+   "qid": "r6doc:52242",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.120511531829834,
+   "native_cut": 5.26336721816788,
+   "native_explicit": 1.8267485824387994e-14,
+   "explicit_cut": 5.263367236564734
+  },
+  {
+   "qid": "r6doc:53913",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 5.022574975802396e-06,
+   "native_explicit": 1.0215278518995542e-05,
+   "explicit_cut": 2.0152327048284673e-05
+  },
+  {
+   "qid": "r6doc:53913",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 5.134066981858754e-14,
+   "native_explicit": 1.4523509547407083e-12,
+   "explicit_cut": 1.1254256080738735e-12
+  },
+  {
+   "qid": "r6doc:50025",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.75,
+   "native_cut": 10.725454901555546,
+   "native_explicit": 0.00012752627962042077,
+   "explicit_cut": 10.731868254134628
+  },
+  {
+   "qid": "r6doc:50025",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 6.735281467437744,
+   "native_cut": 10.772623715337572,
+   "native_explicit": 1.715276084442681e-10,
+   "explicit_cut": 10.772616222655998
+  },
+  {
+   "qid": "r6doc:53124",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 4.843147125150004e-09,
+   "native_explicit": 5.297835732418594e-10,
+   "explicit_cut": 2.2031295144086288e-09
+  },
+  {
+   "qid": "r6doc:53124",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.71661376953125e-05,
+   "native_cut": 4.967504569561356e-16,
+   "native_explicit": -8.530968726918254e-17,
+   "explicit_cut": 3.9160392919426287e-16
+  },
+  {
+   "qid": "r6doc:52862",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.74609375,
+   "native_cut": 3.2595961517838066,
+   "native_explicit": 1.0423363977798906e-08,
+   "explicit_cut": 3.2595937446524057
+  },
+  {
+   "qid": "r6doc:52862",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.729788780212402,
+   "native_cut": 3.2205834019260537,
+   "native_explicit": 7.4392586719315105e-16,
+   "explicit_cut": 3.2205834019597432
+  },
+  {
+   "qid": "r6doc:54306",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 0.00048407892017266613,
+   "native_explicit": 0.002012655455869466,
+   "explicit_cut": 0.0005620648520328931
+  },
+  {
+   "qid": "r6doc:54306",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.33514404296875e-05,
+   "native_cut": 7.218180010476833e-11,
+   "native_explicit": 1.3549613570800813e-12,
+   "explicit_cut": 5.3858815142816923e-11
+  },
+  {
+   "qid": "r6doc:53054",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.666015625,
+   "native_cut": 8.5610253020593,
+   "native_explicit": 5.952635358309995e-07,
+   "explicit_cut": 8.560963211275977
+  },
+  {
+   "qid": "r6doc:53054",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.675649642944336,
+   "native_cut": 8.51194030688865,
+   "native_explicit": 2.6361785761932906e-15,
+   "explicit_cut": 8.511940311885658
+  },
+  {
+   "qid": "r6doc:51776",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 2.787790664581295e-05,
+   "native_explicit": 9.346322890332155e-05,
+   "explicit_cut": 5.867318708121296e-05
+  },
+  {
+   "qid": "r6doc:51776",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 2.035664376338232e-13,
+   "native_explicit": 2.490249867171064e-13,
+   "explicit_cut": 4.0308936169494575e-13
+  },
+  {
+   "qid": "r6doc:50894",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.83984375,
+   "native_cut": 8.939757079881012,
+   "native_explicit": 2.9263829580873624e-11,
+   "explicit_cut": 8.939757099317346
+  },
+  {
+   "qid": "r6doc:50894",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.842220783233643,
+   "native_cut": 9.01128438003189,
+   "native_explicit": -5.3153855868878875e-16,
+   "explicit_cut": 9.011284380038735
+  },
+  {
+   "qid": "r6doc:52160",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.25,
+   "native_cut": 4.1701661353345294e-07,
+   "native_explicit": 1.6484082629860663e-06,
+   "explicit_cut": 6.839802485820061e-07
+  },
+  {
+   "qid": "r6doc:52160",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 9.5367431640625e-06,
+   "native_cut": 9.015868724041689e-15,
+   "native_explicit": 5.115401405508757e-15,
+   "explicit_cut": 2.403976533999764e-14
+  },
+  {
+   "qid": "r6doc:51167",
+   "condition": "bf",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.81640625,
+   "native_cut": 11.830368052783898,
+   "native_explicit": 9.181855663345766e-06,
+   "explicit_cut": 11.828621535417374
+  },
+  {
+   "qid": "r6doc:51167",
+   "condition": "float",
+   "flagged": true,
+   "embedding": 0.0,
+   "first_layer": 5.848948955535889,
+   "native_cut": 11.694984693054009,
+   "native_explicit": 2.0679523710039782e-13,
+   "explicit_cut": 11.694984438589044
+  },
+  {
+   "qid": "r6doc:50276",
+   "condition": "bf",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 0.375,
+   "native_cut": 1.5836334932544744e-09,
+   "native_explicit": 6.53905054452495e-10,
+   "explicit_cut": 3.912111844567271e-09
+  },
+  {
+   "qid": "r6doc:50276",
+   "condition": "float",
+   "flagged": false,
+   "embedding": 0.0,
+   "first_layer": 1.1444091796875e-05,
+   "native_cut": 3.6147875558111984e-16,
+   "native_explicit": -3.8200939144709924e-16,
+   "explicit_cut": 7.697045426396034e-16
+  }
+ ]
+}

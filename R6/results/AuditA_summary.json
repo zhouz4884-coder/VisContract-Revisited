@@ -1,0 +1,68 @@
+{
+ "hash": "7004ba956b054d540d554335f50c445dccda8e6a4be5740843c2f72868ea6907",
+ "audit": [
+  {
+   "tag": "A",
+   "layout": "high",
+   "control": "direct",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": -6.714343351067645e-37,
+   "max_kl": 1.002504390980827e-37
+  },
+  {
+   "tag": "A",
+   "layout": "high",
+   "control": "compact",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 0.0,
+   "max_kl": 0.0
+  },
+  {
+   "tag": "A",
+   "layout": "drop",
+   "control": "direct",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": -2.4867298252113356e-37,
+   "max_kl": 2.2368898821123838e-38
+  },
+  {
+   "tag": "A",
+   "layout": "global",
+   "control": "direct",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 1.0160919190771392e-40,
+   "max_kl": 1.652850316787156e-37
+  },
+  {
+   "tag": "A",
+   "layout": "global",
+   "control": "compact",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": -1.2392221616436392e-38,
+   "max_kl": 1.1136818168050522e-39
+  },
+  {
+   "tag": "A",
+   "layout": "equal",
+   "control": "direct",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 1.6992833246880992e-38,
+   "max_kl": 3.305700626761155e-37
+  },
+  {
+   "tag": "A",
+   "layout": "equal",
+   "control": "compact",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 8.386644568709498e-36,
+   "max_kl": 6.668074077637172e-35
+  }
+ ]
+}

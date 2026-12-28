@@ -1,0 +1,32 @@
+{
+ "doc": {
+  "strict": 21,
+  "literal_absent": 17,
+  "plus_files": 16,
+  "struct-exchange": 60.416666666666664,
+  "struct-exchange_lo": 51.041666666666664,
+  "struct-exchange_hi": 69.79166666666667,
+  "struct-exchange_family_lo": 47.916666666666664,
+  "struct-exchange_family_hi": 72.91666666666667,
+  "joint-writer": 63.541666666666664,
+  "joint-writer_lo": 54.166666666666664,
+  "joint-writer_hi": 72.91666666666667,
+  "joint-writer_family_lo": 51.041666666666664,
+  "joint-writer_family_hi": 75.0
+ },
+ "text": {
+  "strict": 19,
+  "literal_absent": 16,
+  "plus_files": 15,
+  "struct-exchange": 47.916666666666664,
+  "struct-exchange_lo": 37.5,
+  "struct-exchange_hi": 58.333333333333336,
+  "struct-exchange_family_lo": 34.375,
+  "struct-exchange_family_hi": 61.458333333333336,
+  "joint-writer": 52.083333333333336,
+  "joint-writer_lo": 41.666666666666664,
+  "joint-writer_hi": 62.5,
+  "joint-writer_family_lo": 39.583333333333336,
+  "joint-writer_family_hi": 64.58333333333333
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "hash": "16ab87a69984724da0265200ba7877f07337cf041c7197df9c5db6dd268dd014",
+ "audit": [
+  {
+   "tag": "K",
+   "layout": "high",
+   "control": "direct",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 0.00014380015880603546,
+   "max_kl": 0.0007501762436831461
+  },
+  {
+   "tag": "K",
+   "layout": "high",
+   "control": "compact",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 0.0,
+   "max_kl": 0.0
+  },
+  {
+   "tag": "K",
+   "layout": "drop",
+   "control": "direct",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 0.0014807931792392023,
+   "max_kl": 0.00539804720216108
+  },
+  {
+   "tag": "K",
+   "layout": "global",
+   "control": "direct",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 0.00020760541542374475,
+   "max_kl": 0.0006525080868815742
+  },
+  {
+   "tag": "K",
+   "layout": "global",
+   "control": "compact",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 0.0003603230915336187,
+   "max_kl": 0.0011097818357330167
+  },
+  {
+   "tag": "K",
+   "layout": "equal",
+   "control": "direct",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 0.002104492221477484,
+   "max_kl": 0.007351961824536572
+  },
+  {
+   "tag": "K",
+   "layout": "equal",
+   "control": "compact",
+   "matched": 8,
+   "n": 8,
+   "mean_kl": 0.001143430312935668,
+   "max_kl": 0.005221247075880751
+  }
+ ]
+}
