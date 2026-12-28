@@ -1,0 +1,5645 @@
+[
+ {
+  "manifest": "server_evidence.json",
+  "source": "V00b_probe_vision.py",
+  "sha256": "58b35f499d4eb72fd90eaca71def1b0e1b5b65b783692e8b01982399761887b8",
+  "paths": [
+   "R5/V00b_probe_vision.py",
+   "archive/workspace/旧课题再选题/机会验证/probe_vision.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "alc.py",
+  "sha256": "31c9eeacf55f85300701c2026b2473286ebb60ad85734b8b3267ebdc12da14d1",
+  "paths": [
+   "alc.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "aligned_patch.py",
+  "sha256": "47e76c0aaee5d166d4fc7ea2cc452aaf930176a3e6daaae2ec75efb18dd76755",
+  "paths": [
+   "aligned_patch.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "bank.py",
+  "sha256": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "paths": [
+   "bank.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "benchmark.py",
+  "sha256": "2e665dbe49898827fab82b1fc0e8a5512e617e42de113c1279105cfb30574363",
+  "paths": [
+   "benchmark.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "benchmark_fixed.py",
+  "sha256": "0f8ea83c876ddddda562a62c099cfa5c1f0f1f950a6d87def276620580dd9a98",
+  "paths": [
+   "benchmark_fixed.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "bounded_score.py",
+  "sha256": "cd7b758d05f292c13d5f5d74f6e06044db4d7ac4a7f9d081f417824004d6a954",
+  "paths": [
+   "bounded_score.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "confirm.py",
+  "sha256": "cf3ec4999214e2e7bc5b37cf41d20d36cd8880d44e50e9e6d183a98a04ead0ea",
+  "paths": [
+   "confirm.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "contract_file.py",
+  "sha256": "d898dbdff87e46908ffb6bc719baef40f22abd3ad73a2051f248d02b70ccd822",
+  "paths": [
+   "contract_file.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "conv_compare.py",
+  "sha256": "826c4e569dbf0eba528849a49bbde5f914fa3ee34b77f1491446a470810a65f7",
+  "paths": [
+   "conv_compare.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "cross_fixed.py",
+  "sha256": "fbf0ce86ab451c17d6bb723055a9f7c50f92d973b2dd260b2548bd8ebde2c834",
+  "paths": [
+   "cross_fixed.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "fast_patch.py",
+  "sha256": "903f9a359512b97652ddd6084cb8d72e3b9fb885643590db9b5cdd23882777b6",
+  "paths": [
+   "fast_patch.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "freeze_writer.py",
+  "sha256": "e804e51ac75b1e759e13178111c395889cb338d101c3ba670752a92a291cdfd2",
+  "paths": [
+   "freeze_writer.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "interaction.py",
+  "sha256": "34a527472447c4bf1d3c332c14ed94b90fd87a7e6eafabc89aaf034be9dc25da",
+  "paths": [
+   "interaction.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "layerbank.py",
+  "sha256": "5c042910ac0524251b8f71d037e1e93fa66b50da306bd76bdf660135095d164b",
+  "paths": [
+   "layerbank.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "localize.py",
+  "sha256": "44bb919a7ac10adf301a22bc0e8581eaaf64f3d1db8a3c7ff723e537d608968b",
+  "paths": [
+   "localize.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "mech_v2.py",
+  "sha256": "686ff4f98bb715952b4ef95f63ab3807377521f29f2ac5f7320fcd005a1975a8",
+  "paths": [
+   "mech_v2.py",
+   "mechanism.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "mechanism.py",
+  "sha256": "b8a5382efa2583a35ea4914720e685094c1e7f384eeef595848b3eff023951d9",
+  "paths": [
+   "archive/early_failed/mechanism.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "packed_read.py",
+  "sha256": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+  "paths": [
+   "packed_read.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "patch_test.py",
+  "sha256": "e41e3b4c4063d762c23660e9e9b83a0f4fd2ca0a9183bf8cbdae3440f5510189",
+  "paths": [
+   "patch_test.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "reference.py",
+  "sha256": "cf7f3bce2bdb5f2c6aca6c64b054b12240e99debb43c46e276600bc17a2cfe5a",
+  "paths": [
+   "reference.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "rough.py",
+  "sha256": "9dd80268f7931a3e5225af9f4c0b51f5941c4b1a78e70dde068230a2aa7ec5a2",
+  "paths": [
+   "rough.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "server_inventory.py",
+  "sha256": "78f240fa202451b0f9037cad69e486f0ef3d17946f7d7247b6a37454fc1823b5",
+  "paths": [
+   "server_inventory.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "spaced.py",
+  "sha256": "d99701005ee6aa397e47202738e3ac8833df0239cff4656058b3be4f96ecdec9",
+  "paths": [
+   "archive/early_failed/spaced.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "spaced_file.py",
+  "sha256": "ad84198a4f213cb16b8e1f67aabdf9fc3cd136b0ab1588701f58e549861e2fbb",
+  "paths": [
+   "spaced_file.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "spaced_v2.py",
+  "sha256": "c595644c8d553cc343fc2f49ce7754bf25ea85d02f74b9d09a88fd9c56562240",
+  "paths": [
+   "spaced.py",
+   "spaced_v2.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "sweep.py",
+  "sha256": "6c1ca63d97e65c91b05994c85c9cc70feb6e4bfadabd69992270d1b7a3c2046b",
+  "paths": [
+   "sweep.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "thinstore.py",
+  "sha256": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "paths": [
+   "thinstore.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "tile_bench.py",
+  "sha256": "09f73bba5637ca8024a2fd0a84a511041b9767e0601185cab865143d72f5dd30",
+  "paths": [
+   "tile_bench.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "transfer.py",
+  "sha256": "9725e32882b43bbc5dfc710f387fc88fdcdd63d9def76a57792d29259a76298b",
+  "paths": [
+   "transfer.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "v2_probe.py",
+  "sha256": "bc9dde46304c3c697b8db00c9289ab0b54d67c0d2b36a2d52937093034c88c71",
+  "paths": [
+   "R5/v2_probe.py",
+   "archive/workspace/旧课题再选题/机会验证/v2_probe.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "v4_probe.py",
+  "sha256": "7acb163074e6053bd7462ac1c58cc3ebabf8904169380a51cb6b54714b2d9ae5",
+  "paths": [
+   "archive/workspace/旧课题再选题/机会验证/v4_probe.py"
+  ]
+ },
+ {
+  "manifest": "server_evidence.json",
+  "source": "window_probe.py",
+  "sha256": "48dc0fe38eb680365b41ba38ddb0545754bd72f98770a391422e025f29c1e27c",
+  "paths": [
+   "window_probe.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "V00b_probe_vision.py",
+  "sha256": "58b35f499d4eb72fd90eaca71def1b0e1b5b65b783692e8b01982399761887b8",
+  "paths": [
+   "R5/V00b_probe_vision.py",
+   "archive/workspace/旧课题再选题/机会验证/probe_vision.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "alc.py",
+  "sha256": "31c9eeacf55f85300701c2026b2473286ebb60ad85734b8b3267ebdc12da14d1",
+  "paths": [
+   "alc.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "aligned_patch.py",
+  "sha256": "47e76c0aaee5d166d4fc7ea2cc452aaf930176a3e6daaae2ec75efb18dd76755",
+  "paths": [
+   "aligned_patch.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "audit_layers.py",
+  "sha256": "a90eb3b8448023516be2049b13d2e15fb54f7e8966ff4027325fb16233085721",
+  "paths": [
+   "audit_layers.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "bank.py",
+  "sha256": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "paths": [
+   "bank.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "benchmark.py",
+  "sha256": "2e665dbe49898827fab82b1fc0e8a5512e617e42de113c1279105cfb30574363",
+  "paths": [
+   "benchmark.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "benchmark_fixed.py",
+  "sha256": "0f8ea83c876ddddda562a62c099cfa5c1f0f1f950a6d87def276620580dd9a98",
+  "paths": [
+   "benchmark_fixed.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "bounded_score.py",
+  "sha256": "cd7b758d05f292c13d5f5d74f6e06044db4d7ac4a7f9d081f417824004d6a954",
+  "paths": [
+   "bounded_score.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "confirm.py",
+  "sha256": "cf3ec4999214e2e7bc5b37cf41d20d36cd8880d44e50e9e6d183a98a04ead0ea",
+  "paths": [
+   "confirm.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "contract_file.py",
+  "sha256": "d898dbdff87e46908ffb6bc719baef40f22abd3ad73a2051f248d02b70ccd822",
+  "paths": [
+   "contract_file.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "conv_compare.py",
+  "sha256": "826c4e569dbf0eba528849a49bbde5f914fa3ee34b77f1491446a470810a65f7",
+  "paths": [
+   "conv_compare.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "cross_fixed.py",
+  "sha256": "fbf0ce86ab451c17d6bb723055a9f7c50f92d973b2dd260b2548bd8ebde2c834",
+  "paths": [
+   "cross_fixed.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "fast_patch.py",
+  "sha256": "903f9a359512b97652ddd6084cb8d72e3b9fb885643590db9b5cdd23882777b6",
+  "paths": [
+   "fast_patch.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "freeze_writer.py",
+  "sha256": "e804e51ac75b1e759e13178111c395889cb338d101c3ba670752a92a291cdfd2",
+  "paths": [
+   "freeze_writer.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "interaction.py",
+  "sha256": "34a527472447c4bf1d3c332c14ed94b90fd87a7e6eafabc89aaf034be9dc25da",
+  "paths": [
+   "interaction.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "layerbank.py",
+  "sha256": "5c042910ac0524251b8f71d037e1e93fa66b50da306bd76bdf660135095d164b",
+  "paths": [
+   "layerbank.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "localize.py",
+  "sha256": "44bb919a7ac10adf301a22bc0e8581eaaf64f3d1db8a3c7ff723e537d608968b",
+  "paths": [
+   "localize.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "mech_v2.py",
+  "sha256": "686ff4f98bb715952b4ef95f63ab3807377521f29f2ac5f7320fcd005a1975a8",
+  "paths": [
+   "mech_v2.py",
+   "mechanism.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "mechanism.py",
+  "sha256": "b8a5382efa2583a35ea4914720e685094c1e7f384eeef595848b3eff023951d9",
+  "paths": [
+   "archive/early_failed/mechanism.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "packed_read.py",
+  "sha256": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+  "paths": [
+   "packed_read.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "patch_test.py",
+  "sha256": "e41e3b4c4063d762c23660e9e9b83a0f4fd2ca0a9183bf8cbdae3440f5510189",
+  "paths": [
+   "patch_test.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "reference.py",
+  "sha256": "cf7f3bce2bdb5f2c6aca6c64b054b12240e99debb43c46e276600bc17a2cfe5a",
+  "paths": [
+   "reference.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "rough.py",
+  "sha256": "9dd80268f7931a3e5225af9f4c0b51f5941c4b1a78e70dde068230a2aa7ec5a2",
+  "paths": [
+   "rough.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "server_inventory.py",
+  "sha256": "78f240fa202451b0f9037cad69e486f0ef3d17946f7d7247b6a37454fc1823b5",
+  "paths": [
+   "server_inventory.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "spaced.py",
+  "sha256": "d99701005ee6aa397e47202738e3ac8833df0239cff4656058b3be4f96ecdec9",
+  "paths": [
+   "archive/early_failed/spaced.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "spaced_file.py",
+  "sha256": "ad84198a4f213cb16b8e1f67aabdf9fc3cd136b0ab1588701f58e549861e2fbb",
+  "paths": [
+   "spaced_file.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "spaced_v2.py",
+  "sha256": "c595644c8d553cc343fc2f49ce7754bf25ea85d02f74b9d09a88fd9c56562240",
+  "paths": [
+   "spaced.py",
+   "spaced_v2.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "sweep.py",
+  "sha256": "6c1ca63d97e65c91b05994c85c9cc70feb6e4bfadabd69992270d1b7a3c2046b",
+  "paths": [
+   "sweep.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "thinstore.py",
+  "sha256": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "paths": [
+   "thinstore.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "tile_bench.py",
+  "sha256": "09f73bba5637ca8024a2fd0a84a511041b9767e0601185cab865143d72f5dd30",
+  "paths": [
+   "tile_bench.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "transfer.py",
+  "sha256": "9725e32882b43bbc5dfc710f387fc88fdcdd63d9def76a57792d29259a76298b",
+  "paths": [
+   "transfer.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "v2_probe.py",
+  "sha256": "bc9dde46304c3c697b8db00c9289ab0b54d67c0d2b36a2d52937093034c88c71",
+  "paths": [
+   "R5/v2_probe.py",
+   "archive/workspace/旧课题再选题/机会验证/v2_probe.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "v4_probe.py",
+  "sha256": "7acb163074e6053bd7462ac1c58cc3ebabf8904169380a51cb6b54714b2d9ae5",
+  "paths": [
+   "archive/workspace/旧课题再选题/机会验证/v4_probe.py"
+  ]
+ },
+ {
+  "manifest": "server_final.json",
+  "source": "window_probe.py",
+  "sha256": "48dc0fe38eb680365b41ba38ddb0545754bd72f98770a391422e025f29c1e27c",
+  "paths": [
+   "window_probe.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "V00b_probe_vision.py",
+  "sha256": "58b35f499d4eb72fd90eaca71def1b0e1b5b65b783692e8b01982399761887b8",
+  "paths": [
+   "R5/V00b_probe_vision.py",
+   "archive/workspace/旧课题再选题/机会验证/probe_vision.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "balance.py",
+  "sha256": "da99206567fc39daafd373285815b411e671fe184d52e2ae2ad54efe3b65b739",
+  "paths": [
+   "R4/balance.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "balanced.py",
+  "sha256": "4bcae2a8c22ee0d04f394ca8e265ad0b7ce8a7df1faaafaea591ab591ebc90eb",
+  "paths": [
+   "R4/balanced.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "bank.py",
+  "sha256": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "paths": [
+   "bank.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "bounded_score.py",
+  "sha256": "cd7b758d05f292c13d5f5d74f6e06044db4d7ac4a7f9d081f417824004d6a954",
+  "paths": [
+   "bounded_score.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "center.py",
+  "sha256": "e91029adda40bc2574a0b2573690e1d33fd1b5f3aa5101854631312873152709",
+  "paths": [
+   "R4/center.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "center_math.py",
+  "sha256": "42a5c12ef45af44b83166cb85b890254c009c1b904eb7025969fed23c6285799",
+  "paths": [
+   "R4/center_math.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "column.py",
+  "sha256": "dbeca0fdcd3b2965f8d382d399d094635eff52e0ffc72b24015c7579273f45e6",
+  "paths": [
+   "R4/column.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "cube.py",
+  "sha256": "043a4718fe63fb21e5c62cf172e67063980315e3836e96cee807b074ffb4fe22",
+  "paths": [
+   "R4/cube.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "fibercal.py",
+  "sha256": "81bf027919e8756c88de82c14275dc188199443fd2e19ac8d27e135bfacf58f1",
+  "paths": [
+   "R4/fibercal.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "fit.py",
+  "sha256": "7941c1c2c3414072ad25a08a14beb9f56834b3fdd7dbf4d7399bd022264c4299",
+  "paths": [
+   "R4/fit.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "gradient_check.py",
+  "sha256": "a9a53da2a60784464dcd7780d0566805aab65af138b87233e4056c6c31375331",
+  "paths": [
+   "R4/gradient_check.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "layerbank.py",
+  "sha256": "5c042910ac0524251b8f71d037e1e93fa66b50da306bd76bdf660135095d164b",
+  "paths": [
+   "layerbank.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "mix_read.py",
+  "sha256": "70100ea7c314510bed4fe026ded7fba12f1a4840c94b5046443ef5a29ee38ed1",
+  "paths": [
+   "R4/mix_read.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "mix_writer.py",
+  "sha256": "a756979bb718c0f145578ef7d689a4d70a9533c0b337d46cca114f7514618cd7",
+  "paths": [
+   "R4/mix_writer.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "once_eval.py",
+  "sha256": "0c9b8ea1f7e3fda7fe5bebbe12d6df27dfc4a021bee45697d942af66592a8a60",
+  "paths": [
+   "R4/once_eval.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "packed_read.py",
+  "sha256": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+  "paths": [
+   "packed_read.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "phase.py",
+  "sha256": "0450850a6bf4bfe6c34a5c8ceef23811218994366dd7acbb18f93482139247da",
+  "paths": [
+   "R4/phase.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "pilot.py",
+  "sha256": "f9473c4c54d81f58b27d486e003f8c8436fc463c027ace508a6bdaed0cbf69f1",
+  "paths": [
+   "R4/pilot.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "safe_cal.py",
+  "sha256": "011eb7758297f5b428b8fa14611a2d4892a2de441df005b498f3a95bcd2ef454",
+  "paths": [
+   "R4/safe_cal.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "server_receipt.py",
+  "sha256": "a8262dd0bc2a836bf222a63b92199c786fb893364316653ba31906dd7e069731",
+  "paths": [
+   "R4/server_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "thinstore.py",
+  "sha256": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "paths": [
+   "thinstore.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "transfer.py",
+  "sha256": "9725e32882b43bbc5dfc710f387fc88fdcdd63d9def76a57792d29259a76298b",
+  "paths": [
+   "transfer.py"
+  ]
+ },
+ {
+  "manifest": "R4/manifest.json",
+  "source": "v2_probe.py",
+  "sha256": "bc9dde46304c3c697b8db00c9289ab0b54d67c0d2b36a2d52937093034c88c71",
+  "paths": [
+   "R5/v2_probe.py",
+   "archive/workspace/旧课题再选题/机会验证/v2_probe.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "V00b_probe_vision.py",
+  "sha256": "58b35f499d4eb72fd90eaca71def1b0e1b5b65b783692e8b01982399761887b8",
+  "paths": [
+   "R5/V00b_probe_vision.py",
+   "archive/workspace/旧课题再选题/机会验证/probe_vision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "adapters.py",
+  "sha256": "1439b8fffd4c20af238d8f8225f2ff69de0f2a4ea175bcf15e1a94a45e126039",
+  "paths": [
+   "R5/adapters.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "adapters2.py",
+  "sha256": "c3281ec9749f3d105d56cc97e39372c5cfe7fbb2c0aa791c925e876b18183e78",
+  "paths": [
+   "R5/adapters2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "adapters3.py",
+  "sha256": "f2131908b2af31ffd3fc643ce3a009dabcc83622e96c6371568675e3864637b5",
+  "paths": [
+   "R5/adapters3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "bank.py",
+  "sha256": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "paths": [
+   "bank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "center.py",
+  "sha256": "e91029adda40bc2574a0b2573690e1d33fd1b5f3aa5101854631312873152709",
+  "paths": [
+   "R4/center.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "choose.py",
+  "sha256": "802cc71cc717a42858455996f92f30ca2be4e1c03d0efe6ba089d587539e2601",
+  "paths": [
+   "R5/choose.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "choose_checked.py",
+  "sha256": "8fe7f612de127626b0b6d37fb416b121a3751dc290827afae71d00e616e6f555",
+  "paths": [
+   "R5/choose_checked.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "codeqa.py",
+  "sha256": "6b19793b21d74bd2c398864dff7ee5079650d4d584abc09d19e8c51608d84f6b",
+  "paths": [
+   "R5/codeqa.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "cover.py",
+  "sha256": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752",
+  "paths": [
+   "R5/cover.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "cube.py",
+  "sha256": "043a4718fe63fb21e5c62cf172e67063980315e3836e96cee807b074ffb4fe22",
+  "paths": [
+   "R4/cube.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "evaluate.py",
+  "sha256": "cff2d0c744a5c01d03212b5176eb16b76d3aa1ed58e16e7868ef5071db8b55ad",
+  "paths": [
+   "R5/evaluate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family.py",
+  "sha256": "4e74b72759f93a66cbeb44fd826bd73584c9745607c96db5088b42d859d3e83c",
+  "paths": [
+   "R5/family.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family10.py",
+  "sha256": "6bf50d46e0cb8a82dd2b69462e8a4f5b535753a76939a1dfff3226f22d7a521d",
+  "paths": [
+   "R5/family10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family2.py",
+  "sha256": "389e7f3472ecfbbef85f0e92bd6b6f7fadf5b1264b821e61eda97ebc34b56dcf",
+  "paths": [
+   "R5/family2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family3.py",
+  "sha256": "3122bf71f3948d025a8302d0afd5dc2469c677fba97dc67c3aa28ef4eb70ab12",
+  "paths": [
+   "R5/family3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family4.py",
+  "sha256": "c9944d42d1b524c0d5a860509ee0e442e3f94276347b77736362524dd877e6dd",
+  "paths": [
+   "R5/family4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family5.py",
+  "sha256": "8c50bd969ee0fb1f23365a270ac7ee0bb7b0c1befa38466da7618efb60cc7741",
+  "paths": [
+   "R5/family5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family6.py",
+  "sha256": "748654ebed353d08ad97710271a7fff8b0611d6adb596304f0142fd51252a555",
+  "paths": [
+   "R5/family6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family7.py",
+  "sha256": "8be2c76b1f62940908fc585d4f3fa53d7debfe312aa061365e98938a2a40f539",
+  "paths": [
+   "R5/family7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family8.py",
+  "sha256": "29fe57a597d8f26e6eee43cab2ede05d0918727af4a3e4855f1465428f3072d7",
+  "paths": [
+   "R5/family8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "family9.py",
+  "sha256": "83f8ccfcfa8355ea508caa23bca83134e3e36ca19e9108fb6c1e65c3881b5622",
+  "paths": [
+   "R5/family9.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "file_receipt.py",
+  "sha256": "bd7b4ebc4654d929443281cd3c596ae9c31c3c2a4b9e9a663a85312648954d60",
+  "paths": [
+   "R5/file_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "fit_code.py",
+  "sha256": "9e453558490b7fe79a21df68f40a2ad3d8aaa6e35184f8f6d79ce7f11b0aeb52",
+  "paths": [
+   "R5/fit_code.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "flow.py",
+  "sha256": "ee54c2fdf9cbf1c1bfac62141a8597afe70c1a0efb8fe2521927a88bfc7dd7ec",
+  "paths": [
+   "R5/flow.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "internvl2_native.py",
+  "sha256": "b0550bd18d00bd7cba68bd13741539962b2d30a3a0c8a46386d19411d4a5a80f",
+  "paths": [
+   "R5/Phi3核查/internvl2_native.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "layerbank.py",
+  "sha256": "5c042910ac0524251b8f71d037e1e93fa66b50da306bd76bdf660135095d164b",
+  "paths": [
+   "layerbank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "manifest_gpu.py",
+  "sha256": "052f0e2f8efd052a7dd73858cae64b80a1085bb430a7a4fea13abebd6a724c94",
+  "paths": [
+   "R5/manifest_gpu.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "next.py",
+  "sha256": "3b00cbbbc040453a98f962ca4ef3cab1f39331f6b06ebdb51bc017a06f326f69",
+  "paths": [
+   "R5/next.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "obtain_gemma.py",
+  "sha256": "feef6a0c1701923f1d20c0840889742c2c1f2e613cd263a347a72c2c24236760",
+  "paths": [
+   "R5/obtain_gemma.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "packed_read.py",
+  "sha256": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+  "paths": [
+   "packed_read.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "patch.py",
+  "sha256": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07",
+  "paths": [
+   "R5/patch.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "physical.py",
+  "sha256": "713c609bcacf74b8f13338b96c899cdce4603734982b961450b2a254a49b0d0f",
+  "paths": [
+   "R5/physical.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "physical2.py",
+  "sha256": "3a788918c1d3bed147e39f3a5c1b86e59dd11e0637b7cc0b402ccd98eea7ebee",
+  "paths": [
+   "R5/physical2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "physical3.py",
+  "sha256": "faceac70c08a589d678d16ef927712155322c12bec47a7698e0fa9d1a627ddf5",
+  "paths": [
+   "R5/physical3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "posterior.py",
+  "sha256": "ea82ad6de4778e68a14cd84ba873ba74041885920a65dda03306dc5be587aa97",
+  "paths": [
+   "R5/posterior.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "precision.py",
+  "sha256": "7c2dbf942429ccdf722542de7c8bec6a75914a0bf2a1b88668e1e405c60f7410",
+  "paths": [
+   "R5/precision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "reduce_audit.py",
+  "sha256": "dbe41167161b019e6b3aa0d547ba9c787b5ab9e45bda03b46615926a0916bcf6",
+  "paths": [
+   "R5/reduce_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "replay_audit.py",
+  "sha256": "24de7b176d1882300a628dacb1aa362e6e526e6376056abe5f9f0f6bed30b8d8",
+  "paths": [
+   "R5/replay_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "reversal.py",
+  "sha256": "d4b851dc2c80b71d933240ef14f968d029e5afdc66b9d15caad65e8b34f36f26",
+  "paths": [
+   "R5/reversal.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "rules.py",
+  "sha256": "677898ef019b158a2f7938b98c24aa8e78a8f6e0bd39ff991ae1fd6949db8a8e",
+  "paths": [
+   "R5/rules.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "scan.py",
+  "sha256": "9617ef0c9a852993f955f00a94adafeba38e4d4bd1190b25565a3c91460907f9",
+  "paths": [
+   "R5/scan.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "series.py",
+  "sha256": "8fcbb673216377397e59dbba3dbb9d57f47c4a9d5123315fdd7135f811c29f08",
+  "paths": [
+   "R5/series.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "session.py",
+  "sha256": "32dd202f4dc6f4dc55337e7c8f02a20aa8e7c16d82f4cca5fd6fda18cc9565aa",
+  "paths": [
+   "R5/session.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "source.py",
+  "sha256": "15cfceec0d282a09638d81c419f5766ff26786d1f7916e68d465129efe79edb2",
+  "paths": [
+   "R5/source.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "store_format.py",
+  "sha256": "51ef4f97ecfe81ca84139cb56bd25e2599c29fb23d8b6e642b00c3b4517e372a",
+  "paths": [
+   "R5/store_format.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "tasks.py",
+  "sha256": "b7e8134cfa02681ac59965c32fab0319feb74542098fba062e472f4470c660ed",
+  "paths": [
+   "R5/tasks.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "tasks_long.py",
+  "sha256": "451812c2bb953c5316a74f1d5cb8cd454c02661d160150f507d8154911fc1626",
+  "paths": [
+   "R5/tasks_long.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "thinstore.py",
+  "sha256": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "paths": [
+   "thinstore.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "transfer.py",
+  "sha256": "9725e32882b43bbc5dfc710f387fc88fdcdd63d9def76a57792d29259a76298b",
+  "paths": [
+   "transfer.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0400.json",
+  "source": "v2_probe.py",
+  "sha256": "bc9dde46304c3c697b8db00c9289ab0b54d67c0d2b36a2d52937093034c88c71",
+  "paths": [
+   "R5/v2_probe.py",
+   "archive/workspace/旧课题再选题/机会验证/v2_probe.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "V00b_probe_vision.py",
+  "sha256": "58b35f499d4eb72fd90eaca71def1b0e1b5b65b783692e8b01982399761887b8",
+  "paths": [
+   "R5/V00b_probe_vision.py",
+   "archive/workspace/旧课题再选题/机会验证/probe_vision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "adapters.py",
+  "sha256": "1439b8fffd4c20af238d8f8225f2ff69de0f2a4ea175bcf15e1a94a45e126039",
+  "paths": [
+   "R5/adapters.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "adapters2.py",
+  "sha256": "c3281ec9749f3d105d56cc97e39372c5cfe7fbb2c0aa791c925e876b18183e78",
+  "paths": [
+   "R5/adapters2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "adapters3.py",
+  "sha256": "f2131908b2af31ffd3fc643ce3a009dabcc83622e96c6371568675e3864637b5",
+  "paths": [
+   "R5/adapters3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "bank.py",
+  "sha256": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "paths": [
+   "bank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "center.py",
+  "sha256": "e91029adda40bc2574a0b2573690e1d33fd1b5f3aa5101854631312873152709",
+  "paths": [
+   "R4/center.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "choose.py",
+  "sha256": "802cc71cc717a42858455996f92f30ca2be4e1c03d0efe6ba089d587539e2601",
+  "paths": [
+   "R5/choose.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "choose_checked.py",
+  "sha256": "8fe7f612de127626b0b6d37fb416b121a3751dc290827afae71d00e616e6f555",
+  "paths": [
+   "R5/choose_checked.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "codeqa.py",
+  "sha256": "6b19793b21d74bd2c398864dff7ee5079650d4d584abc09d19e8c51608d84f6b",
+  "paths": [
+   "R5/codeqa.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "codeqa2.py",
+  "sha256": "f2ce8cd65dac6dc295585e49dc02dc420cc51ccd31732d1743b01dccef7d736a",
+  "paths": [
+   "R5/codeqa2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "codeqa3.py",
+  "sha256": "232dbe445f271d81fe9471effa945f9ead4c471b546f2343d7b92fb702cea3ab",
+  "paths": [
+   "R5/codeqa3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "count_reader.py",
+  "sha256": "fc3b69d4ed332106fb1f68584299fccc43af4bf838ab7234c27d974f6e15b759",
+  "paths": [
+   "R5/count_reader.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "cover.py",
+  "sha256": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752",
+  "paths": [
+   "R5/cover.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "cube.py",
+  "sha256": "043a4718fe63fb21e5c62cf172e67063980315e3836e96cee807b074ffb4fe22",
+  "paths": [
+   "R4/cube.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "edge.py",
+  "sha256": "cb7c24a44ee3413819ec633dd96642a0f080f2ddc01868bad2b8b5fc6021cf95",
+  "paths": [
+   "R5/edge.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "evaluate.py",
+  "sha256": "cff2d0c744a5c01d03212b5176eb16b76d3aa1ed58e16e7868ef5071db8b55ad",
+  "paths": [
+   "R5/evaluate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "exact_replay.py",
+  "sha256": "1e2966b645c5c33469e37d8bda353268ccf98b4bc32f03c4995a04e54b38bf20",
+  "paths": [
+   "R5/exact_replay.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family.py",
+  "sha256": "4e74b72759f93a66cbeb44fd826bd73584c9745607c96db5088b42d859d3e83c",
+  "paths": [
+   "R5/family.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family10.py",
+  "sha256": "6bf50d46e0cb8a82dd2b69462e8a4f5b535753a76939a1dfff3226f22d7a521d",
+  "paths": [
+   "R5/family10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family11.py",
+  "sha256": "24a216045b4e30d031b084efcba4f33d98e057c82fa73ba14e94641fa41ecdcb",
+  "paths": [
+   "R5/family11.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family12.py",
+  "sha256": "8a91f6ef2b91a9079514fb422c552cb330ff0d7539d5ecf094c67ab30382c49b",
+  "paths": [
+   "R5/family12.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family13.py",
+  "sha256": "2b79ca3781212673cb85d1a2bf681946baef4c78d185c85d30b651506c4ea945",
+  "paths": [
+   "R5/family13.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family14.py",
+  "sha256": "2dc5739ea8b7d148376ac94d5c372071511fca399574b5e0934e972a462fb0ca",
+  "paths": [
+   "R5/family14.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family2.py",
+  "sha256": "389e7f3472ecfbbef85f0e92bd6b6f7fadf5b1264b821e61eda97ebc34b56dcf",
+  "paths": [
+   "R5/family2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family3.py",
+  "sha256": "3122bf71f3948d025a8302d0afd5dc2469c677fba97dc67c3aa28ef4eb70ab12",
+  "paths": [
+   "R5/family3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family4.py",
+  "sha256": "c9944d42d1b524c0d5a860509ee0e442e3f94276347b77736362524dd877e6dd",
+  "paths": [
+   "R5/family4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family5.py",
+  "sha256": "8c50bd969ee0fb1f23365a270ac7ee0bb7b0c1befa38466da7618efb60cc7741",
+  "paths": [
+   "R5/family5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family6.py",
+  "sha256": "748654ebed353d08ad97710271a7fff8b0611d6adb596304f0142fd51252a555",
+  "paths": [
+   "R5/family6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family7.py",
+  "sha256": "8be2c76b1f62940908fc585d4f3fa53d7debfe312aa061365e98938a2a40f539",
+  "paths": [
+   "R5/family7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family8.py",
+  "sha256": "29fe57a597d8f26e6eee43cab2ede05d0918727af4a3e4855f1465428f3072d7",
+  "paths": [
+   "R5/family8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "family9.py",
+  "sha256": "83f8ccfcfa8355ea508caa23bca83134e3e36ca19e9108fb6c1e65c3881b5622",
+  "paths": [
+   "R5/family9.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "file_receipt.py",
+  "sha256": "bd7b4ebc4654d929443281cd3c596ae9c31c3c2a4b9e9a663a85312648954d60",
+  "paths": [
+   "R5/file_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "fit_code.py",
+  "sha256": "9e453558490b7fe79a21df68f40a2ad3d8aaa6e35184f8f6d79ce7f11b0aeb52",
+  "paths": [
+   "R5/fit_code.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "flow.py",
+  "sha256": "ee54c2fdf9cbf1c1bfac62141a8597afe70c1a0efb8fe2521927a88bfc7dd7ec",
+  "paths": [
+   "R5/flow.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "focus_file.py",
+  "sha256": "2a905077d8503862ca15d8f848ec2bfce3a2cb42b58691cc3faa6abfb3b822c6",
+  "paths": [
+   "R5/focus_file.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "focus_layout.py",
+  "sha256": "805db0f01546886c9dc050ae51c7aca94e7b66e6ce7623dd760eaccae0276804",
+  "paths": [
+   "R5/focus_layout.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "gain.py",
+  "sha256": "a89a9b9f02d1d38510aa03c3f0ecd40a0d63b2f7ba68cca9915a95a2f5b776e8",
+  "paths": [
+   "R5/gain.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "internvl2_native.py",
+  "sha256": "b0550bd18d00bd7cba68bd13741539962b2d30a3a0c8a46386d19411d4a5a80f",
+  "paths": [
+   "R5/Phi3核查/internvl2_native.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "layerbank.py",
+  "sha256": "5c042910ac0524251b8f71d037e1e93fa66b50da306bd76bdf660135095d164b",
+  "paths": [
+   "layerbank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu.py",
+  "sha256": "052f0e2f8efd052a7dd73858cae64b80a1085bb430a7a4fea13abebd6a724c94",
+  "paths": [
+   "R5/manifest_gpu.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu10.py",
+  "sha256": "2f2a354d690fe36f7348397d2cd3a1a06a31bb86716e7fe4cc061f047f7a53e2",
+  "paths": [
+   "R5/manifest_gpu10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu2.py",
+  "sha256": "4839a45b9fd2f733142f9c6ca4b195610b22cb05361e7603983569be0d8ba36a",
+  "paths": [
+   "R5/manifest_gpu2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu3.py",
+  "sha256": "8439b920c04b7f6f187146b838b0c458783a8b4fcfaae5948a9969c143fe5a4d",
+  "paths": [
+   "R5/manifest_gpu3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu4.py",
+  "sha256": "40d83e55aca0894fe7a113758156ebaf95b7fa2cf9c13ecb4f315cc86c4c9f5d",
+  "paths": [
+   "R5/manifest_gpu4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu5.py",
+  "sha256": "db05daeffad9c2e2e04757fc7ef159cc9071cf78613b536ed248fa7f6755dd11",
+  "paths": [
+   "R5/manifest_gpu5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu6.py",
+  "sha256": "7ead44576a6b56964fb9fa628b001e6545b0b4c0f3b922d7c98dc131340b8d0c",
+  "paths": [
+   "R5/manifest_gpu6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu7.py",
+  "sha256": "3def4da1a4733b34b39f150f9478e9b9e9348cd6148086ca9d9ee93f6ae17ca9",
+  "paths": [
+   "R5/manifest_gpu7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "manifest_gpu8.py",
+  "sha256": "135887236d81b52b27186c55c919568835d4cfd88bbda62271426d32718d9279",
+  "paths": [
+   "R5/manifest_gpu8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "mini_receipt.py",
+  "sha256": "9de9fb8891faec30f33f06d1b55ca8a6b4448db916034d4f935ab29dfc0602c9",
+  "paths": [
+   "R5/mini_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "next.py",
+  "sha256": "3b00cbbbc040453a98f962ca4ef3cab1f39331f6b06ebdb51bc017a06f326f69",
+  "paths": [
+   "R5/next.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "obtain_gemma.py",
+  "sha256": "feef6a0c1701923f1d20c0840889742c2c1f2e613cd263a347a72c2c24236760",
+  "paths": [
+   "R5/obtain_gemma.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "packed_read.py",
+  "sha256": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+  "paths": [
+   "packed_read.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "patch.py",
+  "sha256": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07",
+  "paths": [
+   "R5/patch.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "phase.py",
+  "sha256": "133208007962356df6059d2bd41239de6633169f382f988780618b93797b7416",
+  "paths": [
+   "R5/phase.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "physical.py",
+  "sha256": "713c609bcacf74b8f13338b96c899cdce4603734982b961450b2a254a49b0d0f",
+  "paths": [
+   "R5/physical.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "physical2.py",
+  "sha256": "3a788918c1d3bed147e39f3a5c1b86e59dd11e0637b7cc0b402ccd98eea7ebee",
+  "paths": [
+   "R5/physical2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "physical3.py",
+  "sha256": "faceac70c08a589d678d16ef927712155322c12bec47a7698e0fa9d1a627ddf5",
+  "paths": [
+   "R5/physical3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "posterior.py",
+  "sha256": "ea82ad6de4778e68a14cd84ba873ba74041885920a65dda03306dc5be587aa97",
+  "paths": [
+   "R5/posterior.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "precision.py",
+  "sha256": "7c2dbf942429ccdf722542de7c8bec6a75914a0bf2a1b88668e1e405c60f7410",
+  "paths": [
+   "R5/precision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "reduce_audit.py",
+  "sha256": "dbe41167161b019e6b3aa0d547ba9c787b5ab9e45bda03b46615926a0916bcf6",
+  "paths": [
+   "R5/reduce_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "relay.py",
+  "sha256": "c2ea892ec396724f3ce131aa43ce73cd6188a15c6dfb32c2e82b7eaff6bc6ca6",
+  "paths": [
+   "R5/relay.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "replay_audit.py",
+  "sha256": "24de7b176d1882300a628dacb1aa362e6e526e6376056abe5f9f0f6bed30b8d8",
+  "paths": [
+   "R5/replay_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "reversal.py",
+  "sha256": "d4b851dc2c80b71d933240ef14f968d029e5afdc66b9d15caad65e8b34f36f26",
+  "paths": [
+   "R5/reversal.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "robust.py",
+  "sha256": "7af910f332caf05f591886794e7aec114ea0bc22801df05d8484e767a58270fa",
+  "paths": [
+   "R5/robust.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "route.py",
+  "sha256": "4bb4c7f1d968806069597e5eab1939cc5a2957678d7da471549474bc38186940",
+  "paths": [
+   "R5/route.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "route2.py",
+  "sha256": "b6a89ea9e79f8090c26995d9ec771404cf6107903adc9c153fa5a697b405ee6b",
+  "paths": [
+   "R5/route2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "route3.py",
+  "sha256": "5875a246dd2fe81542caed9bb1776ae343d67af82c57f68a680be3607783a5b2",
+  "paths": [
+   "R5/route3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "row_controls.py",
+  "sha256": "c8b4a4ec0f84b51f001cdeb2ef0ef69ce41a4d2a74d73c14ef1fe7a0a4d6793e",
+  "paths": [
+   "R5/row_controls.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "row_solver.py",
+  "sha256": "bb5b0c8e4eca40d1632d25b152985d2ef02a1c76c83b901876f2dec610d86da4",
+  "paths": [
+   "R5/row_solver.py",
+   "R5/独立校验/行数分配/allocate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "row_trial.py",
+  "sha256": "b9828969ef89cd133e5b24d848d0f6992fc294197cd59216c4cb9588a5247fc3",
+  "paths": [
+   "R5/row_trial.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "rules.py",
+  "sha256": "677898ef019b158a2f7938b98c24aa8e78a8f6e0bd39ff991ae1fd6949db8a8e",
+  "paths": [
+   "R5/rules.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "scan.py",
+  "sha256": "9617ef0c9a852993f955f00a94adafeba38e4d4bd1190b25565a3c91460907f9",
+  "paths": [
+   "R5/scan.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "series.py",
+  "sha256": "8fcbb673216377397e59dbba3dbb9d57f47c4a9d5123315fdd7135f811c29f08",
+  "paths": [
+   "R5/series.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "session.py",
+  "sha256": "32dd202f4dc6f4dc55337e7c8f02a20aa8e7c16d82f4cca5fd6fda18cc9565aa",
+  "paths": [
+   "R5/session.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "single_phase.py",
+  "sha256": "68578ffb2cf9867bae0b6acc9b1ab548c7e67008658f525852f524ab7da58a03",
+  "paths": [
+   "R5/single_phase.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "single_phase2.py",
+  "sha256": "e3a27d181ed973c669bfeb77d664b35a856fc45d81c4ba961a03fb9342abc3f0",
+  "paths": [
+   "R5/single_phase2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "source.py",
+  "sha256": "15cfceec0d282a09638d81c419f5766ff26786d1f7916e68d465129efe79edb2",
+  "paths": [
+   "R5/source.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "source2.py",
+  "sha256": "f3e388321d134300269c0ccd9c9c0243a1dccccc0dfffb89733c8a4f78357d98",
+  "paths": [
+   "R5/source2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "store_format.py",
+  "sha256": "51ef4f97ecfe81ca84139cb56bd25e2599c29fb23d8b6e642b00c3b4517e372a",
+  "paths": [
+   "R5/store_format.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "tasks.py",
+  "sha256": "b7e8134cfa02681ac59965c32fab0319feb74542098fba062e472f4470c660ed",
+  "paths": [
+   "R5/tasks.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "tasks_long.py",
+  "sha256": "451812c2bb953c5316a74f1d5cb8cd454c02661d160150f507d8154911fc1626",
+  "paths": [
+   "R5/tasks_long.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "thinstore.py",
+  "sha256": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "paths": [
+   "thinstore.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "transfer.py",
+  "sha256": "9725e32882b43bbc5dfc710f387fc88fdcdd63d9def76a57792d29259a76298b",
+  "paths": [
+   "transfer.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "two_fit.py",
+  "sha256": "a87d6cbc37451120260a0f0deffb586e45eae6119e9b16ea73aa79e2d8aff8c3",
+  "paths": [
+   "R5/two_fit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0616.json",
+  "source": "v2_probe.py",
+  "sha256": "bc9dde46304c3c697b8db00c9289ab0b54d67c0d2b36a2d52937093034c88c71",
+  "paths": [
+   "R5/v2_probe.py",
+   "archive/workspace/旧课题再选题/机会验证/v2_probe.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "V00b_probe_vision.py",
+  "sha256": "58b35f499d4eb72fd90eaca71def1b0e1b5b65b783692e8b01982399761887b8",
+  "paths": [
+   "R5/V00b_probe_vision.py",
+   "archive/workspace/旧课题再选题/机会验证/probe_vision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "adapters.py",
+  "sha256": "1439b8fffd4c20af238d8f8225f2ff69de0f2a4ea175bcf15e1a94a45e126039",
+  "paths": [
+   "R5/adapters.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "adapters2.py",
+  "sha256": "c3281ec9749f3d105d56cc97e39372c5cfe7fbb2c0aa791c925e876b18183e78",
+  "paths": [
+   "R5/adapters2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "adapters3.py",
+  "sha256": "f2131908b2af31ffd3fc643ce3a009dabcc83622e96c6371568675e3864637b5",
+  "paths": [
+   "R5/adapters3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "bank.py",
+  "sha256": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "paths": [
+   "bank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "center.py",
+  "sha256": "e91029adda40bc2574a0b2573690e1d33fd1b5f3aa5101854631312873152709",
+  "paths": [
+   "R4/center.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "choose.py",
+  "sha256": "802cc71cc717a42858455996f92f30ca2be4e1c03d0efe6ba089d587539e2601",
+  "paths": [
+   "R5/choose.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "choose_checked.py",
+  "sha256": "8fe7f612de127626b0b6d37fb416b121a3751dc290827afae71d00e616e6f555",
+  "paths": [
+   "R5/choose_checked.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "codeqa.py",
+  "sha256": "6b19793b21d74bd2c398864dff7ee5079650d4d584abc09d19e8c51608d84f6b",
+  "paths": [
+   "R5/codeqa.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "codeqa2.py",
+  "sha256": "f2ce8cd65dac6dc295585e49dc02dc420cc51ccd31732d1743b01dccef7d736a",
+  "paths": [
+   "R5/codeqa2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "codeqa3.py",
+  "sha256": "232dbe445f271d81fe9471effa945f9ead4c471b546f2343d7b92fb702cea3ab",
+  "paths": [
+   "R5/codeqa3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "confirm.py",
+  "sha256": "2f8b1db0b25d552559f76995ff0bf5531ab68aa8633a640069d3f683b9268626",
+  "paths": [
+   "R5/confirm.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "count_reader.py",
+  "sha256": "fc3b69d4ed332106fb1f68584299fccc43af4bf838ab7234c27d974f6e15b759",
+  "paths": [
+   "R5/count_reader.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "cover.py",
+  "sha256": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752",
+  "paths": [
+   "R5/cover.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "cube.py",
+  "sha256": "043a4718fe63fb21e5c62cf172e67063980315e3836e96cee807b074ffb4fe22",
+  "paths": [
+   "R4/cube.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "edge.py",
+  "sha256": "cb7c24a44ee3413819ec633dd96642a0f080f2ddc01868bad2b8b5fc6021cf95",
+  "paths": [
+   "R5/edge.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "evaluate.py",
+  "sha256": "cff2d0c744a5c01d03212b5176eb16b76d3aa1ed58e16e7868ef5071db8b55ad",
+  "paths": [
+   "R5/evaluate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "exact_replay.py",
+  "sha256": "1e2966b645c5c33469e37d8bda353268ccf98b4bc32f03c4995a04e54b38bf20",
+  "paths": [
+   "R5/exact_replay.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family.py",
+  "sha256": "4e74b72759f93a66cbeb44fd826bd73584c9745607c96db5088b42d859d3e83c",
+  "paths": [
+   "R5/family.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family10.py",
+  "sha256": "6bf50d46e0cb8a82dd2b69462e8a4f5b535753a76939a1dfff3226f22d7a521d",
+  "paths": [
+   "R5/family10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family11.py",
+  "sha256": "24a216045b4e30d031b084efcba4f33d98e057c82fa73ba14e94641fa41ecdcb",
+  "paths": [
+   "R5/family11.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family12.py",
+  "sha256": "8a91f6ef2b91a9079514fb422c552cb330ff0d7539d5ecf094c67ab30382c49b",
+  "paths": [
+   "R5/family12.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family13.py",
+  "sha256": "2b79ca3781212673cb85d1a2bf681946baef4c78d185c85d30b651506c4ea945",
+  "paths": [
+   "R5/family13.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family14.py",
+  "sha256": "2dc5739ea8b7d148376ac94d5c372071511fca399574b5e0934e972a462fb0ca",
+  "paths": [
+   "R5/family14.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family2.py",
+  "sha256": "389e7f3472ecfbbef85f0e92bd6b6f7fadf5b1264b821e61eda97ebc34b56dcf",
+  "paths": [
+   "R5/family2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family3.py",
+  "sha256": "3122bf71f3948d025a8302d0afd5dc2469c677fba97dc67c3aa28ef4eb70ab12",
+  "paths": [
+   "R5/family3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family4.py",
+  "sha256": "c9944d42d1b524c0d5a860509ee0e442e3f94276347b77736362524dd877e6dd",
+  "paths": [
+   "R5/family4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family5.py",
+  "sha256": "8c50bd969ee0fb1f23365a270ac7ee0bb7b0c1befa38466da7618efb60cc7741",
+  "paths": [
+   "R5/family5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family6.py",
+  "sha256": "748654ebed353d08ad97710271a7fff8b0611d6adb596304f0142fd51252a555",
+  "paths": [
+   "R5/family6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family7.py",
+  "sha256": "8be2c76b1f62940908fc585d4f3fa53d7debfe312aa061365e98938a2a40f539",
+  "paths": [
+   "R5/family7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family8.py",
+  "sha256": "29fe57a597d8f26e6eee43cab2ede05d0918727af4a3e4855f1465428f3072d7",
+  "paths": [
+   "R5/family8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "family9.py",
+  "sha256": "83f8ccfcfa8355ea508caa23bca83134e3e36ca19e9108fb6c1e65c3881b5622",
+  "paths": [
+   "R5/family9.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "file_receipt.py",
+  "sha256": "bd7b4ebc4654d929443281cd3c596ae9c31c3c2a4b9e9a663a85312648954d60",
+  "paths": [
+   "R5/file_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "final_file.py",
+  "sha256": "579abab10e517155baab69075a7b85ca25236a38acaeacde5737f33ae11f3f35",
+  "paths": [
+   "R5/final_file.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "final_layout.py",
+  "sha256": "5e9940e3ac5c4d5b702efc5d610ea333fbb6ad3d5fa7d563882d3bd76b83d515",
+  "paths": [
+   "R5/final_layout.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "fit_code.py",
+  "sha256": "9e453558490b7fe79a21df68f40a2ad3d8aaa6e35184f8f6d79ce7f11b0aeb52",
+  "paths": [
+   "R5/fit_code.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "flow.py",
+  "sha256": "ee54c2fdf9cbf1c1bfac62141a8597afe70c1a0efb8fe2521927a88bfc7dd7ec",
+  "paths": [
+   "R5/flow.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "focus_file.py",
+  "sha256": "2a905077d8503862ca15d8f848ec2bfce3a2cb42b58691cc3faa6abfb3b822c6",
+  "paths": [
+   "R5/focus_file.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "focus_layout.py",
+  "sha256": "805db0f01546886c9dc050ae51c7aca94e7b66e6ce7623dd760eaccae0276804",
+  "paths": [
+   "R5/focus_layout.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "gain.py",
+  "sha256": "a89a9b9f02d1d38510aa03c3f0ecd40a0d63b2f7ba68cca9915a95a2f5b776e8",
+  "paths": [
+   "R5/gain.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "internvl2_native.py",
+  "sha256": "b0550bd18d00bd7cba68bd13741539962b2d30a3a0c8a46386d19411d4a5a80f",
+  "paths": [
+   "R5/Phi3核查/internvl2_native.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "joint_projection.py",
+  "sha256": "edc6338284e27dc96469e2210b64992543addf3257a491b23f889d7c7dfffaf3",
+  "paths": [
+   "R5/joint_projection.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "layerbank.py",
+  "sha256": "5c042910ac0524251b8f71d037e1e93fa66b50da306bd76bdf660135095d164b",
+  "paths": [
+   "layerbank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "low.py",
+  "sha256": "d0844340169f6345f7b1ecff7630b50a4bc09cac60cae9afbae5ed017827644d",
+  "paths": [
+   "R5/low.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_close.py",
+  "sha256": "2e6a188de4b10e29b51de2de748cb49efc6da45b6a59a31778cc31ece8ab0368",
+  "paths": [
+   "R5/manifest_close.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_final.py",
+  "sha256": "a43ac86835d59da6d9de33fcbd6e4b30965e54a745bea7c3f3f0826a2890d699",
+  "paths": [
+   "R5/manifest_final.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu.py",
+  "sha256": "052f0e2f8efd052a7dd73858cae64b80a1085bb430a7a4fea13abebd6a724c94",
+  "paths": [
+   "R5/manifest_gpu.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu10.py",
+  "sha256": "2f2a354d690fe36f7348397d2cd3a1a06a31bb86716e7fe4cc061f047f7a53e2",
+  "paths": [
+   "R5/manifest_gpu10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu11.py",
+  "sha256": "e86ebc475797b1b5f286765e55df4f1691182d29d0a6a86e2613159ce329e5e0",
+  "paths": [
+   "R5/manifest_gpu11.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu12.py",
+  "sha256": "89dc1cbd88d01809bd2c9b5f2f5f5df4dc316fbd5742dc502d6367dbf7b81bf1",
+  "paths": [
+   "R5/manifest_gpu12.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu13.py",
+  "sha256": "66db9bb3614623bfaaa5671ae72f7384db2a4a67088fa50dfee07b49f8dde88f",
+  "paths": [
+   "R5/manifest_gpu13.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu2.py",
+  "sha256": "4839a45b9fd2f733142f9c6ca4b195610b22cb05361e7603983569be0d8ba36a",
+  "paths": [
+   "R5/manifest_gpu2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu3.py",
+  "sha256": "8439b920c04b7f6f187146b838b0c458783a8b4fcfaae5948a9969c143fe5a4d",
+  "paths": [
+   "R5/manifest_gpu3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu4.py",
+  "sha256": "40d83e55aca0894fe7a113758156ebaf95b7fa2cf9c13ecb4f315cc86c4c9f5d",
+  "paths": [
+   "R5/manifest_gpu4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu5.py",
+  "sha256": "db05daeffad9c2e2e04757fc7ef159cc9071cf78613b536ed248fa7f6755dd11",
+  "paths": [
+   "R5/manifest_gpu5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu6.py",
+  "sha256": "7ead44576a6b56964fb9fa628b001e6545b0b4c0f3b922d7c98dc131340b8d0c",
+  "paths": [
+   "R5/manifest_gpu6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu7.py",
+  "sha256": "3def4da1a4733b34b39f150f9478e9b9e9348cd6148086ca9d9ee93f6ae17ca9",
+  "paths": [
+   "R5/manifest_gpu7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "manifest_gpu8.py",
+  "sha256": "135887236d81b52b27186c55c919568835d4cfd88bbda62271426d32718d9279",
+  "paths": [
+   "R5/manifest_gpu8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "mini_receipt.py",
+  "sha256": "9de9fb8891faec30f33f06d1b55ca8a6b4448db916034d4f935ab29dfc0602c9",
+  "paths": [
+   "R5/mini_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "next.py",
+  "sha256": "3b00cbbbc040453a98f962ca4ef3cab1f39331f6b06ebdb51bc017a06f326f69",
+  "paths": [
+   "R5/next.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "obtain_gemma.py",
+  "sha256": "feef6a0c1701923f1d20c0840889742c2c1f2e613cd263a347a72c2c24236760",
+  "paths": [
+   "R5/obtain_gemma.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "packed_read.py",
+  "sha256": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+  "paths": [
+   "packed_read.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "patch.py",
+  "sha256": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07",
+  "paths": [
+   "R5/patch.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "phase.py",
+  "sha256": "133208007962356df6059d2bd41239de6633169f382f988780618b93797b7416",
+  "paths": [
+   "R5/phase.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "physical.py",
+  "sha256": "713c609bcacf74b8f13338b96c899cdce4603734982b961450b2a254a49b0d0f",
+  "paths": [
+   "R5/physical.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "physical2.py",
+  "sha256": "3a788918c1d3bed147e39f3a5c1b86e59dd11e0637b7cc0b402ccd98eea7ebee",
+  "paths": [
+   "R5/physical2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "physical3.py",
+  "sha256": "faceac70c08a589d678d16ef927712155322c12bec47a7698e0fa9d1a627ddf5",
+  "paths": [
+   "R5/physical3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "posterior.py",
+  "sha256": "ea82ad6de4778e68a14cd84ba873ba74041885920a65dda03306dc5be587aa97",
+  "paths": [
+   "R5/posterior.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "precision.py",
+  "sha256": "7c2dbf942429ccdf722542de7c8bec6a75914a0bf2a1b88668e1e405c60f7410",
+  "paths": [
+   "R5/precision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "projected.py",
+  "sha256": "9452df6874875000770be6e1f844a8504cd7cee64d91f7052d93fcc5c328d583",
+  "paths": [
+   "R5/projected.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "projected2.py",
+  "sha256": "6cde9e414f28a20cf6618f9f810c54ca4b4c9dbd5a2c88250e10c12edcaf5642",
+  "paths": [
+   "R5/projected2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "reduce_audit.py",
+  "sha256": "dbe41167161b019e6b3aa0d547ba9c787b5ab9e45bda03b46615926a0916bcf6",
+  "paths": [
+   "R5/reduce_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "relay.py",
+  "sha256": "c2ea892ec396724f3ce131aa43ce73cd6188a15c6dfb32c2e82b7eaff6bc6ca6",
+  "paths": [
+   "R5/relay.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "replay_audit.py",
+  "sha256": "24de7b176d1882300a628dacb1aa362e6e526e6376056abe5f9f0f6bed30b8d8",
+  "paths": [
+   "R5/replay_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "reversal.py",
+  "sha256": "d4b851dc2c80b71d933240ef14f968d029e5afdc66b9d15caad65e8b34f36f26",
+  "paths": [
+   "R5/reversal.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "ring_archive.py",
+  "sha256": "f05792d2b16d5de6c9b3c166b3bb37ee9728d264ef01124f24b08569ec768b73",
+  "paths": [
+   "R5/ring_archive.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "robust.py",
+  "sha256": "7af910f332caf05f591886794e7aec114ea0bc22801df05d8484e767a58270fa",
+  "paths": [
+   "R5/robust.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "route.py",
+  "sha256": "4bb4c7f1d968806069597e5eab1939cc5a2957678d7da471549474bc38186940",
+  "paths": [
+   "R5/route.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "route2.py",
+  "sha256": "b6a89ea9e79f8090c26995d9ec771404cf6107903adc9c153fa5a697b405ee6b",
+  "paths": [
+   "R5/route2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "route3.py",
+  "sha256": "5875a246dd2fe81542caed9bb1776ae343d67af82c57f68a680be3607783a5b2",
+  "paths": [
+   "R5/route3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "row_controls.py",
+  "sha256": "c8b4a4ec0f84b51f001cdeb2ef0ef69ce41a4d2a74d73c14ef1fe7a0a4d6793e",
+  "paths": [
+   "R5/row_controls.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "row_solver.py",
+  "sha256": "bb5b0c8e4eca40d1632d25b152985d2ef02a1c76c83b901876f2dec610d86da4",
+  "paths": [
+   "R5/row_solver.py",
+   "R5/独立校验/行数分配/allocate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "row_trial.py",
+  "sha256": "b9828969ef89cd133e5b24d848d0f6992fc294197cd59216c4cb9588a5247fc3",
+  "paths": [
+   "R5/row_trial.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "rules.py",
+  "sha256": "677898ef019b158a2f7938b98c24aa8e78a8f6e0bd39ff991ae1fd6949db8a8e",
+  "paths": [
+   "R5/rules.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "run_project_read.py",
+  "sha256": "72e21c39cdfa2947a3d024f32dbdc2e418caf096167b939d61ff96e221f6a7c8",
+  "paths": [
+   "R5/run_project_read.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "scan.py",
+  "sha256": "9617ef0c9a852993f955f00a94adafeba38e4d4bd1190b25565a3c91460907f9",
+  "paths": [
+   "R5/scan.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "seed_check.py",
+  "sha256": "0a384ec645ebcd9773b5738e1c6c1ca7640729521844414b6aea3306e586697a",
+  "paths": [
+   "R5/seed_check.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "series.py",
+  "sha256": "8fcbb673216377397e59dbba3dbb9d57f47c4a9d5123315fdd7135f811c29f08",
+  "paths": [
+   "R5/series.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "session.py",
+  "sha256": "32dd202f4dc6f4dc55337e7c8f02a20aa8e7c16d82f4cca5fd6fda18cc9565aa",
+  "paths": [
+   "R5/session.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "single_phase.py",
+  "sha256": "68578ffb2cf9867bae0b6acc9b1ab548c7e67008658f525852f524ab7da58a03",
+  "paths": [
+   "R5/single_phase.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "single_phase2.py",
+  "sha256": "e3a27d181ed973c669bfeb77d664b35a856fc45d81c4ba961a03fb9342abc3f0",
+  "paths": [
+   "R5/single_phase2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "source.py",
+  "sha256": "15cfceec0d282a09638d81c419f5766ff26786d1f7916e68d465129efe79edb2",
+  "paths": [
+   "R5/source.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "source2.py",
+  "sha256": "f3e388321d134300269c0ccd9c9c0243a1dccccc0dfffb89733c8a4f78357d98",
+  "paths": [
+   "R5/source2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "store_format.py",
+  "sha256": "51ef4f97ecfe81ca84139cb56bd25e2599c29fb23d8b6e642b00c3b4517e372a",
+  "paths": [
+   "R5/store_format.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "tasks.py",
+  "sha256": "b7e8134cfa02681ac59965c32fab0319feb74542098fba062e472f4470c660ed",
+  "paths": [
+   "R5/tasks.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "tasks_long.py",
+  "sha256": "451812c2bb953c5316a74f1d5cb8cd454c02661d160150f507d8154911fc1626",
+  "paths": [
+   "R5/tasks_long.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "thinstore.py",
+  "sha256": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "paths": [
+   "thinstore.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "transfer.py",
+  "sha256": "9725e32882b43bbc5dfc710f387fc88fdcdd63d9def76a57792d29259a76298b",
+  "paths": [
+   "transfer.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "two_fit.py",
+  "sha256": "a87d6cbc37451120260a0f0deffb586e45eae6119e9b16ea73aa79e2d8aff8c3",
+  "paths": [
+   "R5/two_fit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot0748.json",
+  "source": "v2_probe.py",
+  "sha256": "bc9dde46304c3c697b8db00c9289ab0b54d67c0d2b36a2d52937093034c88c71",
+  "paths": [
+   "R5/v2_probe.py",
+   "archive/workspace/旧课题再选题/机会验证/v2_probe.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "V00b_probe_vision.py",
+  "sha256": "58b35f499d4eb72fd90eaca71def1b0e1b5b65b783692e8b01982399761887b8",
+  "paths": [
+   "R5/V00b_probe_vision.py",
+   "archive/workspace/旧课题再选题/机会验证/probe_vision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "adapters.py",
+  "sha256": "1439b8fffd4c20af238d8f8225f2ff69de0f2a4ea175bcf15e1a94a45e126039",
+  "paths": [
+   "R5/adapters.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "adapters2.py",
+  "sha256": "c3281ec9749f3d105d56cc97e39372c5cfe7fbb2c0aa791c925e876b18183e78",
+  "paths": [
+   "R5/adapters2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "adapters3.py",
+  "sha256": "f2131908b2af31ffd3fc643ce3a009dabcc83622e96c6371568675e3864637b5",
+  "paths": [
+   "R5/adapters3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "bank.py",
+  "sha256": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "paths": [
+   "bank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "center.py",
+  "sha256": "e91029adda40bc2574a0b2573690e1d33fd1b5f3aa5101854631312873152709",
+  "paths": [
+   "R4/center.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "choose.py",
+  "sha256": "802cc71cc717a42858455996f92f30ca2be4e1c03d0efe6ba089d587539e2601",
+  "paths": [
+   "R5/choose.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "choose_checked.py",
+  "sha256": "8fe7f612de127626b0b6d37fb416b121a3751dc290827afae71d00e616e6f555",
+  "paths": [
+   "R5/choose_checked.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "codeqa.py",
+  "sha256": "6b19793b21d74bd2c398864dff7ee5079650d4d584abc09d19e8c51608d84f6b",
+  "paths": [
+   "R5/codeqa.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "codeqa2.py",
+  "sha256": "f2ce8cd65dac6dc295585e49dc02dc420cc51ccd31732d1743b01dccef7d736a",
+  "paths": [
+   "R5/codeqa2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "codeqa3.py",
+  "sha256": "232dbe445f271d81fe9471effa945f9ead4c471b546f2343d7b92fb702cea3ab",
+  "paths": [
+   "R5/codeqa3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "confirm.py",
+  "sha256": "2f8b1db0b25d552559f76995ff0bf5531ab68aa8633a640069d3f683b9268626",
+  "paths": [
+   "R5/confirm.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "count_reader.py",
+  "sha256": "fc3b69d4ed332106fb1f68584299fccc43af4bf838ab7234c27d974f6e15b759",
+  "paths": [
+   "R5/count_reader.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "cover.py",
+  "sha256": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752",
+  "paths": [
+   "R5/cover.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "cube.py",
+  "sha256": "043a4718fe63fb21e5c62cf172e67063980315e3836e96cee807b074ffb4fe22",
+  "paths": [
+   "R4/cube.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "edge.py",
+  "sha256": "cb7c24a44ee3413819ec633dd96642a0f080f2ddc01868bad2b8b5fc6021cf95",
+  "paths": [
+   "R5/edge.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "evaluate.py",
+  "sha256": "cff2d0c744a5c01d03212b5176eb16b76d3aa1ed58e16e7868ef5071db8b55ad",
+  "paths": [
+   "R5/evaluate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "exact_replay.py",
+  "sha256": "1e2966b645c5c33469e37d8bda353268ccf98b4bc32f03c4995a04e54b38bf20",
+  "paths": [
+   "R5/exact_replay.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family.py",
+  "sha256": "4e74b72759f93a66cbeb44fd826bd73584c9745607c96db5088b42d859d3e83c",
+  "paths": [
+   "R5/family.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family10.py",
+  "sha256": "6bf50d46e0cb8a82dd2b69462e8a4f5b535753a76939a1dfff3226f22d7a521d",
+  "paths": [
+   "R5/family10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family11.py",
+  "sha256": "24a216045b4e30d031b084efcba4f33d98e057c82fa73ba14e94641fa41ecdcb",
+  "paths": [
+   "R5/family11.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family12.py",
+  "sha256": "8a91f6ef2b91a9079514fb422c552cb330ff0d7539d5ecf094c67ab30382c49b",
+  "paths": [
+   "R5/family12.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family13.py",
+  "sha256": "2b79ca3781212673cb85d1a2bf681946baef4c78d185c85d30b651506c4ea945",
+  "paths": [
+   "R5/family13.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family14.py",
+  "sha256": "2dc5739ea8b7d148376ac94d5c372071511fca399574b5e0934e972a462fb0ca",
+  "paths": [
+   "R5/family14.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family2.py",
+  "sha256": "389e7f3472ecfbbef85f0e92bd6b6f7fadf5b1264b821e61eda97ebc34b56dcf",
+  "paths": [
+   "R5/family2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family3.py",
+  "sha256": "3122bf71f3948d025a8302d0afd5dc2469c677fba97dc67c3aa28ef4eb70ab12",
+  "paths": [
+   "R5/family3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family4.py",
+  "sha256": "c9944d42d1b524c0d5a860509ee0e442e3f94276347b77736362524dd877e6dd",
+  "paths": [
+   "R5/family4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family5.py",
+  "sha256": "8c50bd969ee0fb1f23365a270ac7ee0bb7b0c1befa38466da7618efb60cc7741",
+  "paths": [
+   "R5/family5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family6.py",
+  "sha256": "748654ebed353d08ad97710271a7fff8b0611d6adb596304f0142fd51252a555",
+  "paths": [
+   "R5/family6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family7.py",
+  "sha256": "8be2c76b1f62940908fc585d4f3fa53d7debfe312aa061365e98938a2a40f539",
+  "paths": [
+   "R5/family7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family8.py",
+  "sha256": "29fe57a597d8f26e6eee43cab2ede05d0918727af4a3e4855f1465428f3072d7",
+  "paths": [
+   "R5/family8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "family9.py",
+  "sha256": "83f8ccfcfa8355ea508caa23bca83134e3e36ca19e9108fb6c1e65c3881b5622",
+  "paths": [
+   "R5/family9.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "file_receipt.py",
+  "sha256": "bd7b4ebc4654d929443281cd3c596ae9c31c3c2a4b9e9a663a85312648954d60",
+  "paths": [
+   "R5/file_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "final_file.py",
+  "sha256": "579abab10e517155baab69075a7b85ca25236a38acaeacde5737f33ae11f3f35",
+  "paths": [
+   "R5/final_file.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "final_layout.py",
+  "sha256": "5e9940e3ac5c4d5b702efc5d610ea333fbb6ad3d5fa7d563882d3bd76b83d515",
+  "paths": [
+   "R5/final_layout.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "fit_code.py",
+  "sha256": "9e453558490b7fe79a21df68f40a2ad3d8aaa6e35184f8f6d79ce7f11b0aeb52",
+  "paths": [
+   "R5/fit_code.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "flow.py",
+  "sha256": "ee54c2fdf9cbf1c1bfac62141a8597afe70c1a0efb8fe2521927a88bfc7dd7ec",
+  "paths": [
+   "R5/flow.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "focus_file.py",
+  "sha256": "2a905077d8503862ca15d8f848ec2bfce3a2cb42b58691cc3faa6abfb3b822c6",
+  "paths": [
+   "R5/focus_file.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "focus_layout.py",
+  "sha256": "805db0f01546886c9dc050ae51c7aca94e7b66e6ce7623dd760eaccae0276804",
+  "paths": [
+   "R5/focus_layout.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "gain.py",
+  "sha256": "a89a9b9f02d1d38510aa03c3f0ecd40a0d63b2f7ba68cca9915a95a2f5b776e8",
+  "paths": [
+   "R5/gain.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "internvl2_native.py",
+  "sha256": "b0550bd18d00bd7cba68bd13741539962b2d30a3a0c8a46386d19411d4a5a80f",
+  "paths": [
+   "R5/Phi3核查/internvl2_native.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "joint_projection.py",
+  "sha256": "edc6338284e27dc96469e2210b64992543addf3257a491b23f889d7c7dfffaf3",
+  "paths": [
+   "R5/joint_projection.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "layerbank.py",
+  "sha256": "5c042910ac0524251b8f71d037e1e93fa66b50da306bd76bdf660135095d164b",
+  "paths": [
+   "layerbank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "low.py",
+  "sha256": "d0844340169f6345f7b1ecff7630b50a4bc09cac60cae9afbae5ed017827644d",
+  "paths": [
+   "R5/low.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_close.py",
+  "sha256": "2e6a188de4b10e29b51de2de748cb49efc6da45b6a59a31778cc31ece8ab0368",
+  "paths": [
+   "R5/manifest_close.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_done.py",
+  "sha256": "b2379806c33f066f19faef178c69dd7dd8ef633c5ea054adbb10a90109fb2794",
+  "paths": [
+   "R5/manifest_done.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_final.py",
+  "sha256": "a43ac86835d59da6d9de33fcbd6e4b30965e54a745bea7c3f3f0826a2890d699",
+  "paths": [
+   "R5/manifest_final.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu.py",
+  "sha256": "052f0e2f8efd052a7dd73858cae64b80a1085bb430a7a4fea13abebd6a724c94",
+  "paths": [
+   "R5/manifest_gpu.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu10.py",
+  "sha256": "2f2a354d690fe36f7348397d2cd3a1a06a31bb86716e7fe4cc061f047f7a53e2",
+  "paths": [
+   "R5/manifest_gpu10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu11.py",
+  "sha256": "e86ebc475797b1b5f286765e55df4f1691182d29d0a6a86e2613159ce329e5e0",
+  "paths": [
+   "R5/manifest_gpu11.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu12.py",
+  "sha256": "89dc1cbd88d01809bd2c9b5f2f5f5df4dc316fbd5742dc502d6367dbf7b81bf1",
+  "paths": [
+   "R5/manifest_gpu12.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu13.py",
+  "sha256": "66db9bb3614623bfaaa5671ae72f7384db2a4a67088fa50dfee07b49f8dde88f",
+  "paths": [
+   "R5/manifest_gpu13.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu2.py",
+  "sha256": "4839a45b9fd2f733142f9c6ca4b195610b22cb05361e7603983569be0d8ba36a",
+  "paths": [
+   "R5/manifest_gpu2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu3.py",
+  "sha256": "8439b920c04b7f6f187146b838b0c458783a8b4fcfaae5948a9969c143fe5a4d",
+  "paths": [
+   "R5/manifest_gpu3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu4.py",
+  "sha256": "40d83e55aca0894fe7a113758156ebaf95b7fa2cf9c13ecb4f315cc86c4c9f5d",
+  "paths": [
+   "R5/manifest_gpu4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu5.py",
+  "sha256": "db05daeffad9c2e2e04757fc7ef159cc9071cf78613b536ed248fa7f6755dd11",
+  "paths": [
+   "R5/manifest_gpu5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu6.py",
+  "sha256": "7ead44576a6b56964fb9fa628b001e6545b0b4c0f3b922d7c98dc131340b8d0c",
+  "paths": [
+   "R5/manifest_gpu6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu7.py",
+  "sha256": "3def4da1a4733b34b39f150f9478e9b9e9348cd6148086ca9d9ee93f6ae17ca9",
+  "paths": [
+   "R5/manifest_gpu7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "manifest_gpu8.py",
+  "sha256": "135887236d81b52b27186c55c919568835d4cfd88bbda62271426d32718d9279",
+  "paths": [
+   "R5/manifest_gpu8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "mini_receipt.py",
+  "sha256": "9de9fb8891faec30f33f06d1b55ca8a6b4448db916034d4f935ab29dfc0602c9",
+  "paths": [
+   "R5/mini_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "next.py",
+  "sha256": "3b00cbbbc040453a98f962ca4ef3cab1f39331f6b06ebdb51bc017a06f326f69",
+  "paths": [
+   "R5/next.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "obtain_gemma.py",
+  "sha256": "feef6a0c1701923f1d20c0840889742c2c1f2e613cd263a347a72c2c24236760",
+  "paths": [
+   "R5/obtain_gemma.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "packed_read.py",
+  "sha256": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+  "paths": [
+   "packed_read.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "patch.py",
+  "sha256": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07",
+  "paths": [
+   "R5/patch.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "phase.py",
+  "sha256": "133208007962356df6059d2bd41239de6633169f382f988780618b93797b7416",
+  "paths": [
+   "R5/phase.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "physical.py",
+  "sha256": "713c609bcacf74b8f13338b96c899cdce4603734982b961450b2a254a49b0d0f",
+  "paths": [
+   "R5/physical.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "physical2.py",
+  "sha256": "3a788918c1d3bed147e39f3a5c1b86e59dd11e0637b7cc0b402ccd98eea7ebee",
+  "paths": [
+   "R5/physical2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "physical3.py",
+  "sha256": "faceac70c08a589d678d16ef927712155322c12bec47a7698e0fa9d1a627ddf5",
+  "paths": [
+   "R5/physical3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "posterior.py",
+  "sha256": "ea82ad6de4778e68a14cd84ba873ba74041885920a65dda03306dc5be587aa97",
+  "paths": [
+   "R5/posterior.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "precision.py",
+  "sha256": "7c2dbf942429ccdf722542de7c8bec6a75914a0bf2a1b88668e1e405c60f7410",
+  "paths": [
+   "R5/precision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "projected.py",
+  "sha256": "9452df6874875000770be6e1f844a8504cd7cee64d91f7052d93fcc5c328d583",
+  "paths": [
+   "R5/projected.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "projected2.py",
+  "sha256": "6cde9e414f28a20cf6618f9f810c54ca4b4c9dbd5a2c88250e10c12edcaf5642",
+  "paths": [
+   "R5/projected2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "reduce_audit.py",
+  "sha256": "dbe41167161b019e6b3aa0d547ba9c787b5ab9e45bda03b46615926a0916bcf6",
+  "paths": [
+   "R5/reduce_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "relay.py",
+  "sha256": "c2ea892ec396724f3ce131aa43ce73cd6188a15c6dfb32c2e82b7eaff6bc6ca6",
+  "paths": [
+   "R5/relay.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "replay_audit.py",
+  "sha256": "24de7b176d1882300a628dacb1aa362e6e526e6376056abe5f9f0f6bed30b8d8",
+  "paths": [
+   "R5/replay_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "reversal.py",
+  "sha256": "d4b851dc2c80b71d933240ef14f968d029e5afdc66b9d15caad65e8b34f36f26",
+  "paths": [
+   "R5/reversal.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "ring_archive.py",
+  "sha256": "f05792d2b16d5de6c9b3c166b3bb37ee9728d264ef01124f24b08569ec768b73",
+  "paths": [
+   "R5/ring_archive.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "robust.py",
+  "sha256": "7af910f332caf05f591886794e7aec114ea0bc22801df05d8484e767a58270fa",
+  "paths": [
+   "R5/robust.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "route.py",
+  "sha256": "4bb4c7f1d968806069597e5eab1939cc5a2957678d7da471549474bc38186940",
+  "paths": [
+   "R5/route.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "route2.py",
+  "sha256": "b6a89ea9e79f8090c26995d9ec771404cf6107903adc9c153fa5a697b405ee6b",
+  "paths": [
+   "R5/route2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "route3.py",
+  "sha256": "5875a246dd2fe81542caed9bb1776ae343d67af82c57f68a680be3607783a5b2",
+  "paths": [
+   "R5/route3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "row_controls.py",
+  "sha256": "c8b4a4ec0f84b51f001cdeb2ef0ef69ce41a4d2a74d73c14ef1fe7a0a4d6793e",
+  "paths": [
+   "R5/row_controls.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "row_solver.py",
+  "sha256": "bb5b0c8e4eca40d1632d25b152985d2ef02a1c76c83b901876f2dec610d86da4",
+  "paths": [
+   "R5/row_solver.py",
+   "R5/独立校验/行数分配/allocate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "row_trial.py",
+  "sha256": "b9828969ef89cd133e5b24d848d0f6992fc294197cd59216c4cb9588a5247fc3",
+  "paths": [
+   "R5/row_trial.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "rules.py",
+  "sha256": "677898ef019b158a2f7938b98c24aa8e78a8f6e0bd39ff991ae1fd6949db8a8e",
+  "paths": [
+   "R5/rules.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "run_project_read.py",
+  "sha256": "72e21c39cdfa2947a3d024f32dbdc2e418caf096167b939d61ff96e221f6a7c8",
+  "paths": [
+   "R5/run_project_read.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "scan.py",
+  "sha256": "9617ef0c9a852993f955f00a94adafeba38e4d4bd1190b25565a3c91460907f9",
+  "paths": [
+   "R5/scan.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "seed_check.py",
+  "sha256": "0a384ec645ebcd9773b5738e1c6c1ca7640729521844414b6aea3306e586697a",
+  "paths": [
+   "R5/seed_check.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "series.py",
+  "sha256": "8fcbb673216377397e59dbba3dbb9d57f47c4a9d5123315fdd7135f811c29f08",
+  "paths": [
+   "R5/series.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "session.py",
+  "sha256": "32dd202f4dc6f4dc55337e7c8f02a20aa8e7c16d82f4cca5fd6fda18cc9565aa",
+  "paths": [
+   "R5/session.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "single_phase.py",
+  "sha256": "68578ffb2cf9867bae0b6acc9b1ab548c7e67008658f525852f524ab7da58a03",
+  "paths": [
+   "R5/single_phase.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "single_phase2.py",
+  "sha256": "e3a27d181ed973c669bfeb77d664b35a856fc45d81c4ba961a03fb9342abc3f0",
+  "paths": [
+   "R5/single_phase2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "source.py",
+  "sha256": "15cfceec0d282a09638d81c419f5766ff26786d1f7916e68d465129efe79edb2",
+  "paths": [
+   "R5/source.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "source2.py",
+  "sha256": "f3e388321d134300269c0ccd9c9c0243a1dccccc0dfffb89733c8a4f78357d98",
+  "paths": [
+   "R5/source2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "store_format.py",
+  "sha256": "51ef4f97ecfe81ca84139cb56bd25e2599c29fb23d8b6e642b00c3b4517e372a",
+  "paths": [
+   "R5/store_format.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "tasks.py",
+  "sha256": "b7e8134cfa02681ac59965c32fab0319feb74542098fba062e472f4470c660ed",
+  "paths": [
+   "R5/tasks.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "tasks_long.py",
+  "sha256": "451812c2bb953c5316a74f1d5cb8cd454c02661d160150f507d8154911fc1626",
+  "paths": [
+   "R5/tasks_long.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "thinstore.py",
+  "sha256": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "paths": [
+   "thinstore.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "transfer.py",
+  "sha256": "9725e32882b43bbc5dfc710f387fc88fdcdd63d9def76a57792d29259a76298b",
+  "paths": [
+   "transfer.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "two_fit.py",
+  "sha256": "a87d6cbc37451120260a0f0deffb586e45eae6119e9b16ea73aa79e2d8aff8c3",
+  "paths": [
+   "R5/two_fit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_done.json",
+  "source": "v2_probe.py",
+  "sha256": "bc9dde46304c3c697b8db00c9289ab0b54d67c0d2b36a2d52937093034c88c71",
+  "paths": [
+   "R5/v2_probe.py",
+   "archive/workspace/旧课题再选题/机会验证/v2_probe.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "V00b_probe_vision.py",
+  "sha256": "58b35f499d4eb72fd90eaca71def1b0e1b5b65b783692e8b01982399761887b8",
+  "paths": [
+   "R5/V00b_probe_vision.py",
+   "archive/workspace/旧课题再选题/机会验证/probe_vision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "adapters.py",
+  "sha256": "1439b8fffd4c20af238d8f8225f2ff69de0f2a4ea175bcf15e1a94a45e126039",
+  "paths": [
+   "R5/adapters.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "adapters2.py",
+  "sha256": "c3281ec9749f3d105d56cc97e39372c5cfe7fbb2c0aa791c925e876b18183e78",
+  "paths": [
+   "R5/adapters2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "adapters3.py",
+  "sha256": "f2131908b2af31ffd3fc643ce3a009dabcc83622e96c6371568675e3864637b5",
+  "paths": [
+   "R5/adapters3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "bank.py",
+  "sha256": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "paths": [
+   "bank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "center.py",
+  "sha256": "e91029adda40bc2574a0b2573690e1d33fd1b5f3aa5101854631312873152709",
+  "paths": [
+   "R4/center.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "choose.py",
+  "sha256": "802cc71cc717a42858455996f92f30ca2be4e1c03d0efe6ba089d587539e2601",
+  "paths": [
+   "R5/choose.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "choose_checked.py",
+  "sha256": "8fe7f612de127626b0b6d37fb416b121a3751dc290827afae71d00e616e6f555",
+  "paths": [
+   "R5/choose_checked.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "codeqa.py",
+  "sha256": "6b19793b21d74bd2c398864dff7ee5079650d4d584abc09d19e8c51608d84f6b",
+  "paths": [
+   "R5/codeqa.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "codeqa2.py",
+  "sha256": "f2ce8cd65dac6dc295585e49dc02dc420cc51ccd31732d1743b01dccef7d736a",
+  "paths": [
+   "R5/codeqa2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "codeqa3.py",
+  "sha256": "232dbe445f271d81fe9471effa945f9ead4c471b546f2343d7b92fb702cea3ab",
+  "paths": [
+   "R5/codeqa3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "confirm.py",
+  "sha256": "2f8b1db0b25d552559f76995ff0bf5531ab68aa8633a640069d3f683b9268626",
+  "paths": [
+   "R5/confirm.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "count_reader.py",
+  "sha256": "fc3b69d4ed332106fb1f68584299fccc43af4bf838ab7234c27d974f6e15b759",
+  "paths": [
+   "R5/count_reader.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "cover.py",
+  "sha256": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752",
+  "paths": [
+   "R5/cover.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "cube.py",
+  "sha256": "043a4718fe63fb21e5c62cf172e67063980315e3836e96cee807b074ffb4fe22",
+  "paths": [
+   "R4/cube.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "edge.py",
+  "sha256": "cb7c24a44ee3413819ec633dd96642a0f080f2ddc01868bad2b8b5fc6021cf95",
+  "paths": [
+   "R5/edge.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "evaluate.py",
+  "sha256": "cff2d0c744a5c01d03212b5176eb16b76d3aa1ed58e16e7868ef5071db8b55ad",
+  "paths": [
+   "R5/evaluate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "exact_replay.py",
+  "sha256": "1e2966b645c5c33469e37d8bda353268ccf98b4bc32f03c4995a04e54b38bf20",
+  "paths": [
+   "R5/exact_replay.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family.py",
+  "sha256": "4e74b72759f93a66cbeb44fd826bd73584c9745607c96db5088b42d859d3e83c",
+  "paths": [
+   "R5/family.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family10.py",
+  "sha256": "6bf50d46e0cb8a82dd2b69462e8a4f5b535753a76939a1dfff3226f22d7a521d",
+  "paths": [
+   "R5/family10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family11.py",
+  "sha256": "24a216045b4e30d031b084efcba4f33d98e057c82fa73ba14e94641fa41ecdcb",
+  "paths": [
+   "R5/family11.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family12.py",
+  "sha256": "8a91f6ef2b91a9079514fb422c552cb330ff0d7539d5ecf094c67ab30382c49b",
+  "paths": [
+   "R5/family12.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family13.py",
+  "sha256": "2b79ca3781212673cb85d1a2bf681946baef4c78d185c85d30b651506c4ea945",
+  "paths": [
+   "R5/family13.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family14.py",
+  "sha256": "2dc5739ea8b7d148376ac94d5c372071511fca399574b5e0934e972a462fb0ca",
+  "paths": [
+   "R5/family14.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family2.py",
+  "sha256": "389e7f3472ecfbbef85f0e92bd6b6f7fadf5b1264b821e61eda97ebc34b56dcf",
+  "paths": [
+   "R5/family2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family3.py",
+  "sha256": "3122bf71f3948d025a8302d0afd5dc2469c677fba97dc67c3aa28ef4eb70ab12",
+  "paths": [
+   "R5/family3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family4.py",
+  "sha256": "c9944d42d1b524c0d5a860509ee0e442e3f94276347b77736362524dd877e6dd",
+  "paths": [
+   "R5/family4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family5.py",
+  "sha256": "8c50bd969ee0fb1f23365a270ac7ee0bb7b0c1befa38466da7618efb60cc7741",
+  "paths": [
+   "R5/family5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family6.py",
+  "sha256": "748654ebed353d08ad97710271a7fff8b0611d6adb596304f0142fd51252a555",
+  "paths": [
+   "R5/family6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family7.py",
+  "sha256": "8be2c76b1f62940908fc585d4f3fa53d7debfe312aa061365e98938a2a40f539",
+  "paths": [
+   "R5/family7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family8.py",
+  "sha256": "29fe57a597d8f26e6eee43cab2ede05d0918727af4a3e4855f1465428f3072d7",
+  "paths": [
+   "R5/family8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "family9.py",
+  "sha256": "83f8ccfcfa8355ea508caa23bca83134e3e36ca19e9108fb6c1e65c3881b5622",
+  "paths": [
+   "R5/family9.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "file_receipt.py",
+  "sha256": "bd7b4ebc4654d929443281cd3c596ae9c31c3c2a4b9e9a663a85312648954d60",
+  "paths": [
+   "R5/file_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "final_file.py",
+  "sha256": "579abab10e517155baab69075a7b85ca25236a38acaeacde5737f33ae11f3f35",
+  "paths": [
+   "R5/final_file.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "final_layout.py",
+  "sha256": "5e9940e3ac5c4d5b702efc5d610ea333fbb6ad3d5fa7d563882d3bd76b83d515",
+  "paths": [
+   "R5/final_layout.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "fit_code.py",
+  "sha256": "9e453558490b7fe79a21df68f40a2ad3d8aaa6e35184f8f6d79ce7f11b0aeb52",
+  "paths": [
+   "R5/fit_code.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "flow.py",
+  "sha256": "ee54c2fdf9cbf1c1bfac62141a8597afe70c1a0efb8fe2521927a88bfc7dd7ec",
+  "paths": [
+   "R5/flow.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "focus_file.py",
+  "sha256": "2a905077d8503862ca15d8f848ec2bfce3a2cb42b58691cc3faa6abfb3b822c6",
+  "paths": [
+   "R5/focus_file.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "focus_layout.py",
+  "sha256": "805db0f01546886c9dc050ae51c7aca94e7b66e6ce7623dd760eaccae0276804",
+  "paths": [
+   "R5/focus_layout.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "gain.py",
+  "sha256": "a89a9b9f02d1d38510aa03c3f0ecd40a0d63b2f7ba68cca9915a95a2f5b776e8",
+  "paths": [
+   "R5/gain.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "internvl2_native.py",
+  "sha256": "b0550bd18d00bd7cba68bd13741539962b2d30a3a0c8a46386d19411d4a5a80f",
+  "paths": [
+   "R5/Phi3核查/internvl2_native.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "joint_projection.py",
+  "sha256": "edc6338284e27dc96469e2210b64992543addf3257a491b23f889d7c7dfffaf3",
+  "paths": [
+   "R5/joint_projection.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "layerbank.py",
+  "sha256": "5c042910ac0524251b8f71d037e1e93fa66b50da306bd76bdf660135095d164b",
+  "paths": [
+   "layerbank.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "low.py",
+  "sha256": "d0844340169f6345f7b1ecff7630b50a4bc09cac60cae9afbae5ed017827644d",
+  "paths": [
+   "R5/low.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_close.py",
+  "sha256": "2e6a188de4b10e29b51de2de748cb49efc6da45b6a59a31778cc31ece8ab0368",
+  "paths": [
+   "R5/manifest_close.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_final.py",
+  "sha256": "a43ac86835d59da6d9de33fcbd6e4b30965e54a745bea7c3f3f0826a2890d699",
+  "paths": [
+   "R5/manifest_final.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu.py",
+  "sha256": "052f0e2f8efd052a7dd73858cae64b80a1085bb430a7a4fea13abebd6a724c94",
+  "paths": [
+   "R5/manifest_gpu.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu10.py",
+  "sha256": "2f2a354d690fe36f7348397d2cd3a1a06a31bb86716e7fe4cc061f047f7a53e2",
+  "paths": [
+   "R5/manifest_gpu10.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu11.py",
+  "sha256": "e86ebc475797b1b5f286765e55df4f1691182d29d0a6a86e2613159ce329e5e0",
+  "paths": [
+   "R5/manifest_gpu11.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu12.py",
+  "sha256": "89dc1cbd88d01809bd2c9b5f2f5f5df4dc316fbd5742dc502d6367dbf7b81bf1",
+  "paths": [
+   "R5/manifest_gpu12.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu13.py",
+  "sha256": "66db9bb3614623bfaaa5671ae72f7384db2a4a67088fa50dfee07b49f8dde88f",
+  "paths": [
+   "R5/manifest_gpu13.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu2.py",
+  "sha256": "4839a45b9fd2f733142f9c6ca4b195610b22cb05361e7603983569be0d8ba36a",
+  "paths": [
+   "R5/manifest_gpu2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu3.py",
+  "sha256": "8439b920c04b7f6f187146b838b0c458783a8b4fcfaae5948a9969c143fe5a4d",
+  "paths": [
+   "R5/manifest_gpu3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu4.py",
+  "sha256": "40d83e55aca0894fe7a113758156ebaf95b7fa2cf9c13ecb4f315cc86c4c9f5d",
+  "paths": [
+   "R5/manifest_gpu4.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu5.py",
+  "sha256": "db05daeffad9c2e2e04757fc7ef159cc9071cf78613b536ed248fa7f6755dd11",
+  "paths": [
+   "R5/manifest_gpu5.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu6.py",
+  "sha256": "7ead44576a6b56964fb9fa628b001e6545b0b4c0f3b922d7c98dc131340b8d0c",
+  "paths": [
+   "R5/manifest_gpu6.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu7.py",
+  "sha256": "3def4da1a4733b34b39f150f9478e9b9e9348cd6148086ca9d9ee93f6ae17ca9",
+  "paths": [
+   "R5/manifest_gpu7.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "manifest_gpu8.py",
+  "sha256": "135887236d81b52b27186c55c919568835d4cfd88bbda62271426d32718d9279",
+  "paths": [
+   "R5/manifest_gpu8.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "mini_receipt.py",
+  "sha256": "9de9fb8891faec30f33f06d1b55ca8a6b4448db916034d4f935ab29dfc0602c9",
+  "paths": [
+   "R5/mini_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "next.py",
+  "sha256": "3b00cbbbc040453a98f962ca4ef3cab1f39331f6b06ebdb51bc017a06f326f69",
+  "paths": [
+   "R5/next.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "obtain_gemma.py",
+  "sha256": "feef6a0c1701923f1d20c0840889742c2c1f2e613cd263a347a72c2c24236760",
+  "paths": [
+   "R5/obtain_gemma.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "packed_read.py",
+  "sha256": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+  "paths": [
+   "packed_read.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "patch.py",
+  "sha256": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07",
+  "paths": [
+   "R5/patch.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "phase.py",
+  "sha256": "133208007962356df6059d2bd41239de6633169f382f988780618b93797b7416",
+  "paths": [
+   "R5/phase.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "physical.py",
+  "sha256": "713c609bcacf74b8f13338b96c899cdce4603734982b961450b2a254a49b0d0f",
+  "paths": [
+   "R5/physical.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "physical2.py",
+  "sha256": "3a788918c1d3bed147e39f3a5c1b86e59dd11e0637b7cc0b402ccd98eea7ebee",
+  "paths": [
+   "R5/physical2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "physical3.py",
+  "sha256": "faceac70c08a589d678d16ef927712155322c12bec47a7698e0fa9d1a627ddf5",
+  "paths": [
+   "R5/physical3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "posterior.py",
+  "sha256": "ea82ad6de4778e68a14cd84ba873ba74041885920a65dda03306dc5be587aa97",
+  "paths": [
+   "R5/posterior.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "precision.py",
+  "sha256": "7c2dbf942429ccdf722542de7c8bec6a75914a0bf2a1b88668e1e405c60f7410",
+  "paths": [
+   "R5/precision.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "projected.py",
+  "sha256": "9452df6874875000770be6e1f844a8504cd7cee64d91f7052d93fcc5c328d583",
+  "paths": [
+   "R5/projected.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "projected2.py",
+  "sha256": "6cde9e414f28a20cf6618f9f810c54ca4b4c9dbd5a2c88250e10c12edcaf5642",
+  "paths": [
+   "R5/projected2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "reduce_audit.py",
+  "sha256": "dbe41167161b019e6b3aa0d547ba9c787b5ab9e45bda03b46615926a0916bcf6",
+  "paths": [
+   "R5/reduce_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "relay.py",
+  "sha256": "c2ea892ec396724f3ce131aa43ce73cd6188a15c6dfb32c2e82b7eaff6bc6ca6",
+  "paths": [
+   "R5/relay.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "replay_audit.py",
+  "sha256": "24de7b176d1882300a628dacb1aa362e6e526e6376056abe5f9f0f6bed30b8d8",
+  "paths": [
+   "R5/replay_audit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "reversal.py",
+  "sha256": "d4b851dc2c80b71d933240ef14f968d029e5afdc66b9d15caad65e8b34f36f26",
+  "paths": [
+   "R5/reversal.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "ring_archive.py",
+  "sha256": "f05792d2b16d5de6c9b3c166b3bb37ee9728d264ef01124f24b08569ec768b73",
+  "paths": [
+   "R5/ring_archive.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "robust.py",
+  "sha256": "7af910f332caf05f591886794e7aec114ea0bc22801df05d8484e767a58270fa",
+  "paths": [
+   "R5/robust.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "route.py",
+  "sha256": "4bb4c7f1d968806069597e5eab1939cc5a2957678d7da471549474bc38186940",
+  "paths": [
+   "R5/route.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "route2.py",
+  "sha256": "b6a89ea9e79f8090c26995d9ec771404cf6107903adc9c153fa5a697b405ee6b",
+  "paths": [
+   "R5/route2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "route3.py",
+  "sha256": "5875a246dd2fe81542caed9bb1776ae343d67af82c57f68a680be3607783a5b2",
+  "paths": [
+   "R5/route3.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "row_controls.py",
+  "sha256": "c8b4a4ec0f84b51f001cdeb2ef0ef69ce41a4d2a74d73c14ef1fe7a0a4d6793e",
+  "paths": [
+   "R5/row_controls.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "row_solver.py",
+  "sha256": "bb5b0c8e4eca40d1632d25b152985d2ef02a1c76c83b901876f2dec610d86da4",
+  "paths": [
+   "R5/row_solver.py",
+   "R5/独立校验/行数分配/allocate.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "row_trial.py",
+  "sha256": "b9828969ef89cd133e5b24d848d0f6992fc294197cd59216c4cb9588a5247fc3",
+  "paths": [
+   "R5/row_trial.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "rules.py",
+  "sha256": "677898ef019b158a2f7938b98c24aa8e78a8f6e0bd39ff991ae1fd6949db8a8e",
+  "paths": [
+   "R5/rules.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "run_project_read.py",
+  "sha256": "72e21c39cdfa2947a3d024f32dbdc2e418caf096167b939d61ff96e221f6a7c8",
+  "paths": [
+   "R5/run_project_read.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "scan.py",
+  "sha256": "9617ef0c9a852993f955f00a94adafeba38e4d4bd1190b25565a3c91460907f9",
+  "paths": [
+   "R5/scan.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "seed_check.py",
+  "sha256": "0a384ec645ebcd9773b5738e1c6c1ca7640729521844414b6aea3306e586697a",
+  "paths": [
+   "R5/seed_check.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "series.py",
+  "sha256": "8fcbb673216377397e59dbba3dbb9d57f47c4a9d5123315fdd7135f811c29f08",
+  "paths": [
+   "R5/series.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "session.py",
+  "sha256": "32dd202f4dc6f4dc55337e7c8f02a20aa8e7c16d82f4cca5fd6fda18cc9565aa",
+  "paths": [
+   "R5/session.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "single_phase.py",
+  "sha256": "68578ffb2cf9867bae0b6acc9b1ab548c7e67008658f525852f524ab7da58a03",
+  "paths": [
+   "R5/single_phase.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "single_phase2.py",
+  "sha256": "e3a27d181ed973c669bfeb77d664b35a856fc45d81c4ba961a03fb9342abc3f0",
+  "paths": [
+   "R5/single_phase2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "source.py",
+  "sha256": "15cfceec0d282a09638d81c419f5766ff26786d1f7916e68d465129efe79edb2",
+  "paths": [
+   "R5/source.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "source2.py",
+  "sha256": "f3e388321d134300269c0ccd9c9c0243a1dccccc0dfffb89733c8a4f78357d98",
+  "paths": [
+   "R5/source2.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "store_format.py",
+  "sha256": "51ef4f97ecfe81ca84139cb56bd25e2599c29fb23d8b6e642b00c3b4517e372a",
+  "paths": [
+   "R5/store_format.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "tasks.py",
+  "sha256": "b7e8134cfa02681ac59965c32fab0319feb74542098fba062e472f4470c660ed",
+  "paths": [
+   "R5/tasks.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "tasks_long.py",
+  "sha256": "451812c2bb953c5316a74f1d5cb8cd454c02661d160150f507d8154911fc1626",
+  "paths": [
+   "R5/tasks_long.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "thinstore.py",
+  "sha256": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "paths": [
+   "thinstore.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "transfer.py",
+  "sha256": "9725e32882b43bbc5dfc710f387fc88fdcdd63d9def76a57792d29259a76298b",
+  "paths": [
+   "transfer.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "two_fit.py",
+  "sha256": "a87d6cbc37451120260a0f0deffb586e45eae6119e9b16ea73aa79e2d8aff8c3",
+  "paths": [
+   "R5/two_fit.py"
+  ]
+ },
+ {
+  "manifest": "R5/snapshot_final.json",
+  "source": "v2_probe.py",
+  "sha256": "bc9dde46304c3c697b8db00c9289ab0b54d67c0d2b36a2d52937093034c88c71",
+  "paths": [
+   "R5/v2_probe.py",
+   "archive/workspace/旧课题再选题/机会验证/v2_probe.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "ranged.py",
+  "sha256": "6564f43d4ea2e5f1f866cd7811b7b50c5e599bfd67aea8db4708283f0094f84e",
+  "paths": [
+   "R6/ranged.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "runner6.py",
+  "sha256": "178c39d421ce7b6735b5093b6e03cec4c984f3c30ab4cfdc151ba30b14d066b1",
+  "paths": [
+   "R6/runner6.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "blocks.py",
+  "sha256": "1c6ef39fbb68134237eabf3082fe9fa99e812e9a0ae7c9d3f46f601ddb7ae221",
+  "paths": [
+   "R6/blocks.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "bankafter.py",
+  "sha256": "41423541a367c05425b93b9909a5e4d99ab1d5c21cc138d3daa046c4473b2555",
+  "paths": [
+   "R6/bankafter.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "pair.py",
+  "sha256": "a255458550f2c651bb6e90d60c57aea7b651ed4b4450cc162e16b75d196025d9",
+  "paths": [
+   "R6/pair.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "engine3.py",
+  "sha256": "e63b34d856708a3d51cab53f8928b5a640736a38567ad8e43e6803e0d13f6c3c",
+  "paths": [
+   "R6/engine3.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "aya_grid.py",
+  "sha256": "e771bb4646d67c4b2428383cd01af5239532f1c559955f79a1345757105c5aa6",
+  "paths": [
+   "R6/aya_grid.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "length_probe.py",
+  "sha256": "f02c14d41951703a93ce93820f9ad71885c8ff07407b34d628b0269ed3e40522",
+  "paths": [
+   "R6/length_probe.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "gates_ext.py",
+  "sha256": "211436c2f5ad36b3b32a1c5e0891c2b6a4ce70fe35c0a242279833c046031b0c",
+  "paths": [
+   "R6/gates_ext.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "start_v3.py",
+  "sha256": "73d17b5e33c765f27492e776aab059d277fc6bb583b2bd55119525e5ab4e32ec",
+  "paths": [
+   "R6/start_v3.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "suite.py",
+  "sha256": "3501797c26a45d598e2668c299ee602974359446347e29a9b4d52c6f2bacf76f",
+  "paths": [
+   "R6/suite.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "vstarter.py",
+  "sha256": "ff744ef9a8e8cd53b0530a8de09bf27784a181dab178261c878339f65db277d6",
+  "paths": [
+   "R6/vstarter.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "store.py",
+  "sha256": "cb1c8309623a5088bfc726ed642db79261bccb1862a0724e2cc4d4e0ff90ad1e",
+  "paths": [
+   "R6/store.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "operator_check.py",
+  "sha256": "35ff3154c5a97e743c888e41bcf4bff3fa457835e1917e98779b933e7f52b7cb",
+  "paths": [
+   "R6/operator_check.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "run.py",
+  "sha256": "a670d128ea9e5ea0722e54c1f2ebfbc913b806345f0145a2721655b3171eafdd",
+  "paths": [
+   "R6/run.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "snapshot.py",
+  "sha256": "170bf3fd6e00eccf108a8e685351eeead29b67261ecaff2879cc3c743a3c4a0a",
+  "paths": [
+   "R6/snapshot.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "engine2.py",
+  "sha256": "57bd75cbf8807d7b74be08e429e4ef73e641ec7b70bd045bd95b807446f1d62b",
+  "paths": [
+   "R6/engine2.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "valuation.py",
+  "sha256": "73dcde9464b121adfea8f4ad1206655f847bc0d2decaf5f2f9888ab16da49b4b",
+  "paths": [
+   "R6/valuation.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "transfer_fast.py",
+  "sha256": "69d00be71c6ec6c85ff53f2f711b4d78b16015f9a3a79784b9c04a9d6f604c8b",
+  "paths": [
+   "R6/transfer_fast.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "gates.py",
+  "sha256": "b41c2e984c608bb849d4b222edf5de483c6b3c121ef2c2169d3728651646bffb",
+  "paths": [
+   "R6/gates.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "start_v2.py",
+  "sha256": "f263e5656faf03c5517ac15c4b0d8cbe22eb69ed21293a36243a15d2bf9c3e50",
+  "paths": [
+   "R6/start_v2.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "source_file.py",
+  "sha256": "3ffa278c0895d7499a6009c3cf9d8e0c8b39760759b7174b5ca86d1b1022d61a",
+  "paths": [
+   "R6/source_file.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "liquid3.py",
+  "sha256": "e35529e06e7ef5fff2f438c0cd81b413a9b895bbf34444da2a39dcfdabedca3e",
+  "paths": [
+   "R6/liquid3.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "engine4.py",
+  "sha256": "e94504eeedaa6f657a3defd2ecc3e0ea3159a148e5a1f7dbf9e7a9476c1233a4",
+  "paths": [
+   "R6/engine4.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "late3.py",
+  "sha256": "d329ee2851829801b43216b08a3a3e79a80b1937d680f5d97614fdeb257fc57f",
+  "paths": [
+   "R6/late3.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "target_store.py",
+  "sha256": "3a8aff38dc7206be547b3147aef3691c4fcc1037be594cc35d1bf311532d0db9",
+  "paths": [
+   "R6/target_store.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "suite2.py",
+  "sha256": "8e27ce3d4438ef898b62fc2e995bf63d63e17085716c9c6c6fb2b69bb280d454",
+  "paths": [
+   "R6/suite2.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "couple.py",
+  "sha256": "ee452f0bc4b5dd140f0923d640d47f2252ad633c79ada7596c7145166edbfff2",
+  "paths": [
+   "R6/couple.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "safe_study.py",
+  "sha256": "73940c626c7b33fc71f5fff90aeb6076ec401215f7a137dc256bb0c814851bcf",
+  "paths": [
+   "R6/safe_study.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "late2.py",
+  "sha256": "b288093d2679390ddc27ad50db787c113f301680903e56a1c70a7eb7a0987fec",
+  "paths": [
+   "R6/late2.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "serial.py",
+  "sha256": "dfb6ee735c962812d73d0fad0d6bbd12ddaa856be2a7bb6c712d8987d5975d9b",
+  "paths": [
+   "R6/serial.py",
+   "R7/serial.py",
+   "R8/serial.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "prior.py",
+  "sha256": "e859b649b9c0d1f26efa58160935c6f22f2c9a448b1364fa7139c08af16ba2d2",
+  "paths": [
+   "R6/prior.py",
+   "R8/prior.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "value_plan.py",
+  "sha256": "62456c499c60ba5f4b6505e72c3ed6346e53e85408148823ca5654928c615c2a",
+  "paths": [
+   "R6/value_plan.py",
+   "R7/value_plan.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "residual.py",
+  "sha256": "572e69091a001df4705409581e996e9ad22d9d5c8559a1eca2df66e9c75cb9e7",
+  "paths": [
+   "R6/residual.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "numeric.py",
+  "sha256": "0b84fe3f95b9323f3ac6a993d84288b6a095586bc7009e74e7057dcb68cd06d5",
+  "paths": [
+   "R6/numeric.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "route.py",
+  "sha256": "a311dfb91a6eb58e6859cb7785ba84cff5fdaa3836d6216fff0a35649472e743",
+  "paths": [
+   "R6/route.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "liquid2.py",
+  "sha256": "8c4c39f0d09d42a6dba8b0a53339680f5b108e3f6a8ecaa23de5a02ef182f779",
+  "paths": [
+   "R6/liquid2.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "assets.py",
+  "sha256": "5f26fe0967eeee6d5c93a93fa64f108c82984c0ad6ac0271c99a9a571fc6c919",
+  "paths": [
+   "R6/assets.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "late.py",
+  "sha256": "26a7f15f0ee0bde64935316285887fde2e57db8fdad4bed4b49acb1414f8df19",
+  "paths": [
+   "R6/late.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "pack.py",
+  "sha256": "dedb3987d5ede2c30eea3a98ba829aea78e3628b13f33a6fcc2e17dfe17fca64",
+  "paths": [
+   "R6/pack.py",
+   "R7/pack.py",
+   "R8/pack.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "stride.py",
+  "sha256": "a404ee7d999fbf39ec40423a6929bf5bf8fe1ec28862f628e2da1d807600b70e",
+  "paths": [
+   "R6/stride.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "catalog.py",
+  "sha256": "f67cb8cf61c8c2f16a19002dbea77a9909f1e815ec95501569e2a10694c3ec49",
+  "paths": [
+   "R6/catalog.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "suite4.py",
+  "sha256": "ae450c75355170a8ce5af0fd019096b77eb0cc7a2117ba78d45f4a88f94e68f0",
+  "paths": [
+   "R6/suite4.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "liquid4.py",
+  "sha256": "90d03b31fb09abc1d057eee78281711d3af325849cdda91269763ba82c5fd114",
+  "paths": [
+   "R6/liquid4.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "suite5.py",
+  "sha256": "cefb9b4fedb9724a128a4f8612c4807c4d41a8127ab5907ab2eb31c5627fdc87",
+  "paths": [
+   "R6/suite5.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "liquid.py",
+  "sha256": "08d650ebcd03849d5a5cc56273738aad839c70f5d48c6976afcdfc919366cbab",
+  "paths": [
+   "R6/liquid.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "audit.py",
+  "sha256": "b7af87893d2f837c535745764d39cbf55a04842c63d21ee9ebf3459e9c65d072",
+  "paths": [
+   "R6/audit.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "engine.py",
+  "sha256": "cbf273b6d3bbfd4d9b8e58d8b49f8f9414a67f2f254d5a3183c05cd60f65fae3",
+  "paths": [
+   "R6/engine.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "suite3.py",
+  "sha256": "e246c1d77adcca2cca4175bc822ba7474bfd5688340bdc4a9c846ebfd8285d99",
+  "paths": [
+   "R6/suite3.py"
+  ]
+ },
+ {
+  "manifest": "R6/Checkpoint.json",
+  "source": "bank_pair.py",
+  "sha256": "25a87e01132421bbe8239ce023b9ceddeca6d58c120b2c9ea3869fa1f608d874",
+  "paths": [
+   "R6/bank_pair.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "ranged.py",
+  "sha256": "6564f43d4ea2e5f1f866cd7811b7b50c5e599bfd67aea8db4708283f0094f84e",
+  "paths": [
+   "R6/ranged.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "runner6.py",
+  "sha256": "178c39d421ce7b6735b5093b6e03cec4c984f3c30ab4cfdc151ba30b14d066b1",
+  "paths": [
+   "R6/runner6.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "blocks.py",
+  "sha256": "1c6ef39fbb68134237eabf3082fe9fa99e812e9a0ae7c9d3f46f601ddb7ae221",
+  "paths": [
+   "R6/blocks.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "bankafter.py",
+  "sha256": "41423541a367c05425b93b9909a5e4d99ab1d5c21cc138d3daa046c4473b2555",
+  "paths": [
+   "R6/bankafter.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "pair.py",
+  "sha256": "a255458550f2c651bb6e90d60c57aea7b651ed4b4450cc162e16b75d196025d9",
+  "paths": [
+   "R6/pair.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "tight.py",
+  "sha256": "3b21c2c8b7b0494cc66c0d4d03fbb1497a4ac01d69ffad8b4bbab9044042140d",
+  "paths": [
+   "R6/tight.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "engine3.py",
+  "sha256": "e63b34d856708a3d51cab53f8928b5a640736a38567ad8e43e6803e0d13f6c3c",
+  "paths": [
+   "R6/engine3.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "aya_grid.py",
+  "sha256": "e771bb4646d67c4b2428383cd01af5239532f1c559955f79a1345757105c5aa6",
+  "paths": [
+   "R6/aya_grid.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "length_probe.py",
+  "sha256": "f02c14d41951703a93ce93820f9ad71885c8ff07407b34d628b0269ed3e40522",
+  "paths": [
+   "R6/length_probe.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "gates_ext.py",
+  "sha256": "211436c2f5ad36b3b32a1c5e0891c2b6a4ce70fe35c0a242279833c046031b0c",
+  "paths": [
+   "R6/gates_ext.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "start_v3.py",
+  "sha256": "73d17b5e33c765f27492e776aab059d277fc6bb583b2bd55119525e5ab4e32ec",
+  "paths": [
+   "R6/start_v3.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "tight_plan.py",
+  "sha256": "e0dd5c831fa6d974bcd4a25b9ec0ff62075f5c1a030d8217207ae13bf252e503",
+  "paths": [
+   "R6/tight_plan.py",
+   "R7/tight_plan.py",
+   "R8/tight_plan.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "suite.py",
+  "sha256": "3501797c26a45d598e2668c299ee602974359446347e29a9b4d52c6f2bacf76f",
+  "paths": [
+   "R6/suite.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "vstarter.py",
+  "sha256": "ff744ef9a8e8cd53b0530a8de09bf27784a181dab178261c878339f65db277d6",
+  "paths": [
+   "R6/vstarter.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "store.py",
+  "sha256": "cb1c8309623a5088bfc726ed642db79261bccb1862a0724e2cc4d4e0ff90ad1e",
+  "paths": [
+   "R6/store.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "operator_check.py",
+  "sha256": "35ff3154c5a97e743c888e41bcf4bff3fa457835e1917e98779b933e7f52b7cb",
+  "paths": [
+   "R6/operator_check.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "run.py",
+  "sha256": "a670d128ea9e5ea0722e54c1f2ebfbc913b806345f0145a2721655b3171eafdd",
+  "paths": [
+   "R6/run.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "snapshot.py",
+  "sha256": "170bf3fd6e00eccf108a8e685351eeead29b67261ecaff2879cc3c743a3c4a0a",
+  "paths": [
+   "R6/snapshot.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "engine2.py",
+  "sha256": "57bd75cbf8807d7b74be08e429e4ef73e641ec7b70bd045bd95b807446f1d62b",
+  "paths": [
+   "R6/engine2.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "valuation.py",
+  "sha256": "73dcde9464b121adfea8f4ad1206655f847bc0d2decaf5f2f9888ab16da49b4b",
+  "paths": [
+   "R6/valuation.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "endpoint.py",
+  "sha256": "a66bfa4b58cb1f655842087307f0602375013dd25081b72a142edfe0a7c1c625",
+  "paths": [
+   "R6/endpoint.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "transfer_fast.py",
+  "sha256": "69d00be71c6ec6c85ff53f2f711b4d78b16015f9a3a79784b9c04a9d6f604c8b",
+  "paths": [
+   "R6/transfer_fast.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "gates.py",
+  "sha256": "b41c2e984c608bb849d4b222edf5de483c6b3c121ef2c2169d3728651646bffb",
+  "paths": [
+   "R6/gates.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "start_v2.py",
+  "sha256": "f263e5656faf03c5517ac15c4b0d8cbe22eb69ed21293a36243a15d2bf9c3e50",
+  "paths": [
+   "R6/start_v2.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "source_file.py",
+  "sha256": "3ffa278c0895d7499a6009c3cf9d8e0c8b39760759b7174b5ca86d1b1022d61a",
+  "paths": [
+   "R6/source_file.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "liquid3.py",
+  "sha256": "e35529e06e7ef5fff2f438c0cd81b413a9b895bbf34444da2a39dcfdabedca3e",
+  "paths": [
+   "R6/liquid3.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "engine4.py",
+  "sha256": "e94504eeedaa6f657a3defd2ecc3e0ea3159a148e5a1f7dbf9e7a9476c1233a4",
+  "paths": [
+   "R6/engine4.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "late3.py",
+  "sha256": "d329ee2851829801b43216b08a3a3e79a80b1937d680f5d97614fdeb257fc57f",
+  "paths": [
+   "R6/late3.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "target_store.py",
+  "sha256": "3a8aff38dc7206be547b3147aef3691c4fcc1037be594cc35d1bf311532d0db9",
+  "paths": [
+   "R6/target_store.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "suite2.py",
+  "sha256": "8e27ce3d4438ef898b62fc2e995bf63d63e17085716c9c6c6fb2b69bb280d454",
+  "paths": [
+   "R6/suite2.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "couple.py",
+  "sha256": "ee452f0bc4b5dd140f0923d640d47f2252ad633c79ada7596c7145166edbfff2",
+  "paths": [
+   "R6/couple.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "safe_study.py",
+  "sha256": "73940c626c7b33fc71f5fff90aeb6076ec401215f7a137dc256bb0c814851bcf",
+  "paths": [
+   "R6/safe_study.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "late2.py",
+  "sha256": "b288093d2679390ddc27ad50db787c113f301680903e56a1c70a7eb7a0987fec",
+  "paths": [
+   "R6/late2.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "serial.py",
+  "sha256": "dfb6ee735c962812d73d0fad0d6bbd12ddaa856be2a7bb6c712d8987d5975d9b",
+  "paths": [
+   "R6/serial.py",
+   "R7/serial.py",
+   "R8/serial.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "prior.py",
+  "sha256": "e859b649b9c0d1f26efa58160935c6f22f2c9a448b1364fa7139c08af16ba2d2",
+  "paths": [
+   "R6/prior.py",
+   "R8/prior.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "value_plan.py",
+  "sha256": "62456c499c60ba5f4b6505e72c3ed6346e53e85408148823ca5654928c615c2a",
+  "paths": [
+   "R6/value_plan.py",
+   "R7/value_plan.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "residual.py",
+  "sha256": "572e69091a001df4705409581e996e9ad22d9d5c8559a1eca2df66e9c75cb9e7",
+  "paths": [
+   "R6/residual.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "transfer_eval.py",
+  "sha256": "7af7a54a810e00c03dc3abe118824851b39fdaa4650f961148ab157efa534051",
+  "paths": [
+   "R6/transfer_eval.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "numeric.py",
+  "sha256": "0b84fe3f95b9323f3ac6a993d84288b6a095586bc7009e74e7057dcb68cd06d5",
+  "paths": [
+   "R6/numeric.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "route.py",
+  "sha256": "a311dfb91a6eb58e6859cb7785ba84cff5fdaa3836d6216fff0a35649472e743",
+  "paths": [
+   "R6/route.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "liquid2.py",
+  "sha256": "8c4c39f0d09d42a6dba8b0a53339680f5b108e3f6a8ecaa23de5a02ef182f779",
+  "paths": [
+   "R6/liquid2.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "threshold_eval.py",
+  "sha256": "41d658da1c680b341a678a38bf21d8acf649c025e14d20c53fbc4a46851e2e14",
+  "paths": [
+   "R6/threshold_eval.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "assets.py",
+  "sha256": "5f26fe0967eeee6d5c93a93fa64f108c82984c0ad6ac0271c99a9a571fc6c919",
+  "paths": [
+   "R6/assets.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "threshold_plan.py",
+  "sha256": "ec979296b3b810616516f8777a183ba28bcce511e5248dfe4a388b2f624593a9",
+  "paths": [
+   "R6/threshold_plan.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "late.py",
+  "sha256": "26a7f15f0ee0bde64935316285887fde2e57db8fdad4bed4b49acb1414f8df19",
+  "paths": [
+   "R6/late.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "pack.py",
+  "sha256": "dedb3987d5ede2c30eea3a98ba829aea78e3628b13f33a6fcc2e17dfe17fca64",
+  "paths": [
+   "R6/pack.py",
+   "R7/pack.py",
+   "R8/pack.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "stride.py",
+  "sha256": "a404ee7d999fbf39ec40423a6929bf5bf8fe1ec28862f628e2da1d807600b70e",
+  "paths": [
+   "R6/stride.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "catalog.py",
+  "sha256": "f67cb8cf61c8c2f16a19002dbea77a9909f1e815ec95501569e2a10694c3ec49",
+  "paths": [
+   "R6/catalog.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "suite4.py",
+  "sha256": "ae450c75355170a8ce5af0fd019096b77eb0cc7a2117ba78d45f4a88f94e68f0",
+  "paths": [
+   "R6/suite4.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "liquid4.py",
+  "sha256": "90d03b31fb09abc1d057eee78281711d3af325849cdda91269763ba82c5fd114",
+  "paths": [
+   "R6/liquid4.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "suite5.py",
+  "sha256": "cefb9b4fedb9724a128a4f8612c4807c4d41a8127ab5907ab2eb31c5627fdc87",
+  "paths": [
+   "R6/suite5.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "liquid.py",
+  "sha256": "08d650ebcd03849d5a5cc56273738aad839c70f5d48c6976afcdfc919366cbab",
+  "paths": [
+   "R6/liquid.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "audit.py",
+  "sha256": "b7af87893d2f837c535745764d39cbf55a04842c63d21ee9ebf3459e9c65d072",
+  "paths": [
+   "R6/audit.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "engine.py",
+  "sha256": "cbf273b6d3bbfd4d9b8e58d8b49f8f9414a67f2f254d5a3183c05cd60f65fae3",
+  "paths": [
+   "R6/engine.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "transfer_plan.py",
+  "sha256": "67a5dff9ad4d7079d18a105e8b124410ba1c030d0964366a4e1da16c2af1c3ff",
+  "paths": [
+   "R6/transfer_plan.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "storage_audit.py",
+  "sha256": "54460c19b3d0e67d5363c8e6cc6efa1bd348156e03c682694196216b418c1b9c",
+  "paths": [
+   "R6/storage_audit.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "suite3.py",
+  "sha256": "e246c1d77adcca2cca4175bc822ba7474bfd5688340bdc4a9c846ebfd8285d99",
+  "paths": [
+   "R6/suite3.py"
+  ]
+ },
+ {
+  "manifest": "R6/receipt_extended.json",
+  "source": "bank_pair.py",
+  "sha256": "25a87e01132421bbe8239ce023b9ceddeca6d58c120b2c9ea3869fa1f608d874",
+  "paths": [
+   "R6/bank_pair.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "head_grad.py",
+  "sha256": "49132dfa2e1c75c6cb2fb296ec441d8778957d58f476ae253403c25e797e6de9",
+  "paths": [
+   "R7/head_grad.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "visual.py",
+  "sha256": "134dfacebc64dd46af86fbf4868a7dcb1ab0b4af3736f9570ce25f0513acccc8",
+  "paths": [
+   "R7/visual.py",
+   "R8/visual.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "bridge_plan.py",
+  "sha256": "e3d260cc430a8c0918816370342b5c88cda217edf8e88ebd9b49fef6467531c2",
+  "paths": [
+   "R7/bridge_plan.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "tight_plan.py",
+  "sha256": "e0dd5c831fa6d974bcd4a25b9ec0ff62075f5c1a030d8217207ae13bf252e503",
+  "paths": [
+   "R6/tight_plan.py",
+   "R7/tight_plan.py",
+   "R8/tight_plan.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "density_plan.py",
+  "sha256": "b8b19d4b57c547a9010a29eba23f8d3e187584ae1c24f232249637bfb39eb31f",
+  "paths": [
+   "R7/density_plan.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "receipt.py",
+  "sha256": "606645f527204ccde2ea8bc24d5805403bc9c2bd5e4016a10370ef606316cfbf",
+  "paths": [
+   "R7/receipt.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "engine4.py",
+  "sha256": "e94504eeedaa6f657a3defd2ecc3e0ea3159a148e5a1f7dbf9e7a9476c1233a4",
+  "paths": [
+   "R6/engine4.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "density.py",
+  "sha256": "64d39c9ffbee9409b8a45bc6a37b3f26a57f0580ad2647749d5c53610aa47f49",
+  "paths": [
+   "R7/density.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "serial.py",
+  "sha256": "dfb6ee735c962812d73d0fad0d6bbd12ddaa856be2a7bb6c712d8987d5975d9b",
+  "paths": [
+   "R6/serial.py",
+   "R7/serial.py",
+   "R8/serial.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "bridge.py",
+  "sha256": "38cde94c563aeee8fd7d06bdd5d9a76f36496796e76b55e4bdb6693f713b6212",
+  "paths": [
+   "R7/bridge.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "prior.py",
+  "sha256": "e859b649b9c0d1f26efa58160935c6f22f2c9a448b1364fa7139c08af16ba2d2",
+  "paths": [
+   "R6/prior.py",
+   "R8/prior.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "value_plan.py",
+  "sha256": "62456c499c60ba5f4b6505e72c3ed6346e53e85408148823ca5654928c615c2a",
+  "paths": [
+   "R6/value_plan.py",
+   "R7/value_plan.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "partition.py",
+  "sha256": "b01885da3d5988134a00da8bc7a388d2f91ee159980230634c0fba36aafb50b2",
+  "paths": [
+   "R7/partition.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "position_plan.py",
+  "sha256": "99cf9ea9b1b67b34a3d4a805ea4f1ac069d63f43b4b397902236fcf5ffb9d748",
+  "paths": [
+   "R7/position_plan.py",
+   "R8/position_plan.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "reader.py",
+  "sha256": "d9fe9c0ed2783dd63a8f45d81d149c225167399b34829c3090422e70586039c9",
+  "paths": [
+   "R7/reader.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "pack.py",
+  "sha256": "dedb3987d5ede2c30eea3a98ba829aea78e3628b13f33a6fcc2e17dfe17fca64",
+  "paths": [
+   "R6/pack.py",
+   "R7/pack.py",
+   "R8/pack.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "bank_check.py",
+  "sha256": "db1b36ca6497033944284f8031381e71571e7f8f1eebd9df72427328609ce7cb",
+  "paths": [
+   "R7/bank_check.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "physical.py",
+  "sha256": "184cfca5253a55e553d11a76b51ab79108463f0d7756fd283d27d89cbe14da1b",
+  "paths": [
+   "R7/physical.py",
+   "R8/physical.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "LCKV/lckv_ref.py",
+  "sha256": "b7ceb9a14faa3ccdc1017c9d9c048588b8218a23140c1957223cea7931508919",
+  "paths": [
+   "R7/LCKV/lckv_ref.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "LCKV/test_lckv_ref.py",
+  "sha256": "2fc21b8bb24107e60b8d204b7ce14a2fe8b3143cf5a36cfd8da15c375ce795db",
+  "paths": [
+   "R7/LCKV/test_lckv_ref.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "LCKV/natural.py",
+  "sha256": "5df38fc15d4535f106965e1295ecb2638ec75acb7a6c8ad43368247625d77712",
+  "paths": [
+   "R7/LCKV/natural.py"
+  ]
+ },
+ {
+  "manifest": "R7/receipt.json",
+  "source": "LCKV/probe.py",
+  "sha256": "ee7a66ba59499868fca2f203b042d03e91e6e986e1fbdb37bc52cc791f9e617d",
+  "paths": [
+   "R7/LCKV/probe.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "receipt8.py",
+  "sha256": "ffbabc4f5ca1126cc1fcd645554ff2760e4daa8e0edf71178aa9e11302cbd3f4",
+  "paths": [
+   "R8/receipt8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "ground8.py",
+  "sha256": "2e5e79be3973e5145d8d3fa72b61555deaf62ce0780b8e20cf6b060310fe3035",
+  "paths": [
+   "R8/ground8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "low_plan.py",
+  "sha256": "adca43f0440dc36c44d6a235fea31f8a320d9a7c56103a0ab8816243c30b4ab1",
+  "paths": [
+   "R8/low_plan.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "archive.py",
+  "sha256": "56b5424f2149847f56c02559db5280486f2e884d2ffdfd68ddcf9bc530cec1d4",
+  "paths": [
+   "R8/archive.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "natural_base.py",
+  "sha256": "ad0b4010bbe95fb736500ecd109ec6e95ac5de7f5232d9e771c0538a79fca8bb",
+  "paths": [
+   "R8/natural_base.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "visual.py",
+  "sha256": "134dfacebc64dd46af86fbf4868a7dcb1ab0b4af3736f9570ce25f0513acccc8",
+  "paths": [
+   "R7/visual.py",
+   "R8/visual.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "bits.py",
+  "sha256": "7f618a8c78cb745a10309e3d1bb46e11567d46dcc03c594875760160028901e1",
+  "paths": [
+   "R8/bits.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "viz8.py",
+  "sha256": "0460fd6037769962af35a15f72d8586accc4a2bff9d22cd15cf51cde1dc85735",
+  "paths": [
+   "R8/viz8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "probe_low.py",
+  "sha256": "bd663836c50f5bc8f1fe7767e00d6c2173829d769fd8b8ae5c192b6959280164",
+  "paths": [
+   "R8/probe_low.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "tight_plan.py",
+  "sha256": "e0dd5c831fa6d974bcd4a25b9ec0ff62075f5c1a030d8217207ae13bf252e503",
+  "paths": [
+   "R6/tight_plan.py",
+   "R7/tight_plan.py",
+   "R8/tight_plan.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "low_archive.py",
+  "sha256": "b69ee1d15c350ab7fbb6498833b4334e79040a1d60e8e096b891f8881a72605b",
+  "paths": [
+   "R8/low_archive.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "reuse_plan.py",
+  "sha256": "6f54ff49c10fef5c02b8d7e4ec0ba0a40507e9c2e6b361557977c11d1647940d",
+  "paths": [
+   "R8/reuse_plan.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "quant.py",
+  "sha256": "da42cdf8f9157acc57c67228bd8ad2378f764b30b560aac6abb7c0e9fc2088e8",
+  "paths": [
+   "R8/quant.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "audit_pair.py",
+  "sha256": "f1f4e9c23a006f9965b513225a02e52338392f8bea9a2c9b5501dc3c4ec7bd57",
+  "paths": [
+   "R8/audit_pair.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "nat_transfer.py",
+  "sha256": "ab84ae175cc20ac16a39947279e27d58e0f300e78f07f78ab8e55be4dc350c0f",
+  "paths": [
+   "R8/nat_transfer.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "third.py",
+  "sha256": "e58db22a56f372f6d6d03029dd8f8eacc1b92ff6b1c00d03f6c448617f76ceea",
+  "paths": [
+   "R8/third.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "engine4.py",
+  "sha256": "eadf76c90b1e15d0854937a072b1cb266277b49567e7947ba2e4017d7d6dbdfd",
+  "paths": [
+   "R8/engine4.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "fisher8.py",
+  "sha256": "a97fe17bcf8a3163068b9cdcb3d048c1903ddcdad79e4d3145ece7f863773ede",
+  "paths": [
+   "R8/fisher8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "develop.py",
+  "sha256": "b6acc60f977f21a524c6c5e13dd37b831c722d1ffe23404f201494dc42a9341f",
+  "paths": [
+   "R8/develop.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "timed.py",
+  "sha256": "b67b65449f17a76150a7d22f33e058ceef2f72a1a9af6194729e82ba2d3c6cf3",
+  "paths": [
+   "R8/timed.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "serial.py",
+  "sha256": "dfb6ee735c962812d73d0fad0d6bbd12ddaa856be2a7bb6c712d8987d5975d9b",
+  "paths": [
+   "R6/serial.py",
+   "R7/serial.py",
+   "R8/serial.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "extended_receipt.py",
+  "sha256": "4092c4d4931fc9d192c7689364aa0a594fadc4fc5638b5f1c6de5e2076e2e5c2",
+  "paths": [
+   "R8/extended_receipt.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "trace8.py",
+  "sha256": "030a68d1af6fdd5729d1e63884d6a4e151302bf289f53e646276e91094f0dc76",
+  "paths": [
+   "R8/trace8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "dialog_io.py",
+  "sha256": "43a4bf80ab4e75d5b42a6892d67fb57699dba1ab5d1c3d2c07e89605e19797ed",
+  "paths": [
+   "R8/dialog_io.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "prior.py",
+  "sha256": "e859b649b9c0d1f26efa58160935c6f22f2c9a448b1364fa7139c08af16ba2d2",
+  "paths": [
+   "R6/prior.py",
+   "R8/prior.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "drift_task.py",
+  "sha256": "8b6f071eebd7e00ffb3f43b2e3b1a5d18ffcb30834e246d82259e277afec1cae",
+  "paths": [
+   "R8/drift_task.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "position_plan.py",
+  "sha256": "99cf9ea9b1b67b34a3d4a805ea4f1ac069d63f43b4b397902236fcf5ffb9d748",
+  "paths": [
+   "R7/position_plan.py",
+   "R8/position_plan.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "readback.py",
+  "sha256": "dd5205837514ae750cc957d23422c89a011a6ab3ac284cfb7ad9a021bc8499bd",
+  "paths": [
+   "R8/readback.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "low8.py",
+  "sha256": "4a5f0dd76dee7b89c2b477274d8880a13f5ae03b820b1c342bdb6313f3c2b3a2",
+  "paths": [
+   "R8/low8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "train8.py",
+  "sha256": "71793ea24e7dc99e037195dffd1ef28559acbd32c996591658dec5562afdac11",
+  "paths": [
+   "R8/train8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "reuse8.py",
+  "sha256": "db7e5c6766df74c9d03fca0d7e01c1d806ef63933ad323c7f3e1a90b93a691bb",
+  "paths": [
+   "R8/reuse8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "natural_prompt.py",
+  "sha256": "da238f276ac6691b046daae6cd00af2b7b5818027fa666e7ae59f3f64779820a",
+  "paths": [
+   "R8/Natural/natural_prompt.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "pack.py",
+  "sha256": "dedb3987d5ede2c30eea3a98ba829aea78e3628b13f33a6fcc2e17dfe17fca64",
+  "paths": [
+   "R6/pack.py",
+   "R7/pack.py",
+   "R8/pack.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "batch8.py",
+  "sha256": "481c67a93aba4ac6787fccb4161977cb26b205e032f368e52e363abc3eceba2f",
+  "paths": [
+   "R8/batch8.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "physical.py",
+  "sha256": "184cfca5253a55e553d11a76b51ab79108463f0d7756fd283d27d89cbe14da1b",
+  "paths": [
+   "R7/physical.py",
+   "R8/physical.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "bench2.py",
+  "sha256": "711e1e8741fcbbb022352c8800dd32e0bf7a9b34b9fe0c65040f6f1c0671c3c1",
+  "paths": [
+   "R8/bench2.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "template_check.py",
+  "sha256": "351199a3e73d735b595c3e662078d09eace2711d018832526ff417ffc10fcd3c",
+  "paths": [
+   "R8/template_check.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "Drift/probe.py",
+  "sha256": "7d03c678c246cfe708b3706081a1698caa855b2a77bb8c2f6f0577c53f49e3b4",
+  "paths": [
+   "R8/Drift/probe.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "Projection/projection.py",
+  "sha256": "b165bad031499d151e3d2ff21322d21c2bd6c2a2dc8796c92e594ffca9f1dd4b",
+  "paths": [
+   "R8/Projection/projection.py"
+  ]
+ },
+ {
+  "manifest": "R8/receipt.json",
+  "source": "Projection/project_core.py",
+  "sha256": "ad1e020026b7818f27d2b87bfb03adab737d986a37f35b470af612f8e96cb3e6",
+  "paths": [
+   "R8/Projection/project_core.py"
+  ]
+ }
+]
