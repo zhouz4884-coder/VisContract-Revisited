@@ -1,0 +1,12 @@
+{
+ "tests": 16,
+ "max_error": 4.547473508864641e-13,
+ "n": 256,
+ "m": 16,
+ "L": 29,
+ "ring_energy": 39.0,
+ "independent_energy": 435.0,
+ "shared_energy": 12615.0,
+ "opposite_ring": 28608.316350873083,
+ "opposite_shared": 0.0
+}

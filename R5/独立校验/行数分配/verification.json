@@ -1,0 +1,11 @@
+{
+  "reference_nbytes_inputs": 192000,
+  "scalar_pruning_checks": 2000,
+  "small_enumerations": 180,
+  "exact_resource_dp": 72,
+  "large_two_positive_oracle": 72,
+  "source_sha256": "51ef4f97ecfe81ca84139cb56bd25e2599c29fb23d8b6e642b00c3b4517e372a",
+  "algorithm_sha256": "bb5b0c8e4eca40d1632d25b152985d2ef02a1c76c83b901876f2dec610d86da4",
+  "version": "3.13.5",
+  "platform": "Windows"
+}

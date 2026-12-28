@@ -1,0 +1,15 @@
+{
+  "revision": "6eb21ec278fbdb03b751a3d48d8dfc9724e05608",
+  "weights": {
+    "model-00001-of-00002.safetensors": {
+      "sha256": "2d49faea2fab060381af9c6902a1ae9593797cffdc6317394b62b6bc97a80f35",
+      "size": 4957392176,
+      "pointerSize": 135
+    },
+    "model-00002-of-00002.safetensors": {
+      "sha256": "fe85c0ab7ff42c3760870e1168f4de677f8177cbf4b43abde850e1d7ad16348a",
+      "size": 3336385864,
+      "pointerSize": 135
+    }
+  }
+}

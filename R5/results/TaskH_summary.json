@@ -1,0 +1,636 @@
+{
+ "sha": "4a67797eb38a2d6ffab708058f45e800797c2d8fea27774d1fbc8a59d7b79711",
+ "model": "phi",
+ "layout": {
+  "n": 8,
+  "k": 3,
+  "tau": 0.3333333333333333,
+  "primary": [
+   4,
+   5
+  ],
+  "policies": {
+   "prefix": [
+    0,
+    1,
+    2
+   ],
+   "direct": [
+    0,
+    1,
+    7
+   ],
+   "guard": [
+    0,
+    1,
+    7
+   ],
+   "weighted": [
+    0,
+    1,
+    2
+   ],
+   "restore": [
+    0,
+    1,
+    2
+   ],
+   "hazard": [
+    0,
+    4,
+    5
+   ],
+   "exchange": [
+    0,
+    1,
+    2
+   ],
+   "shift1": [
+    0,
+    1,
+    4
+   ],
+   "shift2": [
+    0,
+    2,
+    5
+   ]
+  }
+ },
+ "n": 219,
+ "subsets": {
+  "doc": {
+   "images": 27,
+   "questions": 27,
+   "scores": {
+    "bf": 82.2048,
+    "full": 74.2798,
+    "K2": 74.1824,
+    "V2": 82.2681,
+    "weakA": 56.1471,
+    "weakB": 60.0475,
+    "weakAB": 34.3929,
+    "lastAB": 66.4609,
+    "lastA": 67.9121,
+    "lastB": 74.0849,
+    "prefix": 69.4444,
+    "direct": 74.2798,
+    "guard": 74.2798,
+    "weighted": 69.4444,
+    "restore": 69.4444,
+    "hazard": 32.8203,
+    "exchange": 69.4444,
+    "shift1": 58.3674,
+    "shift2": 61.5876,
+    "repeat": 74.2798
+   },
+   "ci": {
+    "pred_interaction": [
+     7.5217898,
+     -14.2350506,
+     28.60076
+    ],
+    "last_interaction": [
+     1.256227,
+     -9.4650206,
+     12.3673381
+    ],
+    "quant_interaction": [
+     -0.034188,
+     -9.2535613,
+     10.2222222
+    ],
+    "budget_interaction": [
+     17.6902574,
+     -0.8995538,
+     36.0345848
+    ],
+    "weighted-prefix": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "direct-prefix": [
+     4.8353909,
+     0.0,
+     12.1399177
+    ],
+    "restore-prefix": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "weighted-direct": [
+     -4.8353909,
+     -12.1399177,
+     0.0
+    ],
+    "guard-direct": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bf-full": [
+     7.9249644,
+     -0.7396161,
+     19.3469786
+    ],
+    "bf-K2": [
+     8.0224302,
+     0.5437978,
+     17.9491984
+    ],
+    "bf-V2": [
+     -0.0632779,
+     -2.6282351,
+     2.5692008
+    ],
+    "K2-V2": [
+     -8.0857081,
+     -18.1363904,
+     -0.7387295
+    ],
+    "full-weakAB": [
+     39.8868878,
+     23.6567503,
+     56.8086081
+    ],
+    "lastAB-weakAB": [
+     32.0679578,
+     13.7427644,
+     50.986976
+    ],
+    "exchange-hazard": [
+     36.6241012,
+     17.6865631,
+     56.0846561
+    ]
+   },
+   "trunc": {
+    "bf": 0,
+    "full": 0,
+    "K2": 0,
+    "V2": 0,
+    "weakA": 0,
+    "weakB": 0,
+    "weakAB": 0,
+    "lastAB": 0,
+    "lastA": 0,
+    "lastB": 0,
+    "prefix": 0,
+    "direct": 0,
+    "guard": 0,
+    "weighted": 0,
+    "restore": 0,
+    "hazard": 0,
+    "exchange": 0,
+    "shift1": 0,
+    "shift2": 0,
+    "repeat": 0
+   },
+   "details": {
+    "weighted-prefix": [
+     0,
+     0
+    ],
+    "direct-prefix": [
+     2,
+     0
+    ],
+    "restore-prefix": [
+     0,
+     0
+    ],
+    "weighted-direct": [
+     0,
+     2
+    ],
+    "guard-direct": [
+     0,
+     0
+    ],
+    "bf-full": [
+     4,
+     2
+    ],
+    "bf-K2": [
+     4,
+     0
+    ],
+    "bf-V2": [
+     1,
+     2
+    ],
+    "K2-V2": [
+     0,
+     5
+    ],
+    "full-weakAB": [
+     14,
+     0
+    ],
+    "lastAB-weakAB": [
+     12,
+     2
+    ],
+    "exchange-hazard": [
+     13,
+     1
+    ]
+   },
+   "pred_strict": 4,
+   "last_strict": 0,
+   "pred_strict_ids": 4,
+   "last_strict_ids": 0,
+   "native_first": 27,
+   "teacher_match": 26,
+   "repeat": 20,
+   "generated_matches": [
+    3,
+    3
+   ]
+  },
+  "info": {
+   "images": 48,
+   "questions": 96,
+   "scores": {
+    "bf": 55.9685,
+    "full": 53.7175,
+    "K2": 55.3063,
+    "V2": 59.8281,
+    "weakA": 45.0863,
+    "weakB": 44.8976,
+    "weakAB": 26.8204,
+    "lastAB": 45.9274,
+    "lastA": 50.1154,
+    "lastB": 52.2981,
+    "prefix": 43.5457,
+    "direct": 47.4949,
+    "guard": 47.4949,
+    "weighted": 43.5457,
+    "restore": 43.5457,
+    "hazard": 27.1677,
+    "exchange": 43.5457,
+    "shift1": 41.3188,
+    "shift2": 39.6569,
+    "repeat": 53.7175
+   },
+   "ci": {
+    "pred_interaction": [
+     9.4459549,
+     -0.1226048,
+     19.3310174
+    ],
+    "last_interaction": [
+     2.7686404,
+     -0.2164809,
+     6.2713207
+    ],
+    "quant_interaction": [
+     5.4484158,
+     0.5822302,
+     10.8843943
+    ],
+    "budget_interaction": [
+     10.2624028,
+     0.4380066,
+     19.6148198
+    ],
+    "weighted-prefix": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "direct-prefix": [
+     3.9491908,
+     -1.2037037,
+     9.3568
+    ],
+    "restore-prefix": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "weighted-direct": [
+     -3.9491908,
+     -9.3568,
+     1.2037037
+    ],
+    "guard-direct": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bf-full": [
+     2.2509984,
+     -4.714378,
+     9.2419582
+    ],
+    "bf-K2": [
+     0.6621937,
+     -6.8033588,
+     7.9558451
+    ],
+    "bf-V2": [
+     -3.8596111,
+     -8.0167215,
+     -0.4701968
+    ],
+    "K2-V2": [
+     -4.5218047,
+     -11.8161624,
+     2.4975939
+    ],
+    "full-weakAB": [
+     26.8970225,
+     16.8386495,
+     37.1896226
+    ],
+    "lastAB-weakAB": [
+     19.1069898,
+     8.0536943,
+     29.6929297
+    ],
+    "exchange-hazard": [
+     16.3780218,
+     6.1884987,
+     26.6437771
+    ]
+   },
+   "trunc": {
+    "bf": 0,
+    "full": 0,
+    "K2": 0,
+    "V2": 0,
+    "weakA": 1,
+    "weakB": 0,
+    "weakAB": 0,
+    "lastAB": 0,
+    "lastA": 0,
+    "lastB": 0,
+    "prefix": 1,
+    "direct": 0,
+    "guard": 0,
+    "weighted": 1,
+    "restore": 1,
+    "hazard": 0,
+    "exchange": 1,
+    "shift1": 1,
+    "shift2": 0,
+    "repeat": 0
+   },
+   "details": {
+    "weighted-prefix": [
+     0,
+     0
+    ],
+    "direct-prefix": [
+     11,
+     5
+    ],
+    "restore-prefix": [
+     0,
+     0
+    ],
+    "weighted-direct": [
+     5,
+     11
+    ],
+    "guard-direct": [
+     0,
+     0
+    ],
+    "bf-full": [
+     12,
+     9
+    ],
+    "bf-K2": [
+     14,
+     12
+    ],
+    "bf-V2": [
+     2,
+     7
+    ],
+    "K2-V2": [
+     9,
+     16
+    ],
+    "full-weakAB": [
+     41,
+     4
+    ],
+    "lastAB-weakAB": [
+     35,
+     9
+    ],
+    "exchange-hazard": [
+     30,
+     8
+    ]
+   },
+   "pred_strict": 6,
+   "last_strict": 2,
+   "pred_strict_ids": 6,
+   "last_strict_ids": 2,
+   "native_first": 95,
+   "teacher_match": 94,
+   "repeat": 51,
+   "generated_matches": [
+    5,
+    5
+   ]
+  },
+  "text": {
+   "images": 48,
+   "questions": 96,
+   "scores": {
+    "bf": 79.0625,
+    "full": 74.4792,
+    "K2": 74.0625,
+    "V2": 79.6875,
+    "weakA": 69.7917,
+    "weakB": 63.4375,
+    "weakAB": 53.4375,
+    "lastAB": 71.25,
+    "lastA": 76.0417,
+    "lastB": 70.625,
+    "prefix": 74.8958,
+    "direct": 74.5833,
+    "guard": 74.5833,
+    "weighted": 74.8958,
+    "restore": 74.8958,
+    "hazard": 53.8542,
+    "exchange": 74.8958,
+    "shift1": 66.9792,
+    "shift2": 63.5417,
+    "repeat": 74.4792
+   },
+   "ci": {
+    "pred_interaction": [
+     5.3125,
+     -3.6458333,
+     14.2708333
+    ],
+    "last_interaction": [
+     0.9375,
+     -5.5208333,
+     6.875
+    ],
+    "quant_interaction": [
+     0.2083333,
+     -3.8541667,
+     4.2708333
+    ],
+    "budget_interaction": [
+     1.7708333,
+     -6.8776042,
+     10.2083333
+    ],
+    "weighted-prefix": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "direct-prefix": [
+     -0.3125,
+     -7.9166667,
+     7.2916667
+    ],
+    "restore-prefix": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "weighted-direct": [
+     0.3125,
+     -7.2916667,
+     7.9166667
+    ],
+    "guard-direct": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bf-full": [
+     4.5833333,
+     -1.3541667,
+     11.25
+    ],
+    "bf-K2": [
+     5.0,
+     -1.875,
+     12.9166667
+    ],
+    "bf-V2": [
+     -0.625,
+     -3.75,
+     2.5
+    ],
+    "K2-V2": [
+     -5.625,
+     -13.0208333,
+     0.625
+    ],
+    "full-weakAB": [
+     21.0416667,
+     10.5208333,
+     31.9817708
+    ],
+    "lastAB-weakAB": [
+     17.8125,
+     8.2291667,
+     28.0208333
+    ],
+    "exchange-hazard": [
+     21.0416667,
+     9.0625,
+     33.2291667
+    ]
+   },
+   "trunc": {
+    "bf": 0,
+    "full": 0,
+    "K2": 0,
+    "V2": 0,
+    "weakA": 0,
+    "weakB": 0,
+    "weakAB": 0,
+    "lastAB": 0,
+    "lastA": 1,
+    "lastB": 0,
+    "prefix": 0,
+    "direct": 0,
+    "guard": 0,
+    "weighted": 0,
+    "restore": 0,
+    "hazard": 0,
+    "exchange": 0,
+    "shift1": 0,
+    "shift2": 0,
+    "repeat": 0
+   },
+   "details": {
+    "weighted-prefix": [
+     0,
+     0
+    ],
+    "direct-prefix": [
+     7,
+     7
+    ],
+    "restore-prefix": [
+     0,
+     0
+    ],
+    "weighted-direct": [
+     7,
+     7
+    ],
+    "guard-direct": [
+     0,
+     0
+    ],
+    "bf-full": [
+     7,
+     3
+    ],
+    "bf-K2": [
+     8,
+     4
+    ],
+    "bf-V2": [
+     1,
+     2
+    ],
+    "K2-V2": [
+     3,
+     8
+    ],
+    "full-weakAB": [
+     26,
+     6
+    ],
+    "lastAB-weakAB": [
+     22,
+     5
+    ],
+    "exchange-hazard": [
+     28,
+     7
+    ]
+   },
+   "pred_strict": 7,
+   "last_strict": 2,
+   "pred_strict_ids": 7,
+   "last_strict_ids": 2,
+   "native_first": 95,
+   "teacher_match": 94,
+   "repeat": 71,
+   "generated_matches": [
+    5,
+    5
+   ]
+  }
+ }
+}

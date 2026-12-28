@@ -1,0 +1,1880 @@
+{
+  "seed": 76103,
+  "numpy": "2.1.3",
+  "mpmath": "1.3.0",
+  "python": "3.13.5",
+  "derivative": {
+    "n": 50,
+    "hessian_max": 2.7755575615628914e-16,
+    "difference_variance_max": 4.163336342344337e-16,
+    "central_fd_max": 2.9470775819717687e-08
+  },
+  "quadrature": {
+    "normal": {
+      "local_order": 3.9999824878095374,
+      "order_at_05_to_10": 3.9991362569657043,
+      "points": [
+        {
+          "sd": 0.00625,
+          "truth": 0.7999981250168456,
+          "second": 0.7999981249934082,
+          "two": 0.7999981250056153,
+          "err2": 2.343747418365183e-11,
+          "err_two": 1.1230349983293308e-11
+        },
+        {
+          "sd": 0.0125,
+          "truth": 0.7999925002695262,
+          "second": 0.7999924998945311,
+          "two": 0.7999925000898435,
+          "err2": 3.749950350240283e-10,
+          "err_two": 1.796827131528289e-10
+        },
+        {
+          "sd": 0.025,
+          "truth": 0.7999700043121993,
+          "second": 0.799969998312493,
+          "two": 0.79997000143748,
+          "err2": 5.9997062873407e-09,
+          "err_two": 2.8747193514533365e-09
+        },
+        {
+          "sd": 0.05,
+          "truth": 0.7998800689806804,
+          "second": 0.7998799729995513,
+          "two": 0.799880022998716,
+          "err2": 9.598112915565338e-08,
+          "err_two": 4.5981964458263747e-08
+        },
+        {
+          "sd": 0.1,
+          "truth": 0.799521102750416,
+          "second": 0.7995195679714984,
+          "two": 0.7995203679176973,
+          "err2": 1.5347789176223259e-06,
+          "err_two": 7.348327186740278e-07
+        },
+        {
+          "sd": 0.2,
+          "truth": 0.7980975808273848,
+          "second": 0.7980730862333498,
+          "two": 0.7980858827002743,
+          "err2": 2.4494594034973893e-05,
+          "err_two": 1.169812711054874e-05
+        },
+        {
+          "sd": 0.5,
+          "truth": 0.7886657272062587,
+          "second": 0.7877296687249451,
+          "two": 0.7882286527957774,
+          "err2": 0.0009360584813136175,
+          "err_two": 0.00043707441048135287
+        },
+        {
+          "sd": 1.0,
+          "truth": 0.7612562437184605,
+          "second": 0.7476832835916246,
+          "two": 0.7555832582037064,
+          "err2": 0.013572960126835842,
+          "err_two": 0.0056729855147540365
+        },
+        {
+          "sd": 2.0,
+          "truth": 0.7002712994935711,
+          "second": 0.5464393591277013,
+          "two": 0.6592438996753374,
+          "err2": 0.1538319403658699,
+          "err_two": 0.04102739981823378
+        },
+        {
+          "sd": 3.0,
+          "truth": 0.6550110640722862,
+          "second": 0.21186741730711442,
+          "two": 0.576890510072751,
+          "err2": 0.4431436467651717,
+          "err_two": 0.0781205539995351
+        }
+      ],
+      "gauss_160_at_3": 0.65501106524316,
+      "gauss_delta_3": 1.170873842326614e-09
+    },
+    "symmetric": {
+      "local_order": 4.0,
+      "order_at_05_to_10": 3.99992707533905,
+      "points": [
+        {
+          "sd": 0.00625,
+          "truth": 0.7999981250056152,
+          "second": 0.7999981249934082,
+          "two": 0.7999981250056153,
+          "err2": 1.2207013178056059e-11,
+          "err_two": 1.1102230246251565e-16
+        },
+        {
+          "sd": 0.0125,
+          "truth": 0.7999925000898434,
+          "second": 0.7999924998945311,
+          "two": 0.7999925000898435,
+          "err2": 1.9531221084889694e-10,
+          "err_two": 1.1102230246251565e-16
+        },
+        {
+          "sd": 0.025,
+          "truth": 0.79997000143748,
+          "second": 0.799969998312493,
+          "two": 0.79997000143748,
+          "err2": 3.124986935887364e-09,
+          "err_two": 0.0
+        },
+        {
+          "sd": 0.05,
+          "truth": 0.799880022998716,
+          "second": 0.7998799729995513,
+          "two": 0.799880022998716,
+          "err2": 4.999916469738963e-08,
+          "err_two": 0.0
+        },
+        {
+          "sd": 0.1,
+          "truth": 0.7995203679176972,
+          "second": 0.7995195679714984,
+          "two": 0.7995203679176973,
+          "err2": 7.999461988372758e-07,
+          "err_two": 1.1102230246251565e-16
+        },
+        {
+          "sd": 0.2,
+          "truth": 0.7980858827002743,
+          "second": 0.7980730862333498,
+          "two": 0.7980858827002743,
+          "err2": 1.2796466924425154e-05,
+          "err_two": 0.0
+        },
+        {
+          "sd": 0.5,
+          "truth": 0.7882286527957774,
+          "second": 0.7877296687249451,
+          "two": 0.7882286527957774,
+          "err2": 0.0004989840708322646,
+          "err_two": 0.0
+        },
+        {
+          "sd": 1.0,
+          "truth": 0.7555832582037065,
+          "second": 0.7476832835916246,
+          "two": 0.7555832582037064,
+          "err2": 0.007899974612081917,
+          "err_two": 1.1102230246251565e-16
+        },
+        {
+          "sd": 2.0,
+          "truth": 0.6592438996753374,
+          "second": 0.5464393591277013,
+          "two": 0.6592438996753374,
+          "err2": 0.11280454054763611,
+          "err_two": 0.0
+        },
+        {
+          "sd": 3.0,
+          "truth": 0.5768905100727512,
+          "second": 0.21186741730711442,
+          "two": 0.576890510072751,
+          "err2": 0.3650230927656367,
+          "err_two": 1.1102230246251565e-16
+        }
+      ]
+    },
+    "skew": {
+      "local_order": 3.1045388087352737,
+      "order_at_05_to_10": 3.470596540528002,
+      "points": [
+        {
+          "sd": 0.00625,
+          "truth": 0.7999981251925488,
+          "second": 0.7999981249934082,
+          "two": 0.7999981250056153,
+          "err2": 1.9914059290471187e-10,
+          "err_two": 1.8693346870435334e-10
+        },
+        {
+          "sd": 0.0125,
+          "truth": 0.7999925016073802,
+          "second": 0.7999924998945311,
+          "two": 0.7999925000898435,
+          "err2": 1.712849084789525e-09,
+          "err_two": 1.5175367629183256e-09
+        },
+        {
+          "sd": 0.025,
+          "truth": 0.7999700139245531,
+          "second": 0.799969998312493,
+          "two": 0.79997000143748,
+          "err2": 1.5612060089154056e-08,
+          "err_two": 1.2487073153266692e-08
+        },
+        {
+          "sd": 0.05,
+          "truth": 0.7998801282414437,
+          "second": 0.7998799729995513,
+          "two": 0.799880022998716,
+          "err2": 1.5524189245219588e-07,
+          "err_two": 1.0524272775480625e-07
+        },
+        {
+          "sd": 0.1,
+          "truth": 0.7995212888990589,
+          "second": 0.7995195679714984,
+          "two": 0.7995203679176973,
+          "err2": 1.720927560566743e-06,
+          "err_two": 9.209813616184448e-07
+        },
+        {
+          "sd": 0.2,
+          "truth": 0.7980943070151838,
+          "second": 0.7980730862333498,
+          "two": 0.7980858827002743,
+          "err2": 2.122078183397491e-05,
+          "err_two": 8.424314909549757e-06
+        },
+        {
+          "sd": 0.5,
+          "truth": 0.7883846794400817,
+          "second": 0.7877296687249451,
+          "two": 0.7882286527957774,
+          "err2": 0.000655010715136628,
+          "err_two": 0.00015602664430436342
+        },
+        {
+          "sd": 1.0,
+          "truth": 0.7566059880856683,
+          "second": 0.7476832835916246,
+          "two": 0.7555832582037064,
+          "err2": 0.008922704494043643,
+          "err_two": 0.001022729881961837
+        },
+        {
+          "sd": 2.0,
+          "truth": 0.6571600110533556,
+          "second": 0.5464393591277013,
+          "two": 0.6592438996753374,
+          "err2": 0.11072065192565439,
+          "err_two": 0.002083888621981722
+        },
+        {
+          "sd": 3.0,
+          "truth": 0.5482020071188811,
+          "second": 0.21186741730711442,
+          "two": 0.576890510072751,
+          "err2": 0.33633458981176667,
+          "err_two": 0.028688502953869932
+        }
+      ]
+    }
+  },
+  "mc": [
+    {
+      "case": "independent",
+      "sigma": 0.15,
+      "method": "base",
+      "excess_forward_KL": 1.1631853656277297e-06,
+      "tv": 0.0006510144003135307,
+      "exact_mc_mass": 0.8004132362410211,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 5.30380187239919e-06,
+      "value_regret": 3.042688217790686e-07
+    },
+    {
+      "case": "independent",
+      "sigma": 0.15,
+      "method": "jensen_plus",
+      "excess_forward_KL": 4.364208347852887e-06,
+      "tv": 0.0013111731947684016,
+      "exact_mc_mass": 0.8004132362410211,
+      "estimated_mass": 0.8010441495360818,
+      "max_prob_sem": 5.30380187239919e-06,
+      "value_regret": 1.9674200722586627e-06
+    },
+    {
+      "case": "independent",
+      "sigma": 0.15,
+      "method": "jensen_minus",
+      "excess_forward_KL": 1.782091491509864e-05,
+      "tv": 0.002545135672518732,
+      "exact_mc_mass": 0.8004132362410211,
+      "estimated_mass": 0.7989543631689273,
+      "max_prob_sem": 5.30380187239919e-06,
+      "value_regret": 6.226581167667907e-06
+    },
+    {
+      "case": "independent",
+      "sigma": 0.15,
+      "method": "indep",
+      "excess_forward_KL": 2.1764566329071397e-10,
+      "tv": 9.679204436834066e-06,
+      "exact_mc_mass": 0.8004132362410211,
+      "estimated_mass": 0.8004166440776128,
+      "max_prob_sem": 5.30380187239919e-06,
+      "value_regret": 1.8302898423287135e-10
+    },
+    {
+      "case": "independent",
+      "sigma": 0.15,
+      "method": "full_cov",
+      "excess_forward_KL": 2.1764566329071397e-10,
+      "tv": 9.679204436834066e-06,
+      "exact_mc_mass": 0.8004132362410211,
+      "estimated_mass": 0.8004166440776128,
+      "max_prob_sem": 5.30380187239919e-06,
+      "value_regret": 1.8302898423287135e-10
+    },
+    {
+      "case": "independent",
+      "sigma": 0.15,
+      "method": "wrong_sign",
+      "excess_forward_KL": 4.708220442806068e-06,
+      "tv": 0.0013077558066546813,
+      "exact_mc_mass": 0.8004132362410211,
+      "estimated_mass": 0.7995829635564695,
+      "max_prob_sem": 5.30380187239919e-06,
+      "value_regret": 1.2446292266419883e-06
+    },
+    {
+      "case": "independent",
+      "sigma": 0.15,
+      "method": "odds2_indep",
+      "excess_forward_KL": 1.0749837054482858e-10,
+      "tv": 6.716418771840482e-06,
+      "exact_mc_mass": 0.8004132362410211,
+      "estimated_mass": 0.8004154678932509,
+      "max_prob_sem": 5.30380187239919e-06,
+      "value_regret": 1.0103410537164713e-10
+    },
+    {
+      "case": "independent",
+      "sigma": 0.5,
+      "method": "base",
+      "excess_forward_KL": 0.00011856058110467716,
+      "tv": 0.006621551971353418,
+      "exact_mc_mass": 0.8042570617147395,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 5.085359543354304e-05,
+      "value_regret": 2.8716455935963528e-05
+    },
+    {
+      "case": "independent",
+      "sigma": 0.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.0005985025538246883,
+      "tv": 0.015561025763100145,
+      "exact_mc_mass": 0.8042570617147395,
+      "estimated_mass": 0.8115119189175761,
+      "max_prob_sem": 5.085359543354304e-05,
+      "value_regret": 0.00028675633304250925
+    },
+    {
+      "case": "independent",
+      "sigma": 0.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.0020895898498993334,
+      "tv": 0.027261921679568313,
+      "exact_mc_mass": 0.8042570617147395,
+      "estimated_mass": 0.7883044860539813,
+      "max_prob_sem": 5.085359543354304e-05,
+      "value_regret": 0.0006945377184191064
+    },
+    {
+      "case": "independent",
+      "sigma": 0.5,
+      "method": "indep",
+      "excess_forward_KL": 1.698713155747709e-06,
+      "tv": 0.0008433467963286714,
+      "exact_mc_mass": 0.8042570617147395,
+      "estimated_mass": 0.8046070893717046,
+      "max_prob_sem": 5.085359543354304e-05,
+      "value_regret": 9.652227665298423e-07
+    },
+    {
+      "case": "independent",
+      "sigma": 0.5,
+      "method": "full_cov",
+      "excess_forward_KL": 1.698713155747709e-06,
+      "tv": 0.0008433467963286714,
+      "exact_mc_mass": 0.8042570617147395,
+      "estimated_mass": 0.8046070893717046,
+      "max_prob_sem": 5.085359543354304e-05,
+      "value_regret": 9.652227665298423e-07
+    },
+    {
+      "case": "independent",
+      "sigma": 0.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.0005294946183332407,
+      "tv": 0.013927448910467523,
+      "exact_mc_mass": 0.8042570617147395,
+      "estimated_mass": 0.7953444743003011,
+      "max_prob_sem": 5.085359543354304e-05,
+      "value_regret": 0.00013370386532528212
+    },
+    {
+      "case": "independent",
+      "sigma": 0.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 5.720643818350892e-07,
+      "tv": 0.00048781086455015193,
+      "exact_mc_mass": 0.8042570617147395,
+      "estimated_mass": 0.8044671028928689,
+      "max_prob_sem": 5.085359543354304e-05,
+      "value_regret": 3.181338260075552e-07
+    },
+    {
+      "case": "independent",
+      "sigma": 1.25,
+      "method": "base",
+      "excess_forward_KL": 0.002139282108912288,
+      "tv": 0.028606734769841734,
+      "exact_mc_mass": 0.8193735332896228,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 0.00018965274439215328,
+      "value_regret": 0.00037746191692092574
+    },
+    {
+      "case": "independent",
+      "sigma": 1.25,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.03159688199858331,
+      "tv": 0.11820761131747579,
+      "exact_mc_mass": 0.8193735332896228,
+      "estimated_mass": 0.8675157687538879,
+      "max_prob_sem": 0.00018965274439215328,
+      "value_regret": 0.018900230562179012
+    },
+    {
+      "case": "independent",
+      "sigma": 1.25,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.06735275842768146,
+      "tv": 0.15087536748342228,
+      "exact_mc_mass": 0.8193735332896228,
+      "estimated_mass": 0.7253493221030298,
+      "max_prob_sem": 0.00018965274439215328,
+      "value_regret": 0.01630658375369321
+    },
+    {
+      "case": "independent",
+      "sigma": 1.25,
+      "method": "indep",
+      "excess_forward_KL": 0.000945042495811938,
+      "tv": 0.019914548275856737,
+      "exact_mc_mass": 0.8193735332896228,
+      "estimated_mass": 0.8279426152775653,
+      "max_prob_sem": 0.00018965274439215328,
+      "value_regret": 0.0004994089595537896
+    },
+    {
+      "case": "independent",
+      "sigma": 1.25,
+      "method": "full_cov",
+      "excess_forward_KL": 0.000945042495811938,
+      "tv": 0.019914548275856737,
+      "exact_mc_mass": 0.8193735332896228,
+      "estimated_mass": 0.8279426152775653,
+      "max_prob_sem": 0.00018965274439215328,
+      "value_regret": 0.0004994089595537896
+    },
+    {
+      "case": "independent",
+      "sigma": 1.25,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.014805432539256697,
+      "tv": 0.0744714197275268,
+      "exact_mc_mass": 0.8193735332896228,
+      "estimated_mass": 0.770171180448855,
+      "max_prob_sem": 0.00018965274439215328,
+      "value_regret": 0.0031223837660868665
+    },
+    {
+      "case": "independent",
+      "sigma": 1.25,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.00016730231728455348,
+      "tv": 0.00800367127933314,
+      "exact_mc_mass": 0.8193735332896228,
+      "estimated_mass": 0.8234677383370708,
+      "max_prob_sem": 0.00018965274439215328,
+      "value_regret": 6.586363725043615e-05
+    },
+    {
+      "case": "independent",
+      "sigma": 2.5,
+      "method": "base",
+      "excess_forward_KL": 0.008734179060650491,
+      "tv": 0.057389052490747404,
+      "exact_mc_mass": 0.8425101147970802,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 0.0003957161967932853,
+      "value_regret": 0.0009019655126637649
+    },
+    {
+      "case": "independent",
+      "sigma": 2.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.5844443681620032,
+      "tv": 0.4602487163776943,
+      "exact_mc_mass": 0.8425101147970802,
+      "estimated_mass": 0.9773344486614138,
+      "max_prob_sem": 0.0003957161967932853,
+      "value_regret": 0.3717251140682979
+    },
+    {
+      "case": "independent",
+      "sigma": 2.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.7427527720387588,
+      "tv": 0.4421875005541708,
+      "exact_mc_mass": 0.8425101147970802,
+      "estimated_mass": 0.5236943636405699,
+      "max_prob_sem": 0.0003957161967932853,
+      "value_regret": 0.039321551803178305
+    },
+    {
+      "case": "independent",
+      "sigma": 2.5,
+      "method": "indep",
+      "excess_forward_KL": 0.045389651111312546,
+      "tv": 0.13927647919779274,
+      "exact_mc_mass": 0.8425101147970802,
+      "estimated_mass": 0.897650737617235,
+      "max_prob_sem": 0.0003957161967932853,
+      "value_regret": 0.025892211887687453
+    },
+    {
+      "case": "independent",
+      "sigma": 2.5,
+      "method": "full_cov",
+      "excess_forward_KL": 0.045389651111312546,
+      "tv": 0.13927647919779274,
+      "exact_mc_mass": 0.8425101147970802,
+      "estimated_mass": 0.897650737617235,
+      "max_prob_sem": 0.0003957161967932853,
+      "value_regret": 0.025892211887687453
+    },
+    {
+      "case": "independent",
+      "sigma": 2.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.15200348750146148,
+      "tv": 0.23770363785498563,
+      "exact_mc_mass": 0.8425101147970802,
+      "estimated_mass": 0.6735362725858767,
+      "max_prob_sem": 0.0003957161967932853,
+      "value_regret": 0.01991695461975157
+    },
+    {
+      "case": "independent",
+      "sigma": 2.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.001690318467936303,
+      "tv": 0.025697873071367023,
+      "exact_mc_mass": 0.8425101147970802,
+      "estimated_mass": 0.8590088095814551,
+      "max_prob_sem": 0.0003957161967932853,
+      "value_regret": 8.427584719656927e-05
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.15,
+      "method": "base",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024622125336312e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.15,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024622125336312e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.15,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024622125336312e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.15,
+      "method": "indep",
+      "excess_forward_KL": 1.53833146046339e-06,
+      "tv": 0.000742667131725383,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.7994044813487352,
+      "max_prob_sem": 1.3024622125336312e-15,
+      "value_regret": 1.0076199697867266e-07
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.15,
+      "method": "full_cov",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024622125336312e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.15,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024622125336312e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.15,
+      "method": "odds2_indep",
+      "excess_forward_KL": 1.5268832704281644e-06,
+      "tv": 0.0007398972820857955,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.7994067025384386,
+      "max_prob_sem": 1.3024622125336312e-15,
+      "value_regret": 1.0001206645819007e-07
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.5,
+      "method": "base",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302462254588088e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302462254588088e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302462254588088e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.5,
+      "method": "indep",
+      "excess_forward_KL": 0.00019079925046556036,
+      "tv": 0.008290330077216579,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.793313697023025,
+      "max_prob_sem": 1.302462254588088e-15,
+      "value_regret": 1.2055454411158584e-05
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.5,
+      "method": "full_cov",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302462254588088e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302462254588088e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 0.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.0001761657665379831,
+      "tv": 0.007964569116466307,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.7935766288760207,
+      "max_prob_sem": 1.302462254588088e-15,
+      "value_regret": 1.113047701571919e-05
+    },
+    {
+      "case": "all_shared",
+      "sigma": 1.25,
+      "method": "base",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024621109610386e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 1.25,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024621109610386e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 1.25,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024621109610386e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 1.25,
+      "method": "indep",
+      "excess_forward_KL": 0.007647258470518732,
+      "tv": 0.05307343244430569,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.7557379895857288,
+      "max_prob_sem": 1.3024621109610386e-15,
+      "value_regret": 0.0003854877396570676
+    },
+    {
+      "case": "all_shared",
+      "sigma": 1.25,
+      "method": "full_cov",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024621109610386e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 1.25,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.3024621109610386e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 1.25,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.0050524738190496025,
+      "tv": 0.04294356114678022,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.7642361332814758,
+      "max_prob_sem": 1.3024621109610386e-15,
+      "value_regret": 0.0002562771908306651
+    },
+    {
+      "case": "all_shared",
+      "sigma": 2.5,
+      "method": "base",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302464614860961e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 2.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302464614860961e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 2.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.0,
+      "tv": 4.892614091644987e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302464614860961e-15,
+      "value_regret": 4.033772622143598e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 2.5,
+      "method": "indep",
+      "excess_forward_KL": 0.1317718157216281,
+      "tv": 0.2209114564151008,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.5927952203466629,
+      "max_prob_sem": 1.302464614860961e-15,
+      "value_regret": 0.002229090910851418
+    },
+    {
+      "case": "all_shared",
+      "sigma": 2.5,
+      "method": "full_cov",
+      "excess_forward_KL": 0.0,
+      "tv": 4.892614091644987e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302464614860961e-15,
+      "value_regret": 4.033772622143598e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 2.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.0,
+      "tv": 4.891712035437479e-13,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 1.302464614860961e-15,
+      "value_regret": 4.0318175193101923e-25
+    },
+    {
+      "case": "all_shared",
+      "sigma": 2.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.04185313841279782,
+      "tv": 0.12311912732436714,
+      "exact_mc_mass": 0.7999999999997779,
+      "estimated_mass": 0.687529855572251,
+      "max_prob_sem": 1.302464614860961e-15,
+      "value_regret": 0.0009641215089701487
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.15,
+      "method": "base",
+      "excess_forward_KL": 3.678365447935762e-06,
+      "tv": 0.0010856665285369424,
+      "exact_mc_mass": 0.7989143334714625,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 3.878235294777821e-06,
+      "value_regret": 5.386898511932956e-09
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.15,
+      "method": "jensen_plus",
+      "excess_forward_KL": 2.5994337047712543e-05,
+      "tv": 0.002879593106058363,
+      "exact_mc_mass": 0.7989143334714625,
+      "estimated_mass": 0.8017939265775216,
+      "max_prob_sem": 3.878235294777821e-06,
+      "value_regret": 3.7897289273331505e-08
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.15,
+      "method": "jensen_minus",
+      "excess_forward_KL": 1.6124023904254075e-06,
+      "tv": 0.0007204099310918269,
+      "exact_mc_mass": 0.7989143334714625,
+      "estimated_mass": 0.7981939235403712,
+      "max_prob_sem": 3.878235294777821e-06,
+      "value_regret": 2.3719486270939033e-09
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.15,
+      "method": "indep",
+      "excess_forward_KL": 1.1645428582465539e-05,
+      "tv": 0.0018972060809917882,
+      "exact_mc_mass": 0.7989143334714625,
+      "estimated_mass": 0.8008115395524549,
+      "max_prob_sem": 3.878235294777821e-06,
+      "value_regret": 4.91208834947443e-08
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.15,
+      "method": "full_cov",
+      "excess_forward_KL": 3.7673694512139994e-11,
+      "tv": 3.4792081399781516e-06,
+      "exact_mc_mass": 0.7989143334714625,
+      "estimated_mass": 0.798917812679603,
+      "max_prob_sem": 3.878235294777821e-06,
+      "value_regret": 5.532312639801658e-14
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.15,
+      "method": "wrong_sign",
+      "excess_forward_KL": 1.4646694329526378e-05,
+      "tv": 0.0021634798642127806,
+      "exact_mc_mass": 0.7989143334714625,
+      "estimated_mass": 0.8010778133356758,
+      "max_prob_sem": 3.878235294777821e-06,
+      "value_regret": 2.1392010912790276e-08
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.15,
+      "method": "odds2_indep",
+      "excess_forward_KL": 1.160654785827594e-05,
+      "tv": 0.0018941787254122336,
+      "exact_mc_mass": 0.7989143334714625,
+      "estimated_mass": 0.8008085121968753,
+      "max_prob_sem": 3.878235294777821e-06,
+      "value_regret": 4.867122277139447e-08
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.15,
+      "method": "odds2_group",
+      "excess_forward_KL": 1.7640874292284268e-10,
+      "tv": 7.528588651564694e-06,
+      "exact_mc_mass": 0.7989143334714625,
+      "estimated_mass": 0.7989218620601146,
+      "max_prob_sem": 3.878235294777821e-06,
+      "value_regret": 2.5904369867686306e-13
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.5,
+      "method": "base",
+      "excess_forward_KL": 0.0004037644362698562,
+      "tv": 0.011446531663867367,
+      "exact_mc_mass": 0.7885534683361308,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 3.887801689864673e-05,
+      "value_regret": 5.988164529085722e-07
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.0030534178373725664,
+      "tv": 0.030699483546450773,
+      "exact_mc_mass": 0.7885534683361308,
+      "estimated_mass": 0.8192529518825834,
+      "max_prob_sem": 3.887801689864673e-05,
+      "value_regret": 4.307328903604362e-06
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.00025424001074889676,
+      "tv": 0.009304623972362286,
+      "exact_mc_mass": 0.7885534683361308,
+      "estimated_mass": 0.7792488443637704,
+      "max_prob_sem": 3.887801689864673e-05,
+      "value_regret": 3.9567949961820863e-07
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.5,
+      "method": "indep",
+      "excess_forward_KL": 0.0013504939345053589,
+      "tv": 0.02033319252643568,
+      "exact_mc_mass": 0.7885534683361308,
+      "estimated_mass": 0.8088866608625682,
+      "max_prob_sem": 3.887801689864673e-05,
+      "value_regret": 6.325956503038088e-06
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.5,
+      "method": "full_cov",
+      "excess_forward_KL": 2.031223794022967e-06,
+      "tv": 0.000823799611187552,
+      "exact_mc_mass": 0.7885534683361308,
+      "estimated_mass": 0.7877296687249451,
+      "max_prob_sem": 3.887801689864673e-05,
+      "value_regret": 3.1016233799652738e-09
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.0017055144661853715,
+      "tv": 0.02317709578465233,
+      "exact_mc_mass": 0.7885534683361308,
+      "estimated_mass": 0.8117305641207849,
+      "max_prob_sem": 3.887801689864673e-05,
+      "value_regret": 2.4550702724347885e-06
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.0013012388005660203,
+      "tv": 0.01998345564331009,
+      "exact_mc_mass": 0.7885534683361308,
+      "estimated_mass": 0.8085369239794427,
+      "max_prob_sem": 3.887801689864673e-05,
+      "value_regret": 5.7270869264884695e-06
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 0.5,
+      "method": "odds2_group",
+      "excess_forward_KL": 3.1614525876908547e-07,
+      "tv": 0.000324815540355336,
+      "exact_mc_mass": 0.7885534683361308,
+      "estimated_mass": 0.7882286527957771,
+      "max_prob_sem": 3.887801689864673e-05,
+      "value_regret": 4.821914384475441e-10
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 1.25,
+      "method": "base",
+      "excess_forward_KL": 0.008901533893368896,
+      "tv": 0.05504693890528961,
+      "exact_mc_mass": 0.7449530610947054,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 0.00015171235827649707,
+      "value_regret": 1.3848803183344933e-05
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 1.25,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.09338189715043972,
+      "tv": 0.15234382629058568,
+      "exact_mc_mass": 0.7449530610947054,
+      "estimated_mass": 0.8972968873852961,
+      "max_prob_sem": 0.00015171235827649707,
+      "value_regret": 0.00010607074393902577
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 1.25,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.022205983839002953,
+      "tv": 0.09814353430761849,
+      "exact_mc_mass": 0.7449530610947054,
+      "estimated_mass": 0.6468095267870919,
+      "max_prob_sem": 0.00015171235827649707,
+      "value_regret": 4.402195074944793e-05
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 1.25,
+      "method": "indep",
+      "excess_forward_KL": 0.039594787149239356,
+      "tv": 0.10591169657930048,
+      "exact_mc_mass": 0.7449530610947054,
+      "estimated_mass": 0.8508647576740109,
+      "max_prob_sem": 0.00015171235827649707,
+      "value_regret": 0.00029585372706812966
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 1.25,
+      "method": "full_cov",
+      "excess_forward_KL": 0.002318947141245876,
+      "tv": 0.030411572849078757,
+      "exact_mc_mass": 0.7449530610947054,
+      "estimated_mass": 0.7145414882456317,
+      "max_prob_sem": 0.00015171235827649707,
+      "value_regret": 4.22691641752114e-06
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 1.25,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.05066274625954771,
+      "tv": 0.11976522054030206,
+      "exact_mc_mass": 0.7449530610947054,
+      "estimated_mass": 0.8647182816350124,
+      "max_prob_sem": 0.00015171235827649707,
+      "value_regret": 6.555522820223076e-05
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 1.25,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.031504679745357825,
+      "tv": 0.0963018043189847,
+      "exact_mc_mass": 0.7449530610947054,
+      "estimated_mass": 0.8412548654136951,
+      "max_prob_sem": 0.00015171235827649707,
+      "value_regret": 0.00017202024929371766
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 1.25,
+      "method": "odds2_group",
+      "excess_forward_KL": 0.00033334398409794316,
+      "tv": 0.011361985570646514,
+      "exact_mc_mass": 0.7449530610947054,
+      "estimated_mass": 0.7335910755240639,
+      "max_prob_sem": 0.00015171235827649707,
+      "value_regret": 5.900031947020207e-07
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 2.5,
+      "method": "base",
+      "excess_forward_KL": 0.043089850066100076,
+      "tv": 0.12497201431281837,
+      "exact_mc_mass": 0.675027985687181,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 0.0002509850602303972,
+      "value_regret": 7.137916055798131e-05
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 2.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.8464081883475634,
+      "tv": 0.31410712340463115,
+      "exact_mc_mass": 0.675027985687181,
+      "estimated_mass": 0.9891351090918128,
+      "max_prob_sem": 0.0002509850602303972,
+      "value_regret": 0.00045092204460561063
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 2.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.7050187078849893,
+      "tv": 0.5255505686038984,
+      "exact_mc_mass": 0.675027985687181,
+      "estimated_mass": 0.14947741708328324,
+      "max_prob_sem": 0.0002509850602303972,
+      "value_regret": 0.0012623358522931797
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 2.5,
+      "method": "indep",
+      "excess_forward_KL": 0.37404779371572305,
+      "tv": 0.2695522035768897,
+      "exact_mc_mass": 0.675027985687181,
+      "estimated_mass": 0.9445801892640713,
+      "max_prob_sem": 0.0002509850602303972,
+      "value_regret": 0.005494805895297243
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 2.5,
+      "method": "full_cov",
+      "excess_forward_KL": 0.1776854782231018,
+      "tv": 0.29482945226020535,
+      "exact_mc_mass": 0.675027985687181,
+      "estimated_mass": 0.38019853342697635,
+      "max_prob_sem": 0.0002509850602303972,
+      "value_regret": 0.00039727169893147616
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 2.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.4668908978568224,
+      "tv": 0.28804885988245593,
+      "exact_mc_mass": 0.675027985687181,
+      "estimated_mass": 0.9630768455696375,
+      "max_prob_sem": 0.0002509850602303972,
+      "value_regret": 0.0003792086345512311
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 2.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.1689085019248037,
+      "tv": 0.21335233330892045,
+      "exact_mc_mass": 0.675027985687181,
+      "estimated_mass": 0.8883803189961021,
+      "max_prob_sem": 0.0002509850602303972,
+      "value_regret": 0.001197242532038428
+    },
+    {
+      "case": "vision_shared",
+      "sigma": 2.5,
+      "method": "odds2_group",
+      "excess_forward_KL": 0.008157889821348449,
+      "tv": 0.061491939469000174,
+      "exact_mc_mass": 0.675027985687181,
+      "estimated_mass": 0.6135360462181815,
+      "max_prob_sem": 0.0002509850602303972,
+      "value_regret": 1.7281533535157836e-05
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.15,
+      "method": "base",
+      "excess_forward_KL": 1.4818224703729683e-05,
+      "tv": 0.0026446092959519843,
+      "exact_mc_mass": 0.8012900533151023,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 8.377051818021604e-06,
+      "value_regret": 3.8276388637442767e-07
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.15,
+      "method": "jensen_plus",
+      "excess_forward_KL": 3.6369902554528907e-07,
+      "tv": 0.0003621042236953559,
+      "exact_mc_mass": 0.8012900533151023,
+      "estimated_mass": 0.8013261432932776,
+      "max_prob_sem": 8.377051818021604e-06,
+      "value_regret": 4.2097929745431633e-07
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.15,
+      "method": "jensen_minus",
+      "excess_forward_KL": 5.988807337696696e-05,
+      "tv": 0.005368713720954037,
+      "exact_mc_mass": 0.8012900533151023,
+      "estimated_mass": 0.7986711685731698,
+      "max_prob_sem": 8.377051818021604e-06,
+      "value_regret": 3.5045132939709897e-07
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.15,
+      "method": "indep",
+      "excess_forward_KL": 4.9962779584796966e-06,
+      "tv": 0.0015407942183223028,
+      "exact_mc_mass": 0.8012900533151023,
+      "estimated_mass": 0.8005384463793315,
+      "max_prob_sem": 8.377051818021604e-06,
+      "value_regret": 8.934416046402828e-08
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.15,
+      "method": "full_cov",
+      "excess_forward_KL": 5.6893105506359805e-09,
+      "tv": 5.1120788458640376e-05,
+      "exact_mc_mass": 0.8012900533151023,
+      "estimated_mass": 0.8013149902850784,
+      "max_prob_sem": 8.377051818021604e-06,
+      "value_regret": 3.1116621202468165e-10
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.15,
+      "method": "wrong_sign",
+      "excess_forward_KL": 6.047073316222166e-05,
+      "tv": 0.00534545310322055,
+      "exact_mc_mass": 0.8012900533151023,
+      "estimated_mass": 0.7986825152159666,
+      "max_prob_sem": 8.377051818021604e-06,
+      "value_regret": 1.5594109779457864e-06
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.15,
+      "method": "odds2_indep",
+      "excess_forward_KL": 5.023252398723011e-06,
+      "tv": 0.0015449168271640529,
+      "exact_mc_mass": 0.8012900533151023,
+      "estimated_mass": 0.8005364353506282,
+      "max_prob_sem": 8.377051818021604e-06,
+      "value_regret": 9.006042014116361e-08
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.5,
+      "method": "base",
+      "excess_forward_KL": 0.001436107137653849,
+      "tv": 0.02597991969878692,
+      "exact_mc_mass": 0.8126731315603848,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 7.331902532959001e-05,
+      "value_regret": 3.522800699570739e-05
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 6.319834043584823e-05,
+      "tv": 0.005197968780470852,
+      "exact_mc_mass": 0.8126731315603848,
+      "estimated_mass": 0.8145671567719248,
+      "max_prob_sem": 7.331902532959001e-05,
+      "value_regret": 3.9290517797952686e-05
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.0065864838429481026,
+      "tv": 0.05652125268646962,
+      "exact_mc_mass": 0.8126731315603848,
+      "estimated_mass": 0.7851017887864962,
+      "max_prob_sem": 7.331902532959001e-05,
+      "value_regret": 3.181728610599428e-05
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.5,
+      "method": "indep",
+      "excess_forward_KL": 0.0004016009739152863,
+      "tv": 0.013764381233670464,
+      "exact_mc_mass": 0.8126731315603848,
+      "estimated_mass": 0.8059587992512763,
+      "max_prob_sem": 7.331902532959001e-05,
+      "value_regret": 5.342153768922768e-06
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.5,
+      "method": "full_cov",
+      "excess_forward_KL": 3.000877556741735e-05,
+      "tv": 0.0036514023690126796,
+      "exact_mc_mass": 0.8126731315603848,
+      "estimated_mass": 0.8144543034477071,
+      "max_prob_sem": 7.331902532959001e-05,
+      "value_regret": 2.194798801376975e-06
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.0066474326868457955,
+      "tv": 0.05624108342373544,
+      "exact_mc_mass": 0.8126731315603848,
+      "estimated_mass": 0.7852384567195373,
+      "max_prob_sem": 7.331902532959001e-05,
+      "value_regret": 0.00015833991870947063
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 0.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.0004306730225672726,
+      "tv": 0.014251327837471323,
+      "exact_mc_mass": 0.8126731315603848,
+      "estimated_mass": 0.805721264322593,
+      "max_prob_sem": 7.331902532959001e-05,
+      "value_regret": 6.041265941014733e-06
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 1.25,
+      "method": "base",
+      "excess_forward_KL": 0.0236275601207858,
+      "tv": 0.10418112788573602,
+      "exact_mc_mass": 0.8508200623832882,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 0.0002185610276087351,
+      "value_regret": 0.000508373139146902
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 1.25,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.01114913705875483,
+      "tv": 0.06445477336456021,
+      "exact_mc_mass": 0.8508200623832882,
+      "estimated_mass": 0.8822614152440471,
+      "max_prob_sem": 0.0002185610276087351,
+      "value_regret": 0.0005987549739494436
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 1.25,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.18047301570358162,
+      "tv": 0.29701442960181584,
+      "exact_mc_mass": 0.8508200623832882,
+      "estimated_mass": 0.705934974772644,
+      "max_prob_sem": 0.0002185610276087351,
+      "value_regret": 0.0004331376017426739
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 1.25,
+      "method": "indep",
+      "excess_forward_KL": 0.0020656296381841846,
+      "tv": 0.030057216347163903,
+      "exact_mc_mass": 0.8508200623832882,
+      "estimated_mass": 0.8361580056285719,
+      "max_prob_sem": 0.0002185610276087351,
+      "value_regret": 7.2293015832251455e-06
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 1.25,
+      "method": "full_cov",
+      "excess_forward_KL": 0.011190165745840037,
+      "tv": 0.06379853317913936,
+      "exact_mc_mass": 0.8508200623832882,
+      "estimated_mass": 0.8819412980804271,
+      "max_prob_sem": 0.0002185610276087351,
+      "value_regret": 0.0012255088906324859
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 1.25,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.18155431846599845,
+      "tv": 0.2947054763093064,
+      "exact_mc_mass": 0.8508200623832882,
+      "estimated_mass": 0.7070612934519169,
+      "max_prob_sem": 0.0002185610276087351,
+      "value_regret": 0.0026420261296212577
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 1.25,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.004546195675716973,
+      "tv": 0.045002657125244976,
+      "exact_mc_mass": 0.8508200623832882,
+      "estimated_mass": 0.8288675467124347,
+      "max_prob_sem": 0.0002185610276087351,
+      "value_regret": 8.681612913357006e-06
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 2.5,
+      "method": "base",
+      "excess_forward_KL": 0.09433904164833559,
+      "tv": 0.20309260854911618,
+      "exact_mc_mass": 0.8990695651459116,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 0.00030372393904044457,
+      "value_regret": 0.00177238618684454
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 2.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.2433675038063648,
+      "tv": 0.17727955631029663,
+      "exact_mc_mass": 0.8990695651459116,
+      "estimated_mass": 0.9855473974923964,
+      "max_prob_sem": 0.00030372393904044457,
+      "value_regret": 0.0021612458501003053
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 2.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 1.7424633068154014,
+      "tv": 0.733626135626265,
+      "exact_mc_mass": 0.8990695651459116,
+      "estimated_mass": 0.541203157523342,
+      "max_prob_sem": 0.00030372393904044457,
+      "value_regret": 0.0014249417443056255
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 2.5,
+      "method": "indep",
+      "excess_forward_KL": 0.010978774993707375,
+      "tv": 0.06390706422550164,
+      "exact_mc_mass": 0.8990695651459116,
+      "estimated_mass": 0.9210239045691481,
+      "max_prob_sem": 0.00030372393904044457,
+      "value_regret": 0.007506571416539871
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 2.5,
+      "method": "full_cov",
+      "excess_forward_KL": 0.27202102870462846,
+      "tv": 0.20913731888975598,
+      "exact_mc_mass": 0.8990695651459116,
+      "estimated_mass": 0.9858536596919059,
+      "max_prob_sem": 0.00030372393904044457,
+      "value_regret": 0.0650149078288482
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 2.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 1.739746063816816,
+      "tv": 0.7293866386349264,
+      "exact_mc_mass": 0.8990695651459116,
+      "estimated_mass": 0.5432712048361901,
+      "max_prob_sem": 0.00030372393904044457,
+      "value_regret": 0.0031259688645165528
+    },
+    {
+      "case": "anticorrelated",
+      "sigma": 2.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.012539272829560416,
+      "tv": 0.0680864119665204,
+      "exact_mc_mass": 0.8990695651459116,
+      "estimated_mass": 0.8658566812598029,
+      "max_prob_sem": 0.00030372393904044457,
+      "value_regret": 0.00019302468573274565
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.15,
+      "method": "base",
+      "excess_forward_KL": 5.017758968991126e-06,
+      "tv": 0.0014607771216624751,
+      "exact_mc_mass": 0.8008250783889079,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 8.877722102091331e-06,
+      "value_regret": 3.2129581913451753e-06
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.15,
+      "method": "jensen_plus",
+      "excess_forward_KL": 6.485702757688769e-06,
+      "tv": 0.0016187543752637784,
+      "exact_mc_mass": 0.8008250783889079,
+      "estimated_mass": 0.801629854675945,
+      "max_prob_sem": 8.877722102091331e-06,
+      "value_regret": 3.5041023371905226e-06
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.15,
+      "method": "jensen_minus",
+      "excess_forward_KL": 2.2650963300210685e-05,
+      "tv": 0.002464472744495752,
+      "exact_mc_mass": 0.8008250783889079,
+      "estimated_mass": 0.798360605644413,
+      "max_prob_sem": 8.877722102091331e-06,
+      "value_regret": 2.9384345062723763e-06
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.15,
+      "method": "indep",
+      "excess_forward_KL": 2.025905476932713e-06,
+      "tv": 0.0008935746646968751,
+      "exact_mc_mass": 0.8008250783889079,
+      "estimated_mass": 0.8007158393686343,
+      "max_prob_sem": 8.877722102091331e-06,
+      "value_regret": 2.2531949095862496e-06
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.15,
+      "method": "full_cov",
+      "excess_forward_KL": 6.511148982646369e-10,
+      "tv": 1.587376923559841e-05,
+      "exact_mc_mass": 0.8008250783889079,
+      "estimated_mass": 0.8008313629285799,
+      "max_prob_sem": 8.877722102091331e-06,
+      "value_regret": 4.882559120725226e-10
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.15,
+      "method": "wrong_sign",
+      "excess_forward_KL": 2.0264467271183424e-05,
+      "tv": 0.0029326727902586475,
+      "exact_mc_mass": 0.8008250783889079,
+      "estimated_mass": 0.799167221274244,
+      "max_prob_sem": 8.877722102091331e-06,
+      "value_regret": 1.297871322349265e-05
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.15,
+      "method": "odds2_indep",
+      "excess_forward_KL": 2.029793449494452e-06,
+      "tv": 0.0008950874231422462,
+      "exact_mc_mass": 0.8008250783889079,
+      "estimated_mass": 0.8007134001399384,
+      "max_prob_sem": 8.877722102091331e-06,
+      "value_regret": 2.2565744056797125e-06
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.5,
+      "method": "base",
+      "excess_forward_KL": 0.00048776316507602967,
+      "tv": 0.014476431074967162,
+      "exact_mc_mass": 0.8083317068212225,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 7.986811645945974e-05,
+      "value_regret": 0.0002982245494615239
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.0007514564522430999,
+      "tv": 0.01689067407132943,
+      "exact_mc_mass": 0.8083317068212225,
+      "estimated_mass": 0.8175735773397377,
+      "max_prob_sem": 7.986811645945974e-05,
+      "value_regret": 0.0003283087574443692
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.00258204799197375,
+      "tv": 0.02708177277860325,
+      "exact_mc_mass": 0.8083317068212225,
+      "estimated_mass": 0.7812499340426199,
+      "max_prob_sem": 7.986811645945974e-05,
+      "value_regret": 0.00026794194827480455
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.5,
+      "method": "indep",
+      "excess_forward_KL": 0.00017561584878390599,
+      "tv": 0.00822287539640306,
+      "exact_mc_mass": 0.8083317068212225,
+      "estimated_mass": 0.8078478908673388,
+      "max_prob_sem": 7.986811645945974e-05,
+      "value_regret": 0.00019564097601539152
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.5,
+      "method": "full_cov",
+      "excess_forward_KL": 1.070458892100777e-05,
+      "tv": 0.0019922122423476213,
+      "exact_mc_mass": 0.8083317068212225,
+      "estimated_mass": 0.8091555871005373,
+      "max_prob_sem": 7.986811645945974e-05,
+      "value_regret": 9.830558943561114e-06
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.0022275417493586554,
+      "tv": 0.0307926852679015,
+      "exact_mc_mass": 0.8083317068212225,
+      "estimated_mass": 0.7906696744822254,
+      "max_prob_sem": 7.986811645945974e-05,
+      "value_regret": 0.0013782929752751165
+    },
+    {
+      "case": "mixed",
+      "sigma": 0.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.00017890803246433756,
+      "tv": 0.008400120269725392,
+      "exact_mc_mass": 0.8083317068212225,
+      "estimated_mass": 0.8075644855145502,
+      "max_prob_sem": 7.986811645945974e-05,
+      "value_regret": 0.00019947708255144933
+    },
+    {
+      "case": "mixed",
+      "sigma": 1.25,
+      "method": "base",
+      "excess_forward_KL": 0.00796462958184086,
+      "tv": 0.05887429308975317,
+      "exact_mc_mass": 0.8354319444190818,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 0.0002721581182859247,
+      "value_regret": 0.004184433916539387
+    },
+    {
+      "case": "mixed",
+      "sigma": 1.25,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.025909921438256735,
+      "tv": 0.09314150043361448,
+      "exact_mc_mass": 0.8354319444190818,
+      "estimated_mass": 0.8911638943750599,
+      "max_prob_sem": 0.0002721581182859247,
+      "value_regret": 0.004745047405385918
+    },
+    {
+      "case": "mixed",
+      "sigma": 1.25,
+      "method": "jensen_minus",
+      "excess_forward_KL": 0.08182073560121152,
+      "tv": 0.17072005797886125,
+      "exact_mc_mass": 0.8354319444190818,
+      "estimated_mass": 0.6647118864402195,
+      "max_prob_sem": 0.0002721581182859247,
+      "value_regret": 0.0033651993864715394
+    },
+    {
+      "case": "mixed",
+      "sigma": 1.25,
+      "method": "indep",
+      "excess_forward_KL": 0.0023042623525603508,
+      "tv": 0.03140690417942435,
+      "exact_mc_mass": 0.8354319444190818,
+      "estimated_mass": 0.8452746034082955,
+      "max_prob_sem": 0.0002721581182859247,
+      "value_regret": 0.0018225674317275122
+    },
+    {
+      "case": "mixed",
+      "sigma": 1.25,
+      "method": "full_cov",
+      "excess_forward_KL": 0.00506616404869184,
+      "tv": 0.04400568120719409,
+      "exact_mc_mass": 0.8354319444190818,
+      "estimated_mass": 0.8538572461370262,
+      "max_prob_sem": 0.0002721581182859247,
+      "value_regret": 0.004902925535375297
+    },
+    {
+      "case": "mixed",
+      "sigma": 1.25,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.05990087005189887,
+      "tv": 0.15837143508923734,
+      "exact_mc_mass": 0.8354319444190818,
+      "estimated_mass": 0.7393931244272296,
+      "max_prob_sem": 0.0002721581182859247,
+      "value_regret": 0.03181547834348795
+    },
+    {
+      "case": "mixed",
+      "sigma": 1.25,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.0020694607630091636,
+      "tv": 0.028668711192180046,
+      "exact_mc_mass": 0.8354319444190818,
+      "estimated_mass": 0.8372609846082132,
+      "max_prob_sem": 0.0002721581182859247,
+      "value_regret": 0.0022605127095470345
+    },
+    {
+      "case": "mixed",
+      "sigma": 2.5,
+      "method": "base",
+      "excess_forward_KL": 0.030793020784481897,
+      "tv": 0.114993355138105,
+      "exact_mc_mass": 0.8714224344887864,
+      "estimated_mass": 0.8,
+      "max_prob_sem": 0.0005088075408036693,
+      "value_regret": 0.013390215172779892
+    },
+    {
+      "case": "mixed",
+      "sigma": 2.5,
+      "method": "jensen_plus",
+      "excess_forward_KL": 0.30575817158633,
+      "tv": 0.26169448459144734,
+      "exact_mc_mass": 0.8714224344887864,
+      "estimated_mass": 0.9868674167517407,
+      "max_prob_sem": 0.0005088075408036693,
+      "value_regret": 0.015039901890244574
+    },
+    {
+      "case": "mixed",
+      "sigma": 2.5,
+      "method": "jensen_minus",
+      "excess_forward_KL": 1.1065342683315305,
+      "tv": 0.6604741953544433,
+      "exact_mc_mass": 0.8714224344887864,
+      "estimated_mass": 0.2109482391343392,
+      "max_prob_sem": 0.0005088075408036693,
+      "value_regret": 0.007301945561650913
+    },
+    {
+      "case": "mixed",
+      "sigma": 2.5,
+      "method": "indep",
+      "excess_forward_KL": 0.029835131783313342,
+      "tv": 0.08634983638135756,
+      "exact_mc_mass": 0.8714224344887864,
+      "estimated_mass": 0.933434296290823,
+      "max_prob_sem": 0.0005088075408036693,
+      "value_regret": 0.00015351088748968725
+    },
+    {
+      "case": "mixed",
+      "sigma": 2.5,
+      "method": "full_cov",
+      "excess_forward_KL": 0.1959947467468066,
+      "tv": 0.27159522468682556,
+      "exact_mc_mass": 0.8714224344887864,
+      "estimated_mass": 0.9568096097704034,
+      "max_prob_sem": 0.0005088075408036693,
+      "value_regret": 0.1862801438905561
+    },
+    {
+      "case": "mixed",
+      "sigma": 2.5,
+      "method": "wrong_sign",
+      "excess_forward_KL": 0.5894298176801487,
+      "tv": 0.43839060425128296,
+      "exact_mc_mass": 0.8714224344887864,
+      "estimated_mass": 0.5509302647145409,
+      "max_prob_sem": 0.0005088075408036693,
+      "value_regret": 0.16036334329756508
+    },
+    {
+      "case": "mixed",
+      "sigma": 2.5,
+      "method": "odds2_indep",
+      "excess_forward_KL": 0.004752609538031421,
+      "tv": 0.04218639566779904,
+      "exact_mc_mass": 0.8714224344887864,
+      "estimated_mass": 0.8828095547434264,
+      "max_prob_sem": 0.0005088075408036693,
+      "value_regret": 0.005024784924432364
+    }
+  ],
+  "kv_covariance": [
+    {
+      "scale": 0.02,
+      "truth": 0.30012762153939165,
+      "without_cross": 0.29999999999999993,
+      "with_cross": 0.30012762499999995
+    },
+    {
+      "scale": 0.1,
+      "truth": 0.30318846381197,
+      "without_cross": 0.29999999999999993,
+      "with_cross": 0.30319062499999994
+    },
+    {
+      "scale": 0.5,
+      "truth": 0.3784403512447525,
+      "without_cross": 0.29999999999999993,
+      "with_cross": 0.37976562499999994
+    }
+  ]
+}

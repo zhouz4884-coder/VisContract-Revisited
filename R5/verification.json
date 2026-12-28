@@ -1,0 +1,59 @@
+{
+  "server": "1c067059017a762a08a8dcef0ec8d5aea3383fd3a08a20addebf5b118e81d545",
+  "server_time": "2026-12-27T23:54:10Z",
+  "local_raw": 122,
+  "stage_items": 14875,
+  "source_code": 101,
+  "file_cohorts": {
+    "3": 168,
+    "Final": 96,
+    "G": 168,
+    "L": 168,
+    "Mini": 384,
+    "Q": 168
+  },
+  "fresh_inputs": {
+    "doc_fresh96.json": "fc7a1e4dc187853c54f03c8956d679715ef94261c6d75dc576d085a1602fdfb7",
+    "doc_fresh96.zip": "2a17bdb8e32dd701794f618dfe965fe4ea5943ddeabcf6949920234a7dd801d4",
+    "chart_fresh192.json": "84075d25f359c9480ddb52c06b705bfe374977789ce368cf80766f89c684dde9",
+    "chart_fresh192.zip": "7ea2e1f48775cbe35ae5158ef9104121f8af850649b639f05fba6b6785362b78",
+    "doc_phase96.json": "1bf9d050d55cb70fc858c63a1eaa5467f29c3bcfa2edc1c33d7f945ac0f5ea4b",
+    "doc_phase96.zip": "83605dea573ea3ddc802211f6e922d7c5e24896acc99bcdb4ea11e02580212aa",
+    "doc_ring96.json": "0c045a641075d6ce5d88e64796e50b9c2996bfbbafac08849dd5fae71c913f0c",
+    "doc_ring96.zip": "f3a789177accc7e8d08e33d9388499ef4f224f4a54d67234d44b61fb67f3ae49",
+    "chart128.json": "fc859d97a2352bf71ec54f7c27aab046f0d01168f8bb6ed9a0a263a9793019e1",
+    "chartqa_val128.zip": "6f588d6cfe9978a13a52ca5b8691a4de6122b31957b4d6aeed58c5c2881d408d"
+  },
+  "excluded": {
+    "name": "SourceL",
+    "items": 9,
+    "script": "15cfceec0d282a09638d81c419f5766ff26786d1f7916e68d465129efe79edb2",
+    "reason": "see SourceFixL"
+  },
+  "documents": [
+    "README.md",
+    "application_plan.md",
+    "coverage_plan.md",
+    "physical_protocol.md",
+    "precision_plan.md",
+    "rationale.md",
+    "study.md",
+    "test_contract.md",
+    "全局层低预算文件协议.md",
+    "同一文件的两种读口.md",
+    "周期检验.md",
+    "周期结果.md",
+    "明早先看.md",
+    "机制辨析.md",
+    "极值检查.md",
+    "核查笔记.md",
+    "残差来源干预.md",
+    "注意力二阶校正.md",
+    "等价预算的不可加证据.md",
+    "跨架构协议核查.md",
+    "迁移失效检查.md",
+    "进度流水.md",
+    "连续分配协议.md",
+    "预算反转协议.md"
+  ]
+}

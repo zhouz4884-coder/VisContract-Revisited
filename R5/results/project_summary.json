@@ -1,0 +1,64 @@
+{
+ "pages": 384,
+ "questions": 480,
+ "same_sequence": 480,
+ "kv_controls": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "paired": 48,
+ "projected": 1311038,
+ "stream": 1108636,
+ "shared": 835584,
+ "crossover": 5,
+ "timings": {
+  "factored": {
+   "load_ms": 1.8297089845873415,
+   "first_ms": 91.96460602106526,
+   "total_ms": 280.84568146732636,
+   "peak": 11891456.0,
+   "kv_bytes": 1944220.0
+  },
+  "projection": {
+   "load_ms": 91.67323398287408,
+   "first_ms": 159.9807585007511,
+   "total_ms": 356.99068251415156,
+   "peak": 60435968.0,
+   "kv_bytes": 36487168.0
+  }
+ },
+ "answers": {
+  "figure": {
+   "projected": 39.0625,
+   "replay": 39.0625,
+   "same": 192,
+   "n": 192
+  },
+  "fresh": {
+   "projected": 78.84893854103413,
+   "replay": 78.84893854103413,
+   "same": 96,
+   "n": 96
+  },
+  "txt": {
+   "projected": 67.13541666666667,
+   "replay": 67.13541666666667,
+   "same": 192,
+   "n": 192
+  }
+ },
+ "inputs": {
+  "ProjectG": "8e1915a321f73b48cf05270d2698e31359e93fe0f5988cefb56bc0764f750d34",
+  "ReplayG": "b73de610921fe84be43fd0fd1379073c596b1ab1883b2a74dbb9d8c2b8e168c0",
+  "FilesMini": "6c8116a9e8d38208ae3c28617f9444662f304fc460c0ff036ea2435c442dcd44"
+ },
+ "first_ms_mean_gap": [
+  67.2942484,
+  66.1362809,
+  68.3218072
+ ]
+}

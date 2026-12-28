@@ -1,0 +1,86 @@
+{
+ "Patch3": {
+  "pairs": 153,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07"
+ },
+ "PatchG": {
+  "pairs": 153,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07"
+ },
+ "PatchH": {
+  "pairs": 153,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07"
+ },
+ "PatchI": {
+  "pairs": 153,
+  "diffs": 12,
+  "largest": 2.2351741790771484e-07,
+  "script": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07"
+ },
+ "PatchL": {
+  "pairs": 153,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07"
+ },
+ "PatchP": {
+  "pairs": 153,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07"
+ },
+ "PatchQ": {
+  "pairs": 153,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "1929dd1318a2e1266e5ae0ad2fd1b3997c8235473d30900eabd570f3b0f9dd07"
+ },
+ "Cover3": {
+  "pairs": 115,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752"
+ },
+ "CoverG": {
+  "pairs": 115,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752"
+ },
+ "CoverH": {
+  "pairs": 115,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752"
+ },
+ "CoverI": {
+  "pairs": 115,
+  "diffs": 26,
+  "largest": 9.5367431640625e-07,
+  "script": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752"
+ },
+ "CoverL": {
+  "pairs": 115,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752"
+ },
+ "CoverP": {
+  "pairs": 115,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752"
+ },
+ "CoverQ": {
+  "pairs": 115,
+  "diffs": 0,
+  "largest": 0.0,
+  "script": "ec270be4a8382576ddffe65eaf8685acac1b0cfaa1b1ffc593df9e45ae1f5752"
+ }
+}

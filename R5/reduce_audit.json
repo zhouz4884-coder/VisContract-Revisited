@@ -1,0 +1,94 @@
+{
+ "torch": "2.9.1+cu128",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "tests": [
+  {
+   "vocab": 151674,
+   "t": 1,
+   "logits": 0.0,
+   "log_softmax": 0.0,
+   "product": 0.0,
+   "kl": 9.5367431640625e-07,
+   "max_err_to_double": 5.763963670801786e-07,
+   "fp64": 1.7763568394002505e-15,
+   "repeat": true
+  },
+  {
+   "vocab": 151674,
+   "t": 2,
+   "logits": 0.0,
+   "log_softmax": 0.0,
+   "product": 0.0,
+   "kl": 0.0,
+   "max_err_to_double": 3.5523548476135147e-06,
+   "fp64": 0.0,
+   "repeat": true
+  },
+  {
+   "vocab": 151674,
+   "t": 3,
+   "logits": 0.0,
+   "log_softmax": 0.0,
+   "product": 0.0,
+   "kl": 9.5367431640625e-07,
+   "max_err_to_double": 3.197244865305038e-06,
+   "fp64": 1.7763568394002505e-15,
+   "repeat": true
+  },
+  {
+   "vocab": 151674,
+   "t": 4,
+   "logits": 0.0,
+   "log_softmax": 0.0,
+   "product": 0.0,
+   "kl": 0.0,
+   "max_err_to_double": 2.512146487276823e-06,
+   "fp64": 0.0,
+   "repeat": true
+  },
+  {
+   "vocab": 151680,
+   "t": 1,
+   "logits": 0.0,
+   "log_softmax": 0.0,
+   "product": 0.0,
+   "kl": 0.0,
+   "max_err_to_double": 2.0238303299890958e-07,
+   "fp64": 0.0,
+   "repeat": true
+  },
+  {
+   "vocab": 151680,
+   "t": 2,
+   "logits": 0.0,
+   "log_softmax": 0.0,
+   "product": 0.0,
+   "kl": 0.0,
+   "max_err_to_double": 3.806261878125383e-06,
+   "fp64": 0.0,
+   "repeat": true
+  },
+  {
+   "vocab": 151680,
+   "t": 3,
+   "logits": 0.0,
+   "log_softmax": 0.0,
+   "product": 0.0,
+   "kl": 0.0,
+   "max_err_to_double": 2.253519044259633e-06,
+   "fp64": 0.0,
+   "repeat": true
+  },
+  {
+   "vocab": 151680,
+   "t": 4,
+   "logits": 0.0,
+   "log_softmax": 0.0,
+   "product": 0.0,
+   "kl": 0.0,
+   "max_err_to_double": 3.5463490846154855e-06,
+   "fp64": 0.0,
+   "repeat": true
+  }
+ ]
+}
