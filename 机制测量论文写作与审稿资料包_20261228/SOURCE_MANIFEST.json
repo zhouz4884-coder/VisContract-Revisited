@@ -1,0 +1,36 @@
+{
+  "package": "机制测量论文写作与审稿资料包_20261228",
+  "created": "2026-12-28",
+  "files": [
+    {
+      "relative_path": "00_README.md",
+      "bytes": 7591,
+      "sha256": "5e1e37c2dd3694bc45e10972a315f76445e69ece3a0aecc17d4c1964882f6b85"
+    },
+    {
+      "relative_path": "01_机制测量论文写作统计\\01_机制测量论文_逐节对照_20条规则.md",
+      "bytes": 31667,
+      "sha256": "73c91f955c0f9e4375bb78f68d8c00cd4604b529f8a431581674e5fe349110d5"
+    },
+    {
+      "relative_path": "01_机制测量论文写作统计\\02_样本档案_venue与主文骨架.md",
+      "bytes": 21748,
+      "sha256": "b7482f1c72d71aa97e34b388b16e46008041fb4158c1c3d01ce5502cb4d86841"
+    },
+    {
+      "relative_path": "01_机制测量论文写作统计\\03_VisContract_R7_五句话与章节骨架.md",
+      "bytes": 18539,
+      "sha256": "d1a76f7238be97258756d4c3cd0a59c8d1be8573086218a2f09ac965430586cb"
+    },
+    {
+      "relative_path": "02_OpenReview真实评审记录\\OpenReview_机制测量案例记录.md",
+      "bytes": 17791,
+      "sha256": "c52ae863555b70a43d54f66bb5f77cfd06de556a3994a014f9a685840ffdaf32"
+    },
+    {
+      "relative_path": "03_Reviewer_Playbook\\REVIEWER_PLAYBOOK_机制测量.zh.md",
+      "bytes": 23262,
+      "sha256": "ae72b1331bf5be24ac65bdaff05ef8944df4a70fe9e06e73c8d1cb615dc2df84"
+    }
+  ]
+}
