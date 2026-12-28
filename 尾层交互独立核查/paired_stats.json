@@ -1,0 +1,541 @@
+{
+  "definition": "10+01-11-00. 10 keeps 20:24; 01 keeps 24:28. Mask on question and answer unless phase-specific.",
+  "uncertainty": "Mean over pages. Within-page trial count equal in each dataset. Percentile 95% page bootstrap; no multiplicity or post-selection adjustment.",
+  "seed": 20261227,
+  "resamples": 10000,
+  "page_order": "numeric if all page identifiers are digit strings; lexical otherwise",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "datasets": {
+    "Doc-A": {
+      "pages": 32,
+      "questions": 32,
+      "counts": {
+        "strict_case": 14,
+        "eos_all": 31,
+        "identical_strict": 12,
+        "three_identical": 17,
+        "ref_repeat_sha_match": 32,
+        "ref_repeat_score_match": 32,
+        "untruncated_strict": 14,
+        "strict_pages": 14,
+        "identical_strict_pages": 12,
+        "positive": 22,
+        "negative": 3,
+        "zero": 7
+      },
+      "estimates": {
+        "loss_A": [
+          13.06273,
+          3.54911,
+          24.42121
+        ],
+        "loss_B": [
+          5.26198,
+          -1.79746,
+          14.91209
+        ],
+        "loss_joint": [
+          75.77665,
+          61.52332,
+          89.00307
+        ],
+        "interaction": [
+          57.45193,
+          39.06242,
+          75.17894
+        ],
+        "strict_interaction": [
+          56.25,
+          34.375,
+          78.125
+        ],
+        "11_score": [
+          83.00321,
+          70.1111,
+          94.72282
+        ],
+        "10_score": [
+          77.74123,
+          62.5,
+          90.625
+        ],
+        "01_score": [
+          69.94048,
+          54.85045,
+          84.04762
+        ],
+        "00_score": [
+          7.22656,
+          0.0,
+          16.40625
+        ],
+        "strict_case": [
+          43.75,
+          28.125,
+          62.5
+        ],
+        "oracle_single": [
+          80.4198,
+          67.15069,
+          92.98246
+        ],
+        "A_when_B_missing": [
+          70.51467,
+          55.27344,
+          85.15625
+        ],
+        "A_with_B": [
+          13.06273,
+          3.54911,
+          24.42121
+        ],
+        "B_when_A_missing": [
+          62.71391,
+          47.63365,
+          77.54297
+        ],
+        "B_with_A": [
+          5.26198,
+          -1.79746,
+          14.91209
+        ],
+        "A_minus_B": [
+          7.80075,
+          -2.08333,
+          18.48849
+        ]
+      },
+      "strict_patterns": {
+        "0000": 7,
+        "0100": 1,
+        "0110": 1,
+        "1000": 1,
+        "1100": 5,
+        "1110": 16,
+        "1111": 1
+      },
+      "mean_single_selector_gap_pp": 2.67857,
+      "eos_all_only_pp": 59.67388,
+      "all_ref_hash_equal_only_pp": 57.45193,
+      "sources": [
+        "Md",
+        "S1",
+        "D1"
+      ],
+      "same_device_M_S": true,
+      "file_hash_overlap_with_earlier_groups": 0,
+      "N_range": [
+        2976,
+        3038
+      ],
+      "prior_context": {
+        "dynamic_vs_static_same_late_count": {
+          "pp": [
+            25.40648,
+            12.27832,
+            39.93885
+          ],
+          "hash_mismatch": 14,
+          "score_mismatch": 12
+        },
+        "pivot_read_all_vs_static": {
+          "pp": [
+            1.30208,
+            -7.03125,
+            9.89583
+          ],
+          "hash_mismatch": 4,
+          "score_mismatch": 3
+        },
+        "r14_vs_direct_across_batches": {
+          "pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hash_mismatch": 0,
+          "score_mismatch": 0
+        },
+        "end20_vs_stop23": {
+          "pp": [
+            -7.05526,
+            -24.97253,
+            10.86775
+          ],
+          "hash_mismatch": 21,
+          "score_mismatch": 15
+        },
+        "skip14_vs_ref": {
+          "pp": [
+            -0.34294,
+            -2.37419,
+            1.73295
+          ],
+          "hash_mismatch": 6,
+          "score_mismatch": 4
+        }
+      }
+    },
+    "Doc-B": {
+      "pages": 27,
+      "questions": 27,
+      "counts": {
+        "strict_case": 10,
+        "eos_all": 26,
+        "identical_strict": 8,
+        "three_identical": 10,
+        "ref_repeat_sha_match": 26,
+        "ref_repeat_score_match": 27,
+        "untruncated_strict": 9,
+        "strict_pages": 10,
+        "identical_strict_pages": 8,
+        "positive": 19,
+        "negative": 2,
+        "zero": 6
+      },
+      "estimates": {
+        "loss_A": [
+          18.39647,
+          7.1272,
+          31.68761
+        ],
+        "loss_B": [
+          6.33563,
+          -0.82051,
+          15.78845
+        ],
+        "loss_joint": [
+          75.25568,
+          58.9684,
+          89.94709
+        ],
+        "interaction": [
+          50.52358,
+          27.54531,
+          71.75928
+        ],
+        "strict_interaction": [
+          40.74074,
+          18.51852,
+          62.96296
+        ],
+        "11_score": [
+          90.40044,
+          78.91738,
+          99.1453
+        ],
+        "10_score": [
+          84.06481,
+          69.48148,
+          96.06481
+        ],
+        "01_score": [
+          72.00397,
+          56.33767,
+          86.25283
+        ],
+        "00_score": [
+          15.14476,
+          3.7037,
+          28.37228
+        ],
+        "strict_case": [
+          37.03704,
+          18.51852,
+          55.55556
+        ],
+        "oracle_single": [
+          87.22027,
+          74.07407,
+          98.22222
+        ],
+        "A_when_B_missing": [
+          68.92005,
+          49.00582,
+          86.5566
+        ],
+        "A_with_B": [
+          18.39647,
+          7.1272,
+          31.68761
+        ],
+        "B_when_A_missing": [
+          56.85921,
+          37.63701,
+          74.92484
+        ],
+        "B_with_A": [
+          6.33563,
+          -0.82051,
+          15.78845
+        ],
+        "A_minus_B": [
+          12.06084,
+          -1.01392,
+          26.59386
+        ]
+      },
+      "strict_patterns": {
+        "0000": 3,
+        "0100": 1,
+        "1000": 2,
+        "1010": 1,
+        "1100": 7,
+        "1110": 12,
+        "1111": 1
+      },
+      "mean_single_selector_gap_pp": 3.15546,
+      "eos_all_only_pp": 48.62064,
+      "all_ref_hash_equal_only_pp": 52.4668,
+      "sources": [
+        "Me",
+        "S2",
+        "D2"
+      ],
+      "same_device_M_S": false,
+      "file_hash_overlap_with_earlier_groups": 0,
+      "N_range": [
+        1770,
+        3040
+      ],
+      "prior_context": {
+        "dynamic_vs_static_same_late_count": {
+          "pp": [
+            30.55144,
+            11.11111,
+            49.77778
+          ],
+          "hash_mismatch": 14,
+          "score_mismatch": 12
+        },
+        "pivot_read_all_vs_static": {
+          "pp": [
+            0.44444,
+            0.0,
+            1.33333
+          ],
+          "hash_mismatch": 2,
+          "score_mismatch": 1
+        },
+        "r14_vs_direct_across_batches": {
+          "pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hash_mismatch": 0,
+          "score_mismatch": 0
+        },
+        "end20_vs_stop23": {
+          "pp": [
+            6.04446,
+            -15.17144,
+            27.04478
+          ],
+          "hash_mismatch": 18,
+          "score_mismatch": 15
+        },
+        "skip14_vs_ref": {
+          "pp": [
+            -10.93544,
+            -22.80702,
+            0.07015
+          ],
+          "hash_mismatch": 7,
+          "score_mismatch": 6
+        }
+      }
+    },
+    "Text": {
+      "pages": 48,
+      "questions": 96,
+      "counts": {
+        "strict_case": 42,
+        "eos_all": 94,
+        "identical_strict": 37,
+        "three_identical": 55,
+        "ref_repeat_sha_match": 96,
+        "ref_repeat_score_match": 96,
+        "untruncated_strict": 42,
+        "strict_pages": 30,
+        "identical_strict_pages": 28,
+        "positive": 51,
+        "negative": 5,
+        "zero": 40
+      },
+      "estimates": {
+        "loss_A": [
+          10.72917,
+          4.375,
+          17.8125
+        ],
+        "loss_B": [
+          13.64583,
+          7.1875,
+          20.9375
+        ],
+        "loss_joint": [
+          70.10417,
+          60.3125,
+          79.27083
+        ],
+        "interaction": [
+          45.72917,
+          34.27083,
+          56.97917
+        ],
+        "strict_interaction": [
+          41.66667,
+          28.125,
+          54.16667
+        ],
+        "11_score": [
+          85.83333,
+          79.0625,
+          92.08333
+        ],
+        "10_score": [
+          72.1875,
+          63.4375,
+          80.83333
+        ],
+        "01_score": [
+          75.10417,
+          66.97917,
+          82.91667
+        ],
+        "00_score": [
+          15.72917,
+          8.54167,
+          23.64583
+        ],
+        "strict_case": [
+          43.75,
+          32.29167,
+          55.20833
+        ],
+        "oracle_single": [
+          83.4375,
+          76.45833,
+          89.89583
+        ],
+        "A_when_B_missing": [
+          56.45833,
+          46.35417,
+          66.5625
+        ],
+        "A_with_B": [
+          10.72917,
+          4.375,
+          17.8125
+        ],
+        "B_when_A_missing": [
+          59.375,
+          49.375,
+          69.27083
+        ],
+        "B_with_A": [
+          13.64583,
+          7.1875,
+          20.9375
+        ],
+        "A_minus_B": [
+          -2.91667,
+          -11.35417,
+          5.83333
+        ]
+      },
+      "strict_patterns": {
+        "0000": 20,
+        "0010": 2,
+        "1000": 4,
+        "1010": 7,
+        "1100": 8,
+        "1110": 42,
+        "1111": 13
+      },
+      "mean_single_selector_gap_pp": 8.33333,
+      "eos_all_only_pp": 47.65957,
+      "all_ref_hash_equal_only_pp": 45.72917,
+      "sources": [
+        "Mt",
+        "S3",
+        "T1"
+      ],
+      "same_device_M_S": true,
+      "file_hash_overlap_with_earlier_groups": 0,
+      "N_range": [
+        729,
+        1369
+      ],
+      "prior_context": {
+        "dynamic_vs_static_same_late_count": {
+          "pp": [
+            5.41667,
+            0.20833,
+            11.25
+          ],
+          "hash_mismatch": 25,
+          "score_mismatch": 16
+        },
+        "pivot_read_all_vs_static": {
+          "pp": [
+            0.0,
+            -3.125,
+            3.125
+          ],
+          "hash_mismatch": 7,
+          "score_mismatch": 2
+        },
+        "r14_vs_direct_across_batches": {
+          "pp": [
+            0.72917,
+            0.0,
+            2.1875
+          ],
+          "hash_mismatch": 2,
+          "score_mismatch": 1
+        },
+        "end20_vs_stop23": {
+          "pp": [
+            22.70833,
+            13.75,
+            31.66667
+          ],
+          "hash_mismatch": 44,
+          "score_mismatch": 32
+        },
+        "skip14_vs_ref": {
+          "pp": [
+            -8.02083,
+            -14.89583,
+            -1.35417
+          ],
+          "hash_mismatch": 67,
+          "score_mismatch": 14
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "Md.csv": "a2dec081ba701a510cd199f2ee4a6de0f1ef94cd4df3b47153394cfa4dab26cb",
+    "Md.json": "b94702b30e936ab9ec322a12f14ded4aae570ad70a27f04ca8ed874ce7f5cd9c",
+    "S1.csv": "e6347120566ec88fb493f70467ef886817b8d7b03f917df87bc14c8044e8f22c",
+    "S1.json": "ada32aab9dd6fb4f143031af33ccf0b0e9005ca2584c574b85654dc2d5570782",
+    "D1.csv": "f0242362654421a9a807ce35d57e6b73df997d260e75cdac8d0bb9497159c578",
+    "D1.json": "3c07757424b3d518d3e588e0fd191af9a28eba216a5dd28bcd1c66d532329e86",
+    "Me.csv": "8e89ef32c82bfdae077b115b3fded6a6846c5944c5c005dc5a3b7a59aad387a7",
+    "Me.json": "bd6b3504fb22a00e4489f0fd64befedbefbf9bd81c99dfdbde1339bdaaf85280",
+    "S2.csv": "e8fcf5294d184d51527d6acda1c6900e290d19519350c2f4fa8005d27e1acb48",
+    "S2.json": "5f1be57914e43abfd70319cab8d9733642ba6437d40295970f6bf9e25d811be3",
+    "D2.csv": "9e421a18791a9053e00a38b50302c688525ae7011c622c8144d13ec8acc87d2e",
+    "D2.json": "7b518819d70ce3e75e5bbd8b4b503ee4ed7192da65cf09d200dacd1cb27d3aa2",
+    "Mt.csv": "17a734ce0edb960fed1fedc1f887f43a7eee5cb9a4ca3a959bd9a46cf31606f6",
+    "Mt.json": "c30e5e87930fb3197bcb4ebb352e8d1e8ab42299f176128a9972466b645c50d5",
+    "S3.csv": "c623cfdb70b025635984b9a77182a20dc7aad191e2d66ca60ac7b418f8b66327",
+    "S3.json": "dbb691fe23f37979d970183479643af1af536a21cad1c575ed19375302f2a9cd",
+    "T1.csv": "a2afd5eaa5c1859c8a2cd8a5fdb9ec27af5b5032ea0e22d5f6b9d1288872f6dd",
+    "T1.json": "9429e8f030e3ff5ab9348447a930c4778c909b868b40105abc15d3770d8dbbd3"
+  }
+}

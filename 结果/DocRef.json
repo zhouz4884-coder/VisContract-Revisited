@@ -1,0 +1,99 @@
+{
+ "job": "DocRef",
+ "env": {
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "torch": "2.9.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "uuid": "ef01d441-985f-50b3-6e64-5d4c3e2def3a",
+  "cuda": "12.8",
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:50:00) [GCC 14.3.0]",
+  "versions": {
+   "transformers": "4.57.6",
+   "pillow": "12.3.0",
+   "numpy": "2.2.6"
+  },
+  "code": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "cfg": {
+   "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+   "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+   "model.safetensors.index.json": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+   "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+   "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+   "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+   "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+   "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "weights": {
+   "model-00003-of-00005.safetensors": 3864726424,
+   "model-00005-of-00005.safetensors": 1089994880,
+   "model-00001-of-00005.safetensors": 3900233256,
+   "model-00002-of-00005.safetensors": 3864726320,
+   "model-00004-of-00005.safetensors": 3864733680
+  },
+  "dtype": "torch.bfloat16",
+  "runner": "cf7f3bce2bdb5f2c6aca6c64b054b12240e99debb43c46e276600bc17a2cfe5a",
+  "engine": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a"
+ },
+ "pages": 5,
+ "queries": 5,
+ "statistics": {
+  "bf16": {
+   "mean": 80.0,
+   "exact": 4,
+   "truncated": 0,
+   "logical_fraction": 1.0
+  }
+ },
+ "delta": {
+  "bf16": {
+   "bf16": {
+    "interval": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "improve": 0,
+    "harm": 0,
+    "changed": 0
+   }
+  }
+ },
+ "files": [
+  {
+   "id": "docvqa_044866700434bd5a_q2",
+   "N": 2976,
+   "B": 2976,
+   "bytes": 171573248,
+   "peak": 663213056
+  },
+  {
+   "id": "docvqa_08375c044cd1c32c_q2",
+   "N": 3038,
+   "B": 3038,
+   "bytes": 175128576,
+   "peak": 667874816
+  },
+  {
+   "id": "docvqa_138230270b7beb4b_q2",
+   "N": 2976,
+   "B": 2976,
+   "bytes": 171573248,
+   "peak": 653644800
+  },
+  {
+   "id": "docvqa_1573bc06325873e4_q2",
+   "N": 2990,
+   "B": 2990,
+   "bytes": 172376064,
+   "peak": 656335872
+  },
+  {
+   "id": "docvqa_1682c19aa1bca559_q2",
+   "N": 3024,
+   "B": 3024,
+   "bytes": 174325760,
+   "peak": 665913344
+  }
+ ],
+ "raw_sha": "6e91c7399c8f63189b18cc0e1ab5889c5bc73ad0841f3f2c19b572fd05fd906b"
+}

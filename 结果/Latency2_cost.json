@@ -1,0 +1,167 @@
+{
+  "raw_sha": "04be3e8da845908844aefd28030af728525ab20e81a5a3014788b713fea80677",
+  "source": {
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "torch": "2.9.1+cu128",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "uuid": "a696ce9a-7137-cf6f-b4d3-deb992a72f28",
+    "cuda": "12.8",
+    "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:50:00) [GCC 14.3.0]",
+    "versions": {
+      "transformers": "4.57.6",
+      "pillow": "12.3.0",
+      "numpy": "2.2.6"
+    },
+    "code": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+    "cfg": {
+      "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+      "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "model.safetensors.index.json": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+      "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "weights": {
+      "model-00003-of-00005.safetensors": 3864726424,
+      "model-00005-of-00005.safetensors": 1089994880,
+      "model-00001-of-00005.safetensors": 3900233256,
+      "model-00002-of-00005.safetensors": 3864726320,
+      "model-00004-of-00005.safetensors": 3864733680
+    },
+    "dtype": "torch.bfloat16",
+    "scripts": {
+      "tile_bench.py": "09f73bba5637ca8024a2fd0a84a511041b9767e0601185cab865143d72f5dd30",
+      "bounded_score.py": "cd7b758d05f292c13d5f5d74f6e06044db4d7ac4a7f9d081f417824004d6a954",
+      "benchmark_fixed.py": "0f8ea83c876ddddda562a62c099cfa5c1f0f1f950a6d87def276620580dd9a98",
+      "thinstore.py": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+      "alc.py": "31c9eeacf55f85300701c2026b2473286ebb60ad85734b8b3267ebdc12da14d1",
+      "packed_read.py": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a"
+    },
+    "argv": [
+      "tile_bench.py",
+      "Latency2",
+      "10",
+      "5"
+    ]
+  },
+  "paired": {
+    "m1-route_vs_m1-all": {
+      "same_length": 9,
+      "total_pct": 0.18041922942457767,
+      "same_length_ms_pct": 0.14326990022677233,
+      "ttft_pct": 1.252096859185825,
+      "address_pct": -36.82683121295494
+    },
+    "m1-route_vs_two64-all": {
+      "same_length": 9,
+      "total_pct": 0.9486829309977018,
+      "same_length_ms_pct": 0.9356318714634382,
+      "ttft_pct": 1.9891215885165403,
+      "address_pct": -47.09832893734352
+    },
+    "twelve-route_vs_twelve-all": {
+      "same_length": 10,
+      "total_pct": 0.3778397252813259,
+      "same_length_ms_pct": 0.3778397252813259,
+      "ttft_pct": 1.3610201794890475,
+      "address_pct": -51.67829764424495
+    },
+    "m1-bounded_vs_m1-all": {
+      "same_length": 9,
+      "total_pct": 0.31707589248609613,
+      "same_length_ms_pct": 0.2976974979299829,
+      "ttft_pct": 1.473700788914445,
+      "address_pct": -36.82683121295494
+    },
+    "m1-bounded_vs_m1-route": {
+      "same_length": 10,
+      "total_pct": 0.14081886536130295,
+      "same_length_ms_pct": 0.14081886536130295,
+      "ttft_pct": 0.19824612214510706,
+      "address_pct": 0.0
+    },
+    "twelve-bounded_vs_twelve-route": {
+      "same_length": 10,
+      "total_pct": -0.0033618391282130844,
+      "same_length_ms_pct": -0.0033618391282130844,
+      "ttft_pct": 0.16225813707865244,
+      "address_pct": 0.0
+    }
+  },
+  "median": {
+    "m1-all": {
+      "ttft": 42.51764449873008,
+      "ms": 246.05789201450534,
+      "peak_increment": 56.874755859375,
+      "peak": 14614.383056640625,
+      "logical": 68614.0,
+      "file": 22.319530487060547,
+      "address": 22.328121185302734,
+      "load": 121.16428301669657
+    },
+    "m1-bounded": {
+      "ttft": 43.14213147154078,
+      "ms": 246.47450799238868,
+      "peak_increment": 56.650390625,
+      "peak": 14614.2470703125,
+      "logical": 39208.0,
+      "file": 22.319530487060547,
+      "address": 14.056835174560547,
+      "load": 121.16428301669657
+    },
+    "m1-route": {
+      "ttft": 43.05066098459065,
+      "ms": 246.16885249270126,
+      "peak_increment": 74.701904296875,
+      "peak": 14632.34130859375,
+      "logical": 39208.0,
+      "file": 22.319530487060547,
+      "address": 14.056835174560547,
+      "load": 121.16428301669657
+    },
+    "twelve-all": {
+      "ttft": 42.28127846727148,
+      "ms": 244.45624198415317,
+      "peak_increment": 56.935546875,
+      "peak": 14606.918212890625,
+      "logical": 50518.0,
+      "file": 14.776351928710938,
+      "address": 14.776214599609375,
+      "load": 44.578515982721
+    },
+    "twelve-bounded": {
+      "ttft": 43.02440048195422,
+      "ms": 245.4794904915616,
+      "peak_increment": 56.6630859375,
+      "peak": 14606.71728515625,
+      "logical": 21112.0,
+      "file": 14.776351928710938,
+      "address": 7.1184844970703125,
+      "load": 44.578515982721
+    },
+    "twelve-route": {
+      "ttft": 42.87566099083051,
+      "ms": 245.14615451334976,
+      "peak_increment": 74.67041015625,
+      "peak": 14624.7529296875,
+      "logical": 21112.0,
+      "file": 14.776351928710938,
+      "address": 7.1184844970703125,
+      "load": 44.578515982721
+    },
+    "two64-all": {
+      "ttft": 42.18322801170871,
+      "ms": 244.57416249788366,
+      "peak_increment": 56.818359375,
+      "peak": 14618.6787109375,
+      "logical": 84448.0,
+      "file": 26.667129516601562,
+      "address": 26.6669921875,
+      "load": 129.12617801339366
+    }
+  },
+  "n": 10,
+  "mismatch_steps": 0
+}

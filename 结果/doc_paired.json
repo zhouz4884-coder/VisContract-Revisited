@@ -1,0 +1,446 @@
+{
+ "inputs": {
+  "AM1": "26895342b1a1d32e8e60455d59eaa409f4e04d7685c39e42bd97707d5120c22c",
+  "AM2": "4ef48a19c6785c6043dc415c1beb962bc6f0bd9f57ddb07c818fd12d84a132f0",
+  "LP1": "9453dc1bff8202105a77ce5bcdc8567cddf5a5410255915ee485f1558df32359",
+  "LP2": "b8a5818c37f6eac10c9bac8a450742d53f2d78bf20d0ed9e274e33b170785d2b",
+  "Dref1": "94bda29156d7e43346c6e3c45946f40d2a52e7996888cbc504afaa94c54be1d9",
+  "Dref2": "bc0d95bcd881b12cdcb856b45d3407d7a9b94b53bdf5061188b8dcf7ec04fb5e"
+ },
+ "n": 59,
+ "pages": 59,
+ "quality": {
+  "bf16": {
+   "mean": 87.0217,
+   "exact": 48,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "flat-no_bias": {
+   "mean": 79.7386,
+   "exact": 40,
+   "logical_frac": 0.597983,
+   "truncated": 0
+  },
+  "full-all": {
+   "mean": 83.6422,
+   "exact": 44,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "long-route": {
+   "mean": 83.1311,
+   "exact": 44,
+   "logical_frac": 0.464316,
+   "truncated": 0
+  },
+  "m0-all": {
+   "mean": 86.3884,
+   "exact": 46,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "m0-route": {
+   "mean": 88.507,
+   "exact": 48,
+   "logical_frac": 0.651806,
+   "truncated": 0
+  },
+  "m1-all": {
+   "mean": 85.0846,
+   "exact": 46,
+   "logical_frac": 0.812511,
+   "truncated": 0
+  },
+  "m1-fixed": {
+   "mean": 63.2592,
+   "exact": 29,
+   "logical_frac": 0.464316,
+   "truncated": 0
+  },
+  "m1-route": {
+   "mean": 84.8869,
+   "exact": 45,
+   "logical_frac": 0.464316,
+   "truncated": 0
+  },
+  "m1-tight": {
+   "mean": 82.0591,
+   "exact": 42,
+   "logical_frac": 0.406273,
+   "truncated": 0
+  },
+  "one-all": {
+   "mean": 32.2005,
+   "exact": 10,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "short-route": {
+   "mean": 66.342,
+   "exact": 31,
+   "logical_frac": 0.464316,
+   "truncated": 0
+  },
+  "skip-all": {
+   "mean": 81.7799,
+   "exact": 41,
+   "logical_frac": 0.607143,
+   "truncated": 0
+  },
+  "slim-route": {
+   "mean": 81.0846,
+   "exact": 43,
+   "logical_frac": 0.330395,
+   "truncated": 0
+  },
+  "ten-route": {
+   "mean": 83.7915,
+   "exact": 45,
+   "logical_frac": 0.31699,
+   "truncated": 0
+  },
+  "twelve-all": {
+   "mean": 85.1781,
+   "exact": 44,
+   "logical_frac": 0.598221,
+   "truncated": 0
+  },
+  "twelve-fixed": {
+   "mean": 63.4056,
+   "exact": 24,
+   "logical_frac": 0.250027,
+   "truncated": 0
+  },
+  "twelve-no_bias": {
+   "mean": 84.1608,
+   "exact": 44,
+   "logical_frac": 0.598221,
+   "truncated": 0
+  },
+  "twelve-route": {
+   "mean": 83.9852,
+   "exact": 45,
+   "logical_frac": 0.250027,
+   "truncated": 0
+  },
+  "twelve-route17": {
+   "mean": 85.0973,
+   "exact": 45,
+   "logical_frac": 0.330379,
+   "truncated": 0
+  }
+ },
+ "comparisons": {
+  "m1-route vs m1-fixed": {
+   "delta": [
+    21.6276,
+    11.31,
+    32.408
+   ],
+   "question_up": 23,
+   "question_down": 2,
+   "page_up": 23,
+   "page_down": 2
+  },
+  "m1-route vs m1-all": {
+   "delta": [
+    -0.1977,
+    -1.2994,
+    0.9887
+   ],
+   "question_up": 1,
+   "question_down": 2,
+   "page_up": 1,
+   "page_down": 2
+  },
+  "m1-route vs m0-all": {
+   "delta": [
+    -1.5015,
+    -5.6497,
+    1.3146
+   ],
+   "question_up": 2,
+   "question_down": 3,
+   "page_up": 2,
+   "page_down": 3
+  },
+  "m1-route vs m0-route": {
+   "delta": [
+    -3.6202,
+    -8.9874,
+    0.3911
+   ],
+   "question_up": 1,
+   "question_down": 4,
+   "page_up": 1,
+   "page_down": 4
+  },
+  "m1-route vs short-route": {
+   "delta": [
+    18.5449,
+    8.9745,
+    28.9744
+   ],
+   "question_up": 20,
+   "question_down": 2,
+   "page_up": 20,
+   "page_down": 2
+  },
+  "m1-route vs long-route": {
+   "delta": [
+    1.7558,
+    -3.5593,
+    7.3534
+   ],
+   "question_up": 4,
+   "question_down": 2,
+   "page_up": 4,
+   "page_down": 2
+  },
+  "m1-route vs bf16": {
+   "delta": [
+    -2.1348,
+    -6.2308,
+    0.565
+   ],
+   "question_up": 1,
+   "question_down": 4,
+   "page_up": 1,
+   "page_down": 4
+  },
+  "twelve-route vs twelve-all": {
+   "delta": [
+    -1.1928,
+    -3.9548,
+    0.8266
+   ],
+   "question_up": 2,
+   "question_down": 2,
+   "page_up": 2,
+   "page_down": 2
+  },
+  "twelve-route vs twelve-fixed": {
+   "delta": [
+    20.5796,
+    11.002,
+    30.8698
+   ],
+   "question_up": 25,
+   "question_down": 4,
+   "page_up": 25,
+   "page_down": 4
+  },
+  "twelve-all vs flat-no_bias": {
+   "delta": [
+    5.4395,
+    0.166,
+    12.0335
+   ],
+   "question_up": 7,
+   "question_down": 3,
+   "page_up": 7,
+   "page_down": 3
+  },
+  "twelve-all vs twelve-no_bias": {
+   "delta": [
+    1.0173,
+    -2.0192,
+    5.2301
+   ],
+   "question_up": 4,
+   "question_down": 5,
+   "page_up": 4,
+   "page_down": 5
+  },
+  "twelve-all vs bf16": {
+   "delta": [
+    -1.8436,
+    -7.0133,
+    3.3437
+   ],
+   "question_up": 2,
+   "question_down": 7,
+   "page_up": 2,
+   "page_down": 7
+  },
+  "twelve-all vs m1-route": {
+   "delta": [
+    0.2912,
+    -2.642,
+    4.4722
+   ],
+   "question_up": 2,
+   "question_down": 6,
+   "page_up": 2,
+   "page_down": 6
+  },
+  "twelve-all vs m0-all": {
+   "delta": [
+    -1.2103,
+    -6.4839,
+    4.0178
+   ],
+   "question_up": 4,
+   "question_down": 7,
+   "page_up": 4,
+   "page_down": 7
+  },
+  "twelve-all vs full-all": {
+   "delta": [
+    1.5358,
+    -1.1835,
+    5.5935
+   ],
+   "question_up": 3,
+   "question_down": 2,
+   "page_up": 3,
+   "page_down": 2
+  },
+  "twelve-all vs one-all": {
+   "delta": [
+    52.9776,
+    40.7457,
+    64.5145
+   ],
+   "question_up": 43,
+   "question_down": 1,
+   "page_up": 43,
+   "page_down": 1
+  },
+  "short-route vs m1-fixed": {
+   "delta": [
+    3.0827,
+    -0.8794,
+    8.3356
+   ],
+   "question_up": 5,
+   "question_down": 2,
+   "page_up": 5,
+   "page_down": 2
+  },
+  "long-route vs m1-fixed": {
+   "delta": [
+    19.8719,
+    11.3442,
+    29.4422
+   ],
+   "question_up": 20,
+   "question_down": 0,
+   "page_up": 20,
+   "page_down": 0
+  },
+  "long-route vs m0-all": {
+   "delta": [
+    -3.2573,
+    -10.2021,
+    3.292
+   ],
+   "question_up": 3,
+   "question_down": 5,
+   "page_up": 3,
+   "page_down": 5
+  },
+  "long-route vs short-route": {
+   "delta": [
+    16.7891,
+    7.313,
+    26.8998
+   ],
+   "question_up": 17,
+   "question_down": 2,
+   "page_up": 17,
+   "page_down": 2
+  },
+  "long-route vs bf16": {
+   "delta": [
+    -3.8905,
+    -10.8679,
+    2.4815
+   ],
+   "question_up": 2,
+   "question_down": 6,
+   "page_up": 2,
+   "page_down": 6
+  },
+  "long-route vs m1-all": {
+   "delta": [
+    -1.9535,
+    -7.9509,
+    3.5876
+   ],
+   "question_up": 2,
+   "question_down": 4,
+   "page_up": 2,
+   "page_down": 4
+  }
+ },
+ "files": {
+  "m1": {
+   "weighted_pct": 13.47079,
+   "median_pct": 13.471186370499904,
+   "max_pct": 13.78891682018377,
+   "mean_bytes": 23176033.254237287
+  },
+  "short": {
+   "weighted_pct": 10.09899,
+   "median_pct": 10.099248106557964,
+   "max_pct": 10.430485419207926,
+   "mean_bytes": 17374961.525423728
+  },
+  "long": {
+   "weighted_pct": 11.59757,
+   "median_pct": 11.597887334976605,
+   "max_pct": 11.923121597419414,
+   "mean_bytes": 19953215.627118643
+  },
+  "m0": {
+   "weighted_pct": 16.0933,
+   "median_pct": 16.093805020232526,
+   "max_pct": 16.401030132053872,
+   "mean_bytes": 27687977.93220339
+  },
+  "slim": {
+   "weighted_pct": 11.59757,
+   "median_pct": 11.597887334976605,
+   "max_pct": 11.923121597419414,
+   "mean_bytes": 19953215.627118643
+  },
+  "twelve": {
+   "weighted_pct": 8.91832,
+   "median_pct": 8.914039248511905,
+   "max_pct": 9.242974249120142,
+   "mean_bytes": 15343665.627118643
+  },
+  "flat": {
+   "weighted_pct": 8.91554,
+   "median_pct": 8.913153477536849,
+   "max_pct": 9.237787578987362,
+   "mean_bytes": 15338881.898305085
+  },
+  "ten": {
+   "weighted_pct": 9.85495,
+   "median_pct": 9.850668240386433,
+   "max_pct": 10.176168688009918,
+   "mean_bytes": 16955098.84745763
+  },
+  "skip": {
+   "weighted_pct": 9.03623,
+   "median_pct": 9.031994416690287,
+   "max_pct": 9.363298747200448,
+   "mean_bytes": 15546522.576271186
+  },
+  "full": {
+   "weighted_pct": 14.53808,
+   "median_pct": 14.53381319975907,
+   "max_pct": 14.842140882458807,
+   "mean_bytes": 25012264.949152544
+  },
+  "one": {
+   "weighted_pct": 9.87583,
+   "median_pct": 9.87642082756398,
+   "max_pct": 10.206257623780195,
+   "mean_bytes": 16991022.372881357
+  }
+ }
+}

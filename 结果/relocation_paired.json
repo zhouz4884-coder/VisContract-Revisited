@@ -1,0 +1,83 @@
+{
+ "inputs": {
+  "P32": "1e31d6c1450e1e85e8aa17850cfe88d1900d3b5c37641a1d88423aa96c9918a4",
+  "P27r": "afe165f3ab8014005876230c538d0668c25cb37e5fb09e660414bb22c9c9ca0d"
+ },
+ "n": 118,
+ "pages": 59,
+ "quality": {
+  "immediate-route": {
+   "mean": 77.1102,
+   "exact": 73,
+   "logical_frac": 0.464316,
+   "truncated": 0
+  },
+  "middle-route": {
+   "mean": 87.6757,
+   "exact": 93,
+   "logical_frac": 0.464316,
+   "truncated": 0
+  },
+  "spaced-route": {
+   "mean": 89.2379,
+   "exact": 95,
+   "logical_frac": 0.464316,
+   "truncated": 0
+  }
+ },
+ "comparisons": {
+  "spaced-route vs immediate-route": {
+   "delta": [
+    12.1277,
+    6.5636,
+    17.887
+   ],
+   "question_up": 31,
+   "question_down": 4,
+   "page_up": 26,
+   "page_down": 3
+  },
+  "spaced-route vs middle-route": {
+   "delta": [
+    1.5622,
+    -2.0889,
+    5.3264
+   ],
+   "question_up": 5,
+   "question_down": 2,
+   "page_up": 5,
+   "page_down": 2
+  },
+  "middle-route vs immediate-route": {
+   "delta": [
+    10.5655,
+    4.7951,
+    16.7057
+   ],
+   "question_up": 29,
+   "question_down": 5,
+   "page_up": 24,
+   "page_down": 4
+  }
+ },
+ "files": {
+  "immediate": {
+   "weighted_pct": 10.09899,
+   "median_pct": 10.099248106557964,
+   "max_pct": 10.430485419207926,
+   "mean_bytes": 17374961.525423728
+  },
+  "middle": {
+   "weighted_pct": 10.09899,
+   "median_pct": 10.099248106557964,
+   "max_pct": 10.430485419207926,
+   "mean_bytes": 17374961.525423728
+  },
+  "spaced": {
+   "weighted_pct": 10.09899,
+   "median_pct": 10.099248106557964,
+   "max_pct": 10.430485419207926,
+   "mean_bytes": 17374961.525423728
+  }
+ }
+}

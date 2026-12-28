@@ -1,0 +1,160 @@
+{
+  "raw_sha": "b12df945e384cdcb49ceeb59cbd772113220f51ee71af3b2f1d0807987963923",
+  "source": {
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "torch": "2.9.1+cu128",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "uuid": "ef01d441-985f-50b3-6e64-5d4c3e2def3a",
+    "cuda": "12.8",
+    "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:50:00) [GCC 14.3.0]",
+    "versions": {
+      "transformers": "4.57.6",
+      "pillow": "12.3.0",
+      "numpy": "2.2.6"
+    },
+    "code": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+    "cfg": {
+      "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+      "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "model.safetensors.index.json": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+      "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "weights": {
+      "model-00003-of-00005.safetensors": 3864726424,
+      "model-00005-of-00005.safetensors": 1089994880,
+      "model-00001-of-00005.safetensors": 3900233256,
+      "model-00002-of-00005.safetensors": 3864726320,
+      "model-00004-of-00005.safetensors": 3864733680
+    },
+    "dtype": "torch.bfloat16",
+    "script": "2e665dbe49898827fab82b1fc0e8a5512e617e42de113c1279105cfb30574363",
+    "engine": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+    "alc": "31c9eeacf55f85300701c2026b2473286ebb60ad85734b8b3267ebdc12da14d1",
+    "packed": "63debbd76a4d85cda9f70984260c8c50e656faa58cdafe99dac35771ca41260a",
+    "argv": [
+      "benchmark.py",
+      "Latency1",
+      "two32.json",
+      "10",
+      "5"
+    ]
+  },
+  "paired": {
+    "m1-route_vs_m1-all": {
+      "same_length": 9,
+      "total_pct": 0.40890808788526245,
+      "same_length_ms_pct": 0.3172155007991728,
+      "ttft_pct": 1.175575797834305,
+      "address_pct": -36.82683121295494
+    },
+    "m1-route_vs_two64-all": {
+      "same_length": 9,
+      "total_pct": 1.0725257677898115,
+      "same_length_ms_pct": 1.0426615107924864,
+      "ttft_pct": 2.072818058354009,
+      "address_pct": -47.09832893734352
+    },
+    "twelve-route_vs_twelve-all": {
+      "same_length": 10,
+      "total_pct": 0.39103800148804213,
+      "same_length_ms_pct": 0.39103800148804213,
+      "ttft_pct": 1.3799970117156501,
+      "address_pct": -51.67829764424495
+    },
+    "twelve-all_vs_full-all": {
+      "same_length": 9,
+      "total_pct": 0.01670528914426428,
+      "same_length_ms_pct": -0.06827191212871453,
+      "ttft_pct": 0.19031928591558556,
+      "address_pct": -38.67075000037951
+    }
+  },
+  "median": {
+    "flat-no_bias": {
+      "ttft": 42.208734492305666,
+      "ms": 243.21445950772613,
+      "peak_increment": 35.345947265625,
+      "peak": 14585.397216796875,
+      "logical": 50414.0,
+      "file": 14.772811889648438,
+      "address": 14.772674560546875,
+      "load": 21.71494602225721
+    },
+    "full-all": {
+      "ttft": 42.155678500421345,
+      "ms": 243.83150399080478,
+      "peak_increment": 56.818359375,
+      "peak": 14616.10498046875,
+      "logical": 84448.0,
+      "file": 24.093399047851562,
+      "address": 24.09326171875,
+      "load": 54.68467000173405
+    },
+    "m1-all": {
+      "ttft": 42.53728047478944,
+      "ms": 245.24527549510822,
+      "peak_increment": 56.874755859375,
+      "peak": 14614.383056640625,
+      "logical": 68614.0,
+      "file": 22.319530487060547,
+      "address": 22.328121185302734,
+      "load": 12.188715016236529
+    },
+    "m1-route": {
+      "ttft": 43.014788010623306,
+      "ms": 245.91457800124772,
+      "peak_increment": 74.701904296875,
+      "peak": 14632.34130859375,
+      "logical": 39208.0,
+      "file": 22.319530487060547,
+      "address": 14.056835174560547,
+      "load": 9.642213030019775
+    },
+    "short-route": {
+      "ttft": 43.36641699774191,
+      "ms": 248.2810860092286,
+      "peak_increment": 74.701904296875,
+      "peak": 14626.737548828125,
+      "logical": 39208.0,
+      "file": 16.728038787841797,
+      "address": 14.20977783203125,
+      "load": 7.477666484192014
+    },
+    "twelve-all": {
+      "ttft": 42.22977353492752,
+      "ms": 243.50857501849532,
+      "peak_increment": 57.14501953125,
+      "peak": 14607.1767578125,
+      "logical": 50518.0,
+      "file": 14.776351928710938,
+      "address": 14.776214599609375,
+      "load": 19.51804998680018
+    },
+    "twelve-route": {
+      "ttft": 42.849187477258965,
+      "ms": 244.28133250330575,
+      "peak_increment": 74.77294921875,
+      "peak": 14624.85546875,
+      "logical": 21112.0,
+      "file": 14.776351928710938,
+      "address": 7.1184844970703125,
+      "load": 6.710663990816101
+    },
+    "two64-all": {
+      "ttft": 42.13932002312504,
+      "ms": 243.58422998921014,
+      "peak_increment": 56.818359375,
+      "peak": 14618.6787109375,
+      "logical": 84448.0,
+      "file": 26.667129516601562,
+      "address": 26.6669921875,
+      "load": 138.95952451275662
+    }
+  },
+  "n": 10,
+  "mismatch_steps": 400
+}

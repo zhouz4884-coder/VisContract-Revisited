@@ -1,0 +1,134 @@
+{
+  "inputs": {
+    "onebatch_items.csv": "7bcaa18244dba92e40709630e352b5e3a09ee44f25b41c2b088c048ea6374ba4",
+    "patch_doc.csv": "56d7964c1a9efc6c84f31cc187590f77a5b688e34a6d15c408ce8c48471429a5",
+    "patch_text.csv": "05132fa6dc9f4d8e0d64b30f41a93c14ddf8a603978c6865180cc05e6098a391"
+  },
+  "resamples": 10000,
+  "seed": 20261227,
+  "order": "lexicographic by string image ID, matching the patch aggregation",
+  "doc": {
+    "n_items": 59,
+    "n_pages": 59,
+    "effects": {
+      "E": {
+        "estimate": 1.2958156779661016,
+        "lower": 0.43193193855932205,
+        "upper": 2.2341234110169492,
+        "positive_items": 34,
+        "negative_items": 25
+      },
+      "forward": {
+        "estimate": 0.628177966101695,
+        "lower": 0.21927966101694915,
+        "upper": 1.0677966101694916,
+        "positive_items": 39,
+        "negative_items": 16
+      },
+      "reverse": {
+        "estimate": 0.2711864406779661,
+        "lower": 0.0847457627118644,
+        "upper": 0.4703389830508475,
+        "positive_items": 36,
+        "negative_items": 21
+      },
+      "symmetric_read": {
+        "estimate": 0.4496822033898305,
+        "lower": 0.1843220338983051,
+        "upper": 0.7314618644067796,
+        "positive_items": 41,
+        "negative_items": 17
+      },
+      "fixed_increment_state": {
+        "estimate": 0.8461334745762712,
+        "lower": 0.15066207627118647,
+        "upper": 1.5995762711864407,
+        "positive_items": 31,
+        "negative_items": 26
+      },
+      "forward_minus_reverse": {
+        "estimate": 0.3569915254237288,
+        "lower": 0.01586334745762714,
+        "upper": 0.7351694915254238,
+        "positive_items": 27,
+        "negative_items": 27
+      },
+      "C_minus_shift": {
+        "estimate": 0.06991525423728813,
+        "lower": -0.3972457627118644,
+        "upper": 0.5497881355932204,
+        "positive_items": 30,
+        "negative_items": 27
+      },
+      "transfer_KL_difference": {
+        "estimate": 0.3273705128280414,
+        "lower": 0.1664383658954787,
+        "upper": 0.5502843926812154,
+        "positive_items": 48,
+        "negative_items": 11
+      }
+    }
+  },
+  "text": {
+    "n_items": 96,
+    "n_pages": 48,
+    "effects": {
+      "E": {
+        "estimate": 0.978973388671875,
+        "lower": 0.2930508931477865,
+        "upper": 1.69373779296875,
+        "positive_items": 56,
+        "negative_items": 36
+      },
+      "forward": {
+        "estimate": -0.021484375,
+        "lower": -0.35353190104166665,
+        "upper": 0.3001302083333333,
+        "positive_items": 43,
+        "negative_items": 48
+      },
+      "reverse": {
+        "estimate": -0.25390625,
+        "lower": -0.49220377604166665,
+        "upper": -0.028645833333333332,
+        "positive_items": 37,
+        "negative_items": 53
+      },
+      "symmetric_read": {
+        "estimate": -0.1376953125,
+        "lower": -0.4134114583333333,
+        "upper": 0.12696126302083321,
+        "positive_items": 42,
+        "negative_items": 48
+      },
+      "fixed_increment_state": {
+        "estimate": 1.116668701171875,
+        "lower": 0.5521209716796875,
+        "upper": 1.7112480163574215,
+        "positive_items": 60,
+        "negative_items": 29
+      },
+      "forward_minus_reverse": {
+        "estimate": 0.232421875,
+        "lower": 0.061197916666666664,
+        "upper": 0.4069010416666667,
+        "positive_items": 51,
+        "negative_items": 38
+      },
+      "C_minus_shift": {
+        "estimate": -0.224609375,
+        "lower": -0.6451822916666666,
+        "upper": 0.1744954427083331,
+        "positive_items": 48,
+        "negative_items": 47
+      },
+      "transfer_KL_difference": {
+        "estimate": 0.07190051689544198,
+        "lower": -0.04532130963061399,
+        "upper": 0.21345047586653054,
+        "positive_items": 62,
+        "negative_items": 34
+      }
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+ "inputs": {
+  "HoldA": "a8a7d13be0fcbe06dbbf0348aa6b51d7e96a99f0909780eada2529d8aaaae8de",
+  "HoldB": "e6b77b810c8f4063437d4576d746d6965448e9da62f67323f11de24259af84e6",
+  "ConfirmBF": "54c3db9fa230635feccbefc60995395d95f241b4cf7d7df6a26aa3f4de080999"
+ },
+ "n": 192,
+ "pages": 96,
+ "quality": {
+  "bf16": {
+   "mean": 88.2812,
+   "exact": null,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "flat-no_bias": {
+   "mean": 85.4167,
+   "exact": null,
+   "logical_frac": 0.596534,
+   "truncated": 0
+  },
+  "full-all": {
+   "mean": 86.25,
+   "exact": null,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "long-route": {
+   "mean": 86.9271,
+   "exact": null,
+   "logical_frac": 0.464474,
+   "truncated": 0
+  },
+  "m0-all": {
+   "mean": 86.6146,
+   "exact": null,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "m1-all": {
+   "mean": 86.7708,
+   "exact": null,
+   "logical_frac": 0.812566,
+   "truncated": 0
+  },
+  "m1-fixed": {
+   "mean": 82.2396,
+   "exact": null,
+   "logical_frac": 0.464474,
+   "truncated": 0
+  },
+  "m1-route": {
+   "mean": 85.625,
+   "exact": null,
+   "logical_frac": 0.464474,
+   "truncated": 0
+  },
+  "short-route": {
+   "mean": 83.125,
+   "exact": null,
+   "logical_frac": 0.464474,
+   "truncated": 0
+  },
+  "twelve-all": {
+   "mean": 84.375,
+   "exact": null,
+   "logical_frac": 0.598441,
+   "truncated": 0
+  },
+  "twelve-no_bias": {
+   "mean": 84.7396,
+   "exact": null,
+   "logical_frac": 0.598441,
+   "truncated": 0
+  },
+  "twelve-route": {
+   "mean": 84.5833,
+   "exact": null,
+   "logical_frac": 0.250348,
+   "truncated": 0
+  }
+ },
+ "comparisons": {
+  "m1-route vs m1-fixed": {
+   "delta": [
+    3.3854,
+    -0.8333,
+    7.8125
+   ],
+   "question_up": 17,
+   "question_down": 8,
+   "page_up": 15,
+   "page_down": 8
+  },
+  "m1-route vs m1-all": {
+   "delta": [
+    -1.1458,
+    -3.3854,
+    0.7812
+   ],
+   "question_up": 4,
+   "question_down": 5,
+   "page_up": 4,
+   "page_down": 5
+  },
+  "m1-route vs m0-all": {
+   "delta": [
+    -0.9896,
+    -3.3333,
+    1.0938
+   ],
+   "question_up": 4,
+   "question_down": 5,
+   "page_up": 4,
+   "page_down": 5
+  },
+  "m1-route vs short-route": {
+   "delta": [
+    2.5,
+    -1.3021,
+    6.25
+   ],
+   "question_up": 14,
+   "question_down": 7,
+   "page_up": 13,
+   "page_down": 7
+  },
+  "m1-route vs long-route": {
+   "delta": [
+    -1.3021,
+    -3.6458,
+    0.7292
+   ],
+   "question_up": 3,
+   "question_down": 5,
+   "page_up": 3,
+   "page_down": 5
+  },
+  "m1-route vs bf16": {
+   "delta": [
+    -2.6562,
+    -5.625,
+    0.0521
+   ],
+   "question_up": 4,
+   "question_down": 9,
+   "page_up": 4,
+   "page_down": 9
+  },
+  "twelve-route vs twelve-all": {
+   "delta": [
+    0.2083,
+    -1.7187,
+    2.0312
+   ],
+   "question_up": 5,
+   "question_down": 2,
+   "page_up": 5,
+   "page_down": 2
+  },
+  "twelve-all vs flat-no_bias": {
+   "delta": [
+    -1.0417,
+    -4.9479,
+    2.8125
+   ],
+   "question_up": 8,
+   "question_down": 15,
+   "page_up": 8,
+   "page_down": 14
+  },
+  "twelve-all vs twelve-no_bias": {
+   "delta": [
+    -0.3646,
+    -3.2292,
+    2.4479
+   ],
+   "question_up": 5,
+   "question_down": 7,
+   "page_up": 5,
+   "page_down": 7
+  },
+  "twelve-all vs bf16": {
+   "delta": [
+    -3.9062,
+    -6.9271,
+    -1.25
+   ],
+   "question_up": 2,
+   "question_down": 12,
+   "page_up": 2,
+   "page_down": 12
+  },
+  "twelve-all vs m1-route": {
+   "delta": [
+    -1.25,
+    -4.2708,
+    1.6667
+   ],
+   "question_up": 7,
+   "question_down": 12,
+   "page_up": 7,
+   "page_down": 12
+  },
+  "twelve-all vs m0-all": {
+   "delta": [
+    -2.2396,
+    -5.2083,
+    0.5729
+   ],
+   "question_up": 5,
+   "question_down": 10,
+   "page_up": 5,
+   "page_down": 10
+  },
+  "twelve-all vs full-all": {
+   "delta": [
+    -1.875,
+    -4.4792,
+    0.4688
+   ],
+   "question_up": 4,
+   "question_down": 8,
+   "page_up": 4,
+   "page_down": 8
+  },
+  "short-route vs m1-fixed": {
+   "delta": [
+    0.8854,
+    -1.7187,
+    3.5937
+   ],
+   "question_up": 6,
+   "question_down": 5,
+   "page_up": 6,
+   "page_down": 5
+  },
+  "long-route vs m1-fixed": {
+   "delta": [
+    4.6875,
+    1.0938,
+    8.5417
+   ],
+   "question_up": 16,
+   "question_down": 4,
+   "page_up": 14,
+   "page_down": 4
+  },
+  "long-route vs m0-all": {
+   "delta": [
+    0.3125,
+    -1.875,
+    2.3958
+   ],
+   "question_up": 6,
+   "question_down": 3,
+   "page_up": 6,
+   "page_down": 3
+  },
+  "long-route vs short-route": {
+   "delta": [
+    3.8021,
+    0.7292,
+    7.0833
+   ],
+   "question_up": 14,
+   "question_down": 4,
+   "page_up": 13,
+   "page_down": 4
+  },
+  "long-route vs bf16": {
+   "delta": [
+    -1.3542,
+    -3.9583,
+    0.9909
+   ],
+   "question_up": 4,
+   "question_down": 6,
+   "page_up": 4,
+   "page_down": 6
+  },
+  "long-route vs m1-all": {
+   "delta": [
+    0.1563,
+    -1.9792,
+    2.1875
+   ],
+   "question_up": 5,
+   "question_down": 3,
+   "page_up": 5,
+   "page_down": 3
+  }
+ },
+ "files": {
+  "m1": {
+   "weighted_pct": 14.44063,
+   "median_pct": 14.536341526328728,
+   "max_pct": 15.769355165696897,
+   "mean_bytes": 8166370.9375
+  },
+  "long": {
+   "weighted_pct": 12.58847,
+   "median_pct": 12.686650366477634,
+   "max_pct": 13.944766481908776,
+   "mean_bytes": 7118950.9375
+  },
+  "short": {
+   "weighted_pct": 11.10675,
+   "median_pct": 11.206897438596759,
+   "max_pct": 12.485095534878278,
+   "mean_bytes": 6281014.9375
+  },
+  "m0": {
+   "weighted_pct": 17.03365,
+   "median_pct": 17.12590915012026,
+   "max_pct": 18.323779323000267,
+   "mean_bytes": 9632758.9375
+  },
+  "twelve": {
+   "weighted_pct": 9.94146,
+   "median_pct": 10.05220694669644,
+   "max_pct": 11.325669224852863,
+   "mean_bytes": 5622028.666666667
+  },
+  "flat": {
+   "weighted_pct": 9.93346,
+   "median_pct": 10.046135433501611,
+   "max_pct": 11.318354149946495,
+   "mean_bytes": 5617504.0
+  },
+  "full": {
+   "weighted_pct": 15.48699,
+   "median_pct": 15.590709199194059,
+   "max_pct": 16.816364449571964,
+   "mean_bytes": 8758100.666666666
+  }
+ }
+}

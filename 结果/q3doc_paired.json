@@ -1,0 +1,167 @@
+{
+ "inputs": {
+  "Q3DA": "09112943f37398c676a43507324251c174e2dd1b885551f1f6a6a0d4fe1e3913"
+ },
+ "n": 59,
+ "pages": 59,
+ "quality": {
+  "00": {
+   "mean": 68.7928,
+   "exact": 35,
+   "logical_frac": 0.722222,
+   "truncated": 7
+  },
+  "01": {
+   "mean": 87.3596,
+   "exact": 45,
+   "logical_frac": 0.861111,
+   "truncated": 0
+  },
+  "10": {
+   "mean": 84.2331,
+   "exact": 43,
+   "logical_frac": 0.861111,
+   "truncated": 2
+  },
+  "cold": {
+   "mean": 84.1675,
+   "exact": 43,
+   "logical_frac": 0.250095,
+   "truncated": 0
+  },
+  "duplicate": {
+   "mean": 86.4274,
+   "exact": 46,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "early": {
+   "mean": 88.1223,
+   "exact": 47,
+   "logical_frac": 0.645878,
+   "truncated": 0
+  },
+  "fixed": {
+   "mean": 67.6306,
+   "exact": 30,
+   "logical_frac": 0.458402,
+   "truncated": 0
+  },
+  "full": {
+   "mean": 86.4274,
+   "exact": 46,
+   "logical_frac": 1.0,
+   "truncated": 0
+  },
+  "long": {
+   "mean": 87.4704,
+   "exact": 44,
+   "logical_frac": 0.458402,
+   "truncated": 0
+  },
+  "m1": {
+   "mean": 86.9528,
+   "exact": 45,
+   "logical_frac": 0.458402,
+   "truncated": 0
+  },
+  "short": {
+   "mean": 81.2808,
+   "exact": 41,
+   "logical_frac": 0.458402,
+   "truncated": 0
+  },
+  "static": {
+   "mean": 68.6919,
+   "exact": 29,
+   "logical_frac": 0.250095,
+   "truncated": 0
+  },
+  "thin": {
+   "mean": 87.4919,
+   "exact": 45,
+   "logical_frac": 0.812524,
+   "truncated": 0
+  }
+ },
+ "comparisons": {
+  "m1 vs fixed": {
+   "delta": [
+    19.3222,
+    9.492,
+    29.3569
+   ],
+   "question_up": 22,
+   "question_down": 3,
+   "page_up": 22,
+   "page_down": 3
+  },
+  "m1 vs thin": {
+   "delta": [
+    -0.5391,
+    -5.2104,
+    4.339
+   ],
+   "question_up": 1,
+   "question_down": 2,
+   "page_up": 1,
+   "page_down": 2
+  },
+  "m1 vs full": {
+   "delta": [
+    0.5254,
+    -2.661,
+    4.661
+   ],
+   "question_up": 1,
+   "question_down": 2,
+   "page_up": 1,
+   "page_down": 2
+  },
+  "m1 vs short": {
+   "delta": [
+    5.672,
+    -1.5366,
+    13.4002
+   ],
+   "question_up": 7,
+   "question_down": 3,
+   "page_up": 7,
+   "page_down": 3
+  },
+  "m1 vs long": {
+   "delta": [
+    -0.5176,
+    -2.2373,
+    0.5106
+   ],
+   "question_up": 2,
+   "question_down": 1,
+   "page_up": 2,
+   "page_down": 1
+  },
+  "m1 vs early": {
+   "delta": [
+    -1.1695,
+    -3.0847,
+    0.0
+   ],
+   "question_up": 0,
+   "question_down": 2,
+   "page_up": 0,
+   "page_down": 2
+  },
+  "full vs 00": {
+   "delta": [
+    17.6346,
+    8.1099,
+    27.7681
+   ],
+   "question_up": 17,
+   "question_down": 2,
+   "page_up": 17,
+   "page_down": 2
+  }
+ },
+ "files": {}
+}
