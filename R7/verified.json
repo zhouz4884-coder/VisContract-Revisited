@@ -1,0 +1,154 @@
+{
+ "utc": "2026-12-28T05:12:30Z",
+ "receipt": "6bb0c746dd986ed8c100fac959b268e64cf7f832ccb906a53cb0094eee4da958",
+ "registered": {
+  "AccessB": {
+   "sha": "a5c82cde97a9c6eb4902bb28b981210d49c68a54ce4e0778b9a9b3da7791caf6",
+   "n": 192
+  },
+  "AccessE": {
+   "sha": "d4fdcb8d78adda3448fe8f72cec4ff69617f82a1fa5572306894a615078e844c",
+   "n": 192
+  },
+  "AccessM": {
+   "sha": "cee1ba4eead0bae35fb9803903cb01c17e4c440ee9840b28f36f95930c31dfcf",
+   "n": 192
+  },
+  "AccessN": {
+   "sha": "28514296bedcdeb1575d2aa21acfc6c44108b77bad84a3d2b71921f3b94e24ff",
+   "n": 192
+  },
+  "BuildB": {
+   "sha": "7cbf4fb62f2e0fa48b83a1977edc8bbeda776e1d1942ef36e0b2831e08f133b8",
+   "n": 96
+  },
+  "BuildE": {
+   "sha": "ea9ca3d87334257da812ba81df9c65a51cf9f7ce32021e1e7b219d7c6affb3e3",
+   "n": 96
+  },
+  "BuildM": {
+   "sha": "21bd8d5b1981733ca4b0542b7661500ddeb820eaebffa937cbb4dc35efd6756c",
+   "n": 96
+  },
+  "BuildN": {
+   "sha": "fd109f2df21008df3666ba2beae7610c9d818f97fdae52a0c26cec088d87fc93",
+   "n": 96
+  },
+  "CheckB": {
+   "sha": "499bdc5525dc69c7675a74a7a785f354e1bb9fcb957029b064fc7facf30b2900",
+   "n": 96
+  },
+  "CheckE": {
+   "sha": "06b632f956e911b822d7e2971293797d46ae20c447e52519908386024684de9c",
+   "n": 96
+  },
+  "CheckM": {
+   "sha": "318d2837591f4ca2b2853d12cffa344bd9cad2d2352d7f80fe7af97498da0989",
+   "n": 96
+  },
+  "CheckN": {
+   "sha": "d4f59bdf6e5785469363d4188fa513ca14fbf36711606206c5138a82b94b2024",
+   "n": 96
+  },
+  "GateB": {
+   "sha": "6cdeeddcc657fd99aeeeebef7fed7256dc9688866e5cf6138a68ef69705d1bd0",
+   "n": 96
+  },
+  "GateE": {
+   "sha": "05721624a4dfc7da4b741d597f38098924839a680d8a9983694ebe1f7f6fa803",
+   "n": 96
+  },
+  "GateM": {
+   "sha": "9f639997ed9322d29f038364d17c1e7eab62a6b7024a704293ee0392b27e0e7e",
+   "n": 96
+  },
+  "GateN": {
+   "sha": "e8f7be5559ecf4f3d0ea87bf29c04738117c55e99d9009ebb780b8d2d3050668",
+   "n": 96
+  },
+  "PosB": {
+   "sha": "a7bda8b87b5d073ff959714eb261203af0173adaf7228e7fcc507c5ce0487651",
+   "n": 192
+  },
+  "PosE": {
+   "sha": "b190f38f04db992fb073e2ffc84e39d047deb9258e4bf7bf9136dd420a56c4ea",
+   "n": 192
+  },
+  "PosM": {
+   "sha": "b5f1bcb5bad37b042a702310f7936bb0f0f51d976bb935127501f370d045b30d",
+   "n": 192
+  },
+  "PosN": {
+   "sha": "ae2727e15067d8d6cb64204f26f55fd8ec969082cc70c8ae2f46a70ef10bba00",
+   "n": 192
+  },
+  "QuotaB": {
+   "sha": "f31a36a4eefe5f6f653356e5865cdfae8b47531a610a230828805c154c7fb271",
+   "n": 96
+  },
+  "QuotaE": {
+   "sha": "82b632f9ec63967ee8f9de0f83346ea716ea210b65dd0402cde0de0b08ebf9b8",
+   "n": 96
+  },
+  "QuotaM": {
+   "sha": "7a80a231d552532643a95a25ac652ed548dcd1ba3518f5be94bd2bb30f4d8143",
+   "n": 96
+  },
+  "QuotaN": {
+   "sha": "c8ed9a32a0a810b5516b237dd0556e56ac369ba712ee7a9ea12cf38ea7c20580",
+   "n": 96
+  },
+  "SplitB": {
+   "sha": "b60be1a6caf993125e71652a7b09af1937c720263d005e9c7b3a435fe3b3e9ee",
+   "n": 96
+  },
+  "SplitE": {
+   "sha": "99404f31bc50836d4d598a88b0f5ad1ad946e0cb2cc5935f951c7c966a7f493c",
+   "n": 96
+  },
+  "SplitM": {
+   "sha": "b24cf0e743db9445a0da8f24fe968c22903ca998fd7991e30cc06cb0f715892d",
+   "n": 96
+  },
+  "SplitN": {
+   "sha": "c221228e4a47679d8c6f2330ba42c1333aa00093d0f83ad02ad451f7d7400fd3",
+   "n": 96
+  }
+ },
+ "stores": {
+  "N": {
+   "files": 1248,
+   "bytes": 3059719680
+  },
+  "M": {
+   "files": 1248,
+   "bytes": 3059744640
+  },
+  "B": {
+   "files": 1248,
+   "bytes": 1476643584
+  },
+  "E": {
+   "files": 1248,
+   "bytes": 4466487808
+  }
+ },
+ "used": {
+  "Doc_test/score_r6doc.py": "bc8ba091f9c1879c1c00430fec852f41c4a1747aa896214cb0cacc77b8146ae6",
+  "Chart_test/score_r6chart.py": "90a25583e4ab6d9e701f4092069692c5845a9c546e0cf70ee8b6b297c66c8149",
+  "score.py": "5b935c5632a3d29613bed6245cd18608c145da2cc9cef541f996e194fc7f40b4",
+  "CHECKSUMS.sha256": "47f6f906e5ec6f821c14f894ad24c8217540ef42c991ccee736c24a2471cba8b"
+ },
+ "w10": {
+  "LCKV/pilot_ids.json": "6cea7383fb3d674e85d66f6f72b64aac88ac9fa20969fb4a7b013120381d0a57",
+  "LCKV/WSmall.json": "6cb80baf2ce0085f82cf4bda812912815e352dfb1674708da8a976d3398ab2bc",
+  "LCKV/WMain.json": "856a3c10154aee1d54132977a1b22a236409a0efc19edd594dea173edff89f47",
+  "LCKV/WProbe.json": "0a49eadae900b890adb4380ce91cdbe76f3dae23ce7c54b4204b176a1dfc6d16",
+  "LCKV/wiki96.ids.json": "dc385631034a86020e382e48921aa52d60c04941a829437294b7c48a442aa429",
+  "w10/model.safetensors": "6d07eabdbaa1683be0a28d1af9a6495ee3f4201b9d04bd9ab9ac4e831188c9b2",
+  "w10/config.json": "b08d6b6071be4c2d251f3618d1cc3995dbf72c7b99c864f6fdf2d5f3b32a05cd",
+  "w10/tokenizer.json": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+  "WTrial.log": "64037a60aa757367c929c2afccdf364ae3af3073262c696ce78fffb0a58de239"
+ },
+ "uncollected": []
+}

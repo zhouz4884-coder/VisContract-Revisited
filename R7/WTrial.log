@@ -1,0 +1,92 @@
+{
+  "prefix": 20,
+  "suffix": 8,
+  "batch": 2,
+  "sequential_vs_blocked": {
+    "absmax": 4.124641418457031e-05,
+    "kl_max": 1.0450028797486959e-10,
+    "kl_last": 4.715781267735786e-11,
+    "agree": 40,
+    "count": 40
+  },
+  "sequential_vs_native": {
+    "absmax": 12.81326961517334,
+    "kl_max": 4.854250707059567,
+    "kl_last": 0.35113242380096055,
+    "agree": 25,
+    "count": 40
+  },
+  "paper_vs_native": {
+    "absmax": 0.06139039993286133,
+    "kl_max": 3.177224205814285e-05,
+    "kl_last": 1.106853616772946e-05,
+    "agree": 40,
+    "count": 40
+  },
+  "sequential_vs_paper": {
+    "absmax": 12.81326961517334,
+    "kl_max": 4.854250872687245,
+    "kl_last": 0.34898592412114465,
+    "agree": 25,
+    "count": 40
+  },
+  "full_prefix_kv_bytes": 901120,
+  "max_blocked_cache_error": 1.1205673217773438e-05,
+  "suffix_after_native_vs_sequential": {
+    "absmax": 5.491469383239746,
+    "kl_max": 0.44841641692551554,
+    "kl_last": 0.14775599890718744,
+    "agree": 14,
+    "count": 16
+  },
+  "split_vs_whole_blocked": {
+    "absmax": 3.4332275390625e-05,
+    "kl_max": 1.153513457229568e-10,
+    "kl_last": 6.712087207892576e-11,
+    "agree": 16,
+    "count": 16
+  },
+  "interventions": {
+    "16": {
+      "kv_bytes": 864256,
+      "aux_bytes": 2532,
+      "compact_vs_masked": {
+        "absmax": 2.002716064453125e-05,
+        "kl_max": 8.526953579538932e-12,
+        "kl_last": 4.883366957560644e-12,
+        "agree": 16,
+        "count": 16
+      },
+      "dense_vs_compact": {
+        "absmax": 6.828965187072754,
+        "kl_max": 1.5978459073436186,
+        "kl_last": 0.22753866086932026,
+        "agree": 15,
+        "count": 16
+      }
+    },
+    "21": {
+      "kv_bytes": 864256,
+      "aux_bytes": 2532,
+      "compact_vs_masked": {
+        "absmax": 2.3126602172851562e-05,
+        "kl_max": 2.161404102651842e-11,
+        "kl_last": 6.0746780125094885e-12,
+        "agree": 16,
+        "count": 16
+      },
+      "dense_vs_compact": {
+        "absmax": 0.7421472072601318,
+        "kl_max": 0.0017296646061818232,
+        "kl_last": 0.00014280039323681952,
+        "agree": 16,
+        "count": 16
+      }
+    }
+  },
+  "torch": "2.9.1+cu128",
+  "dtype": "torch.float32",
+  "device": "cuda:0",
+  "expected_revision": "28759c8c468bcd9398be648f00e460839ffb8d02",
+  "config_sha": "b08d6b6071be4c2d251f3618d1cc3995dbf72c7b99c864f6fdf2d5f3b32a05cd"
+}
