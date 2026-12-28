@@ -1,0 +1,246 @@
+{
+ "n": 144,
+ "pages": 72,
+ "scores": {
+  "bf16": {
+   "score": 97.53676,
+   "N": 144,
+   "exact": 136,
+   "trunc": 0
+  },
+  "flat_nobias": {
+   "score": 96.91867,
+   "N": 144,
+   "exact": 128,
+   "trunc": 0,
+   "payload_bytes_per_attention": 15517077.333333334,
+   "mean_rows": 50521.333333333336
+  },
+  "spaced-2_route": {
+   "score": 94.71537,
+   "N": 144,
+   "exact": 124,
+   "trunc": 0,
+   "payload_bytes_per_attention": 7168980.888888889,
+   "mean_rows": 21156.86111111111
+  },
+  "stripes-2_route": {
+   "score": 94.11926,
+   "N": 144,
+   "exact": 125,
+   "trunc": 0,
+   "payload_bytes_per_attention": 7309439.555555556,
+   "mean_rows": 21156.86111111111
+  },
+  "stripes-loc_all": {
+   "score": 95.99626,
+   "N": 144,
+   "exact": 129,
+   "trunc": 0,
+   "payload_bytes_per_attention": 15350780.0,
+   "mean_rows": 39290.86111111111
+  },
+  "stripes-loc_route": {
+   "score": 96.15189,
+   "N": 144,
+   "exact": 127,
+   "trunc": 0,
+   "payload_bytes_per_attention": 9819384.444444444,
+   "mean_rows": 21156.86111111111
+  },
+  "stripes-tail_route": {
+   "score": 96.50417,
+   "N": 144,
+   "exact": 129,
+   "trunc": 0,
+   "payload_bytes_per_attention": 8658467.111111112,
+   "mean_rows": 21156.86111111111
+  },
+  "twelve_all": {
+   "score": 95.2896,
+   "N": 144,
+   "exact": 128,
+   "trunc": 0,
+   "payload_bytes_per_attention": 15522982.222222222,
+   "mean_rows": 50624.61111111111
+  },
+  "twelve_route": {
+   "score": 94.4949,
+   "N": 144,
+   "exact": 124,
+   "trunc": 0,
+   "payload_bytes_per_attention": 7485012.888888889,
+   "mean_rows": 21156.86111111111
+  },
+  "wide-loc_route": {
+   "score": 96.13032,
+   "N": 144,
+   "exact": 126,
+   "trunc": 0,
+   "payload_bytes_per_attention": 9819384.444444444,
+   "mean_rows": 21156.86111111111
+  }
+ },
+ "paired": {
+  "stripes-loc_route vs wide-loc_route": {
+   "n": 144,
+   "images": 72,
+   "gap": 0.0216,
+   "ci": [
+    -0.9581,
+    1.0056
+   ],
+   "up": 5,
+   "down": 4,
+   "changed": 15,
+   "first": 1
+  },
+  "stripes-loc_route vs twelve_all": {
+   "n": 144,
+   "images": 72,
+   "gap": 0.8623,
+   "ci": [
+    -1.361,
+    4.3375
+   ],
+   "up": 5,
+   "down": 6,
+   "changed": 14,
+   "first": 5
+  },
+  "stripes-loc_route vs twelve_route": {
+   "n": 144,
+   "images": 72,
+   "gap": 1.657,
+   "ci": [
+    -0.6191,
+    5.0893
+   ],
+   "up": 8,
+   "down": 4,
+   "changed": 19,
+   "first": 5
+  },
+  "stripes-loc_route vs flat_nobias": {
+   "n": 144,
+   "images": 72,
+   "gap": -0.7668,
+   "ci": [
+    -4.0033,
+    2.2257
+   ],
+   "up": 11,
+   "down": 11,
+   "changed": 26,
+   "first": 8
+  },
+  "stripes-loc_route vs bf16": {
+   "n": 144,
+   "images": 72,
+   "gap": -1.3849,
+   "ci": [
+    -3.6336,
+    0.8342
+   ],
+   "up": 2,
+   "down": 11,
+   "changed": 17,
+   "first": 5
+  },
+  "stripes-loc_route vs stripes-tail_route": {
+   "n": 144,
+   "images": 72,
+   "gap": -0.3523,
+   "ci": [
+    -0.856,
+    -0.0109
+   ],
+   "up": 0,
+   "down": 4,
+   "changed": 7,
+   "first": 1
+  },
+  "stripes-loc_route vs stripes-2_route": {
+   "n": 144,
+   "images": 72,
+   "gap": 2.0326,
+   "ci": [
+    -1.4112,
+    6.2048
+   ],
+   "up": 8,
+   "down": 5,
+   "changed": 17,
+   "first": 6
+  },
+  "stripes-loc_route vs stripes-loc_all": {
+   "n": 144,
+   "images": 72,
+   "gap": 0.1556,
+   "ci": [
+    -1.0715,
+    1.847
+   ],
+   "up": 2,
+   "down": 4,
+   "changed": 6,
+   "first": 0
+  },
+  "spaced-2_route vs twelve_all": {
+   "n": 144,
+   "images": 72,
+   "gap": -0.5742,
+   "ci": [
+    -3.621,
+    2.5204
+   ],
+   "up": 6,
+   "down": 12,
+   "changed": 28,
+   "first": 9
+  },
+  "twelve_all vs flat_nobias": {
+   "n": 144,
+   "images": 72,
+   "gap": -1.6291,
+   "ci": [
+    -6.0906,
+    2.054
+   ],
+   "up": 10,
+   "down": 10,
+   "changed": 27,
+   "first": 9
+  }
+ },
+ "file": {
+  "twelve": {
+   "fraction": 0.08909468905052718,
+   "bytes": 15523126.222222222
+  },
+  "flat": {
+   "fraction": 0.08906079805254764,
+   "bytes": 15517221.333333334
+  },
+  "wide-loc": {
+   "fraction": 0.08810633765641591,
+   "bytes": 15350924.0
+  },
+  "stripes-loc": {
+   "fraction": 0.08810633765641591,
+   "bytes": 15350924.0
+  },
+  "stripes-tail": {
+   "fraction": 0.08810633765641591,
+   "bytes": 15350924.0
+  },
+  "stripes-2": {
+   "fraction": 0.07034323045707207,
+   "bytes": 12256026.222222222
+  },
+  "spaced-2": {
+   "fraction": 0.055342063582307977,
+   "bytes": 9642346.222222222
+  }
+ }
+}

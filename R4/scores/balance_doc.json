@@ -1,0 +1,147 @@
+{
+ "n": 118,
+ "pages": 59,
+ "scores": {
+  "abba": {
+   "score": 88.82701,
+   "N": 118,
+   "exact": 97,
+   "trunc": 0
+  },
+  "all2": {
+   "score": 90.33446,
+   "N": 118,
+   "exact": 98,
+   "trunc": 0
+  },
+  "baab": {
+   "score": 88.52233,
+   "N": 118,
+   "exact": 95,
+   "trunc": 0
+  },
+  "even": {
+   "score": 88.0986,
+   "N": 118,
+   "exact": 96,
+   "trunc": 0
+  },
+  "first": {
+   "score": 89.15792,
+   "N": 118,
+   "exact": 98,
+   "trunc": 0
+  },
+  "full": {
+   "score": 90.33446,
+   "N": 118,
+   "exact": 98,
+   "trunc": 0
+  },
+  "last": {
+   "score": 86.83255,
+   "N": 118,
+   "exact": 91,
+   "trunc": 0
+  },
+  "odd": {
+   "score": 87.79594,
+   "N": 118,
+   "exact": 95,
+   "trunc": 0
+  },
+  "qabba": {
+   "score": 81.53605,
+   "N": 118,
+   "exact": 84,
+   "trunc": 0
+  },
+  "qbaab": {
+   "score": 81.43537,
+   "N": 118,
+   "exact": 86,
+   "trunc": 0
+  },
+  "qeven": {
+   "score": 85.30909,
+   "N": 118,
+   "exact": 89,
+   "trunc": 0
+  },
+  "qfirst": {
+   "score": 85.06867,
+   "N": 118,
+   "exact": 90,
+   "trunc": 0
+  },
+  "qlast": {
+   "score": 76.11,
+   "N": 118,
+   "exact": 75,
+   "trunc": 0
+  },
+  "qodd": {
+   "score": 79.31651,
+   "N": 118,
+   "exact": 82,
+   "trunc": 0
+  },
+  "quarter": {
+   "score": 88.43153,
+   "N": 118,
+   "exact": 98,
+   "trunc": 0
+  }
+ },
+ "paired": {
+  "quarter vs full": {
+   "n": 118,
+   "images": 59,
+   "gap": -1.9029,
+   "ci": [
+    -4.9718,
+    0.5265
+   ],
+   "up": 2,
+   "down": 3,
+   "changed": 7,
+   "first": 3
+  },
+  "even vs first": {
+   "n": 118,
+   "images": 59,
+   "gap": -1.0593,
+   "ci": [
+    -2.9661,
+    0.0
+   ],
+   "up": 0,
+   "down": 2,
+   "changed": 9,
+   "first": 7
+  },
+  "odd vs last": {
+   "n": 118,
+   "images": 59,
+   "gap": 0.9634,
+   "ci": [
+    -0.8012,
+    2.8286
+   ],
+   "up": 5,
+   "down": 1,
+   "changed": 14,
+   "first": 6
+  }
+ },
+ "balanced_G": [
+  0.31573299581774145,
+  -0.16192493946731254,
+  0.9300022011886419
+ ],
+ "qbalanced_G": [
+  1.3099194715160956,
+  -0.4498711184477288,
+  3.1833327988667466
+ ]
+}

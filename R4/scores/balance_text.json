@@ -1,0 +1,147 @@
+{
+ "n": 96,
+ "pages": 48,
+ "scores": {
+  "abba": {
+   "score": 80.52083,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "all2": {
+   "score": 84.89583,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "baab": {
+   "score": 83.02083,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "even": {
+   "score": 81.5625,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "first": {
+   "score": 82.60417,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "full": {
+   "score": 84.89583,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "last": {
+   "score": 81.25,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "odd": {
+   "score": 82.29167,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "qabba": {
+   "score": 80.3125,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "qbaab": {
+   "score": 81.14583,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "qeven": {
+   "score": 82.29167,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "qfirst": {
+   "score": 85.3125,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "qlast": {
+   "score": 80.72917,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "qodd": {
+   "score": 82.5,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "quarter": {
+   "score": 81.5625,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  }
+ },
+ "paired": {
+  "quarter vs full": {
+   "n": 96,
+   "images": 48,
+   "gap": -3.3333,
+   "ci": [
+    -8.3333,
+    1.5625
+   ],
+   "up": 2,
+   "down": 8,
+   "changed": 12,
+   "first": 6
+  },
+  "even vs first": {
+   "n": 96,
+   "images": 48,
+   "gap": -1.0417,
+   "ci": [
+    -3.125,
+    0.0
+   ],
+   "up": 0,
+   "down": 1,
+   "changed": 8,
+   "first": 5
+  },
+  "odd vs last": {
+   "n": 96,
+   "images": 48,
+   "gap": 1.0417,
+   "ci": [
+    0.0,
+    3.125
+   ],
+   "up": 1,
+   "down": 0,
+   "changed": 9,
+   "first": 3
+  }
+ },
+ "balanced_G": [
+  -0.078125,
+  -1.2760416666666667,
+  1.3020833333333333
+ ],
+ "qbalanced_G": [
+  -1.4583333333333333,
+  -3.0729166666666665,
+  -0.07812500000000006
+ ]
+}

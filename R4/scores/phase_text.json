@@ -1,0 +1,132 @@
+{
+ "n": 96,
+ "pages": 48,
+ "scores": {
+  "AA": {
+   "score": 83.125,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "AB": {
+   "score": 81.77083,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "BA": {
+   "score": 84.58333,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "BAfix": {
+   "score": 82.08333,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "BB": {
+   "score": 83.54167,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "EE": {
+   "score": 82.1875,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "FF": {
+   "score": 83.64583,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "MM": {
+   "score": 82.1875,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "all": {
+   "score": 85.625,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "quarter": {
+   "score": 81.5625,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "repeat": {
+   "score": 85.625,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  },
+  "uniform": {
+   "score": 84.6875,
+   "N": 96,
+   "exact": null,
+   "trunc": 0
+  }
+ },
+ "paired": {
+  "BA vs AB": {
+   "n": 96,
+   "images": 48,
+   "gap": 2.8125,
+   "ci": [
+    -0.3125,
+    6.9792
+   ],
+   "up": 3,
+   "down": 1,
+   "changed": 9,
+   "first": 7
+  },
+  "BA vs uniform": {
+   "n": 96,
+   "images": 48,
+   "gap": -0.1042,
+   "ci": [
+    -2.3958,
+    2.5
+   ],
+   "up": 1,
+   "down": 2,
+   "changed": 5,
+   "first": 3
+  },
+  "BA vs all": {
+   "n": 96,
+   "images": 48,
+   "gap": -1.0417,
+   "ci": [
+    -4.7917,
+    2.9167
+   ],
+   "up": 2,
+   "down": 6,
+   "changed": 12,
+   "first": 8
+  },
+  "BA vs BAfix": {
+   "n": 96,
+   "images": 48,
+   "gap": 2.5,
+   "ci": [
+    -1.7708,
+    6.9792
+   ],
+   "up": 7,
+   "down": 4,
+   "changed": 20,
+   "first": 9
+  }
+ }
+}

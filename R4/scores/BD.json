@@ -1,0 +1,328 @@
+{
+ "name": "BD",
+ "inputsha": "f5354444268322fa64aed2eb0fa9a74d289defda64de50571b9fec1194a68a38",
+ "env": {
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "torch": "2.9.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "uuid": "ef01d441-985f-50b3-6e64-5d4c3e2def3a",
+  "cuda": "12.8",
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:50:00) [GCC 14.3.0]",
+  "versions": {
+   "transformers": "4.57.6",
+   "pillow": "12.3.0",
+   "numpy": "2.2.6"
+  },
+  "code": "5a1e4a9c138db4ba709a9078d266ae5a89a121efe1469d6b00efbb9798703c23",
+  "cfg": {
+   "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+   "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+   "model.safetensors.index.json": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+   "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+   "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+   "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+   "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+   "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "weights": {
+   "model-00003-of-00005.safetensors": 3864726424,
+   "model-00005-of-00005.safetensors": 1089994880,
+   "model-00001-of-00005.safetensors": 3900233256,
+   "model-00002-of-00005.safetensors": 3864726320,
+   "model-00004-of-00005.safetensors": 3864733680
+  },
+  "dtype": "torch.bfloat16",
+  "script": "f9473c4c54d81f58b27d486e003f8c8436fc463c027ace508a6bdaed0cbf69f1",
+  "engine": "b38d8fbdf20c28ff7e72321b6a80824fd906479200f29d6a538ac9eb82dc039a",
+  "argv": [
+   "balanced.py",
+   "BD",
+   "../LB32",
+   "../pair32.json",
+   "doc"
+  ],
+  "extra": "4bcae2a8c22ee0d04f394ca8e265ad0b7ce8a7df1faaafaea591ab591ebc90eb",
+  "window": {
+   "first": [
+    20,
+    21,
+    22,
+    23
+   ],
+   "last": [
+    24,
+    25,
+    26,
+    27
+   ],
+   "even": [
+    20,
+    22,
+    24,
+    26
+   ],
+   "odd": [
+    21,
+    23,
+    25,
+    27
+   ],
+   "abba": [
+    20,
+    23,
+    24,
+    27
+   ],
+   "baab": [
+    21,
+    22,
+    25,
+    26
+   ]
+  }
+ },
+ "summary": {
+  "abba": 88.9137,
+  "all2": 89.2972,
+  "baab": 88.4301,
+  "even": 88.6905,
+  "first": 88.6905,
+  "full": 89.2972,
+  "last": 87.0948,
+  "odd": 88.6533,
+  "qabba": 79.7154,
+  "qbaab": 79.6931,
+  "qeven": 84.6217,
+  "qfirst": 84.3317,
+  "qlast": 76.2395,
+  "qodd": 77.1484,
+  "quarter": 88.9137
+ },
+ "meta": [
+  {
+   "id": "docvqa_044866700434bd5a_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "789dc02d26314a4d7df4ad6022a6af4eef503533510d8f4346cade826feb295f"
+  },
+  {
+   "id": "docvqa_08375c044cd1c32c_q2",
+   "N": 3038,
+   "B": 16,
+   "bytes": 15594768,
+   "sha": "56dc074c6dfc7c20fa29b7a09756e101d121bb05645388648e9066b5077a2803"
+  },
+  {
+   "id": "docvqa_138230270b7beb4b_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "60e1ba52f3afd033a3de82a85f4133e6afe23d810b3f0d8bd3a018dbfcd2ec54"
+  },
+  {
+   "id": "docvqa_1573bc06325873e4_q2",
+   "N": 2990,
+   "B": 16,
+   "bytes": 15376080,
+   "sha": "75ae7b7058ff6f0565fcf1ccf5a825b75c18845e7cdf977348573b0c087f01eb"
+  },
+  {
+   "id": "docvqa_1682c19aa1bca559_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "4e4dc4468fe2e761924cd477359d0bd956607495d98c76e7e8b0727afaef11de"
+  },
+  {
+   "id": "docvqa_1aae92bf016246a3_q2",
+   "N": 3008,
+   "B": 16,
+   "bytes": 15457680,
+   "sha": "b149ebaddf1d1a80371e005653244f21c31f1ec9b9e56e44e5aa2219e0de2f40"
+  },
+  {
+   "id": "docvqa_20a4ff7e030e11b7_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "00148a271ab3dd264d00d6e2b42a286e5ab66c5e0e07004cd530e60ac1168d45"
+  },
+  {
+   "id": "docvqa_263c70ba1de4e2cb_q2",
+   "N": 3038,
+   "B": 16,
+   "bytes": 15594768,
+   "sha": "19d8b06c09aead14da9012acae134185b9949248f61f88b0a179f51e01a073ce"
+  },
+  {
+   "id": "docvqa_2ad674488ef014b7_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "f616a937c0d99c62d680d23a912b4b74c00fa9c3a36e5d092d759e63f92b2d73"
+  },
+  {
+   "id": "docvqa_3dd64582edfe0145_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "f35014e26228b3070369d4b9a980c581dd6dcd2fd7a02e2793035e6683562c27"
+  },
+  {
+   "id": "docvqa_466fe839f29381e9_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "55734e9322ba1484775f7404ff21f982864a565384761dfe33b5449ae7bb805d"
+  },
+  {
+   "id": "docvqa_46ce115717b1a4ab_q2",
+   "N": 2990,
+   "B": 16,
+   "bytes": 15376080,
+   "sha": "32c56a0574cc707ddf68ff8eae0ef28480d8fa429b9268646d256bf0e523ee4e"
+  },
+  {
+   "id": "docvqa_4c78c8e19234a3ab_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "bfc39bd8c5580cfb24ca798c733b75412772ffc4351d1e407b1574fa6436fbf3"
+  },
+  {
+   "id": "docvqa_4cbe7dd0768e4c1e_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "405413daa3159f6c6064df35f003e676659cb60b9f9d2e1d22647b09b8b49fc4"
+  },
+  {
+   "id": "docvqa_54f9f471770cf9f8_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "7d473f1869fbf60734a99e39997b63cbc84eb3a8ba0c7fef2ddbad8d42f2dc09"
+  },
+  {
+   "id": "docvqa_558b55217d833b67_q2",
+   "N": 2990,
+   "B": 16,
+   "bytes": 15376080,
+   "sha": "a5e18c1ac20eac2c502dc0f6c9f5d8f6ac97e4dd20ba2c30dba51a758f244249"
+  },
+  {
+   "id": "docvqa_5674123fab2802ae_q2",
+   "N": 3038,
+   "B": 16,
+   "bytes": 15594768,
+   "sha": "34f43e97ece04ea552832a9f1b961f280d3cf3041c538031b78369a3a6ef87d4"
+  },
+  {
+   "id": "docvqa_58dd3a7e5f30e1bf_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "18a20da1eaa0415b34c19974638b61acef8beba02f6c63aafad2ab412513f0ca"
+  },
+  {
+   "id": "docvqa_5f24fa255810605f_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "285c52afdec086049f43d47b46414e77203fb07965d3ba453ff7618e5b3dc924"
+  },
+  {
+   "id": "docvqa_6273614b76b51df8_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "9e9d7c86981c117c0cccf4896f42ff882143e78aaa4223d5131a2a9108f9adde"
+  },
+  {
+   "id": "docvqa_651487265f3b3c48_q2",
+   "N": 2990,
+   "B": 16,
+   "bytes": 15376080,
+   "sha": "7698dec90d08dbac68f366c19b05e5d666a1deb59d2a2b9bd485f52660fcfb9e"
+  },
+  {
+   "id": "docvqa_6ab83747204d0391_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "243f8e48f71c4fa03ead007387b2abddbaaeb6ebdf01e2009c91b9ce722b7187"
+  },
+  {
+   "id": "docvqa_6dc4b5ff618fed1e_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "5a112f540ef17859f3d16d47faed321527c1d5a2b3092688a43237144dd2fdbb"
+  },
+  {
+   "id": "docvqa_777741535641a150_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "5d0bb57fecb5db7e6390929951ad10951d8f7f0226712dfdf430714776b49800"
+  },
+  {
+   "id": "docvqa_7b4570241d82d037_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "2b372f97e2758143231483c34792f54e41ed8805b47602fe2528cf0d67c763e6"
+  },
+  {
+   "id": "docvqa_7ffcad0a7b2c4be2_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "66aefef4c8fce764f1cb1258e18802138d97e9ed73a37c71918b2b7c4df49752"
+  },
+  {
+   "id": "docvqa_8212eeeefe9e6326_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "b6b6c9d3000cb7633b1c38c91242b558135370649f34f375d10e7673be501929"
+  },
+  {
+   "id": "docvqa_84f29281985341b8_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "e6eb999e79815a90a01b503a9aad1c93cb82356df04114976f3ec0d2a054b89f"
+  },
+  {
+   "id": "docvqa_863b74fb24a81635_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "00b52d92459cdee6508c0da8e812e878c210626c3d6affcb1d51a80074b878f2"
+  },
+  {
+   "id": "docvqa_871eb362757346ea_q2",
+   "N": 2976,
+   "B": 16,
+   "bytes": 15311888,
+   "sha": "3b136311fc1ac144f1d4ba4dd6af82ff7d83ea8651c869c7a0974dda0d4368fe"
+  },
+  {
+   "id": "docvqa_8868508d7f6d3a45_q2",
+   "N": 3024,
+   "B": 16,
+   "bytes": 15530576,
+   "sha": "4f55eeee58528c1834dd595b992d72b52ee93200c103fd0dfd95f1daf6e76581"
+  },
+  {
+   "id": "docvqa_8eaadcd6b4d0e86b_q2",
+   "N": 3008,
+   "B": 16,
+   "bytes": 15457680,
+   "sha": "7b7a87ebb48e4367a528aa5c5a92b60c237f4d6e1addfd38cd3eb77bfe3a6daf"
+  }
+ ],
+ "questions": 64
+}

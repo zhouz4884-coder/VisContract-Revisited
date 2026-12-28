@@ -1,0 +1,90 @@
+{
+ "n": 177,
+ "pages": 59,
+ "scores": {
+  "fit-all": {
+   "score": 87.57136,
+   "N": 177,
+   "exact": 144,
+   "trunc": 0
+  },
+  "fit-route": {
+   "score": 85.79948,
+   "N": 177,
+   "exact": 139,
+   "trunc": 0
+  },
+  "fitK-all": {
+   "score": 89.0024,
+   "N": 177,
+   "exact": 146,
+   "trunc": 0
+  },
+  "fitV-all": {
+   "score": 86.93836,
+   "N": 177,
+   "exact": 141,
+   "trunc": 0
+  },
+  "twelve-all": {
+   "score": 88.87246,
+   "N": 177,
+   "exact": 143,
+   "trunc": 0
+  }
+ },
+ "paired": {
+  "fit-all vs twelve-all": {
+   "n": 177,
+   "images": 59,
+   "gap": -1.3011,
+   "ci": [
+    -5.9419,
+    3.2159
+   ],
+   "up": 12,
+   "down": 11,
+   "changed": 37,
+   "first": 177
+  },
+  "fit-route vs twelve-all": {
+   "n": 177,
+   "images": 59,
+   "gap": -3.073,
+   "ci": [
+    -7.4635,
+    1.0762
+   ],
+   "up": 10,
+   "down": 15,
+   "changed": 41,
+   "first": 177
+  },
+  "fitK-all vs twelve-all": {
+   "n": 177,
+   "images": 59,
+   "gap": 0.1299,
+   "ci": [
+    -2.8903,
+    3.374
+   ],
+   "up": 10,
+   "down": 6,
+   "changed": 29,
+   "first": 177
+  },
+  "fitV-all vs twelve-all": {
+   "n": 177,
+   "images": 59,
+   "gap": -1.9341,
+   "ci": [
+    -4.0506,
+    -0.1452
+   ],
+   "up": 4,
+   "down": 6,
+   "changed": 18,
+   "first": 177
+  }
+ }
+}

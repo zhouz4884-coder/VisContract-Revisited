@@ -1,0 +1,96 @@
+{
+ "n": 96,
+ "pages": 48,
+ "scores": {
+  "bf": {
+   "score": 82.07209,
+   "N": 96,
+   "exact": 72,
+   "trunc": 0
+  },
+  "center": {
+   "score": 56.75292,
+   "N": 96,
+   "exact": 45,
+   "trunc": 3
+  },
+  "copy": {
+   "score": 56.75292,
+   "N": 96,
+   "exact": 45,
+   "trunc": 3
+  },
+  "high": {
+   "score": 72.96924,
+   "N": 96,
+   "exact": 61,
+   "trunc": 0
+  },
+  "manual": {
+   "score": 59.40458,
+   "N": 96,
+   "exact": 46,
+   "trunc": 1
+  },
+  "mask417": {
+   "score": 41.49198,
+   "N": 96,
+   "exact": 30,
+   "trunc": 6
+  }
+ },
+ "paired": {
+  "center vs manual": {
+   "n": 96,
+   "images": 48,
+   "gap": -2.6517,
+   "ci": [
+    -8.9738,
+    3.688
+   ],
+   "up": 5,
+   "down": 11,
+   "changed": 35,
+   "first": 25
+  },
+  "mask417 vs manual": {
+   "n": 96,
+   "images": 48,
+   "gap": -17.9126,
+   "ci": [
+    -26.8718,
+    -9.4013
+   ],
+   "up": 8,
+   "down": 33,
+   "changed": 70,
+   "first": 50
+  },
+  "center vs mask417": {
+   "n": 96,
+   "images": 48,
+   "gap": 15.2609,
+   "ci": [
+    7.239,
+    23.1828
+   ],
+   "up": 28,
+   "down": 6,
+   "changed": 64,
+   "first": 44
+  },
+  "high vs bf": {
+   "n": 96,
+   "images": 48,
+   "gap": -9.1029,
+   "ci": [
+    -16.2412,
+    -2.8832
+   ],
+   "up": 1,
+   "down": 15,
+   "changed": 25,
+   "first": 18
+  }
+ }
+}

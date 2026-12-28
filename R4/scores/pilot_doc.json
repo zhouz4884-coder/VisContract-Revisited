@@ -1,0 +1,137 @@
+{
+ "n": 59,
+ "pages": 59,
+ "scores": {
+  "all2": {
+   "score": 85.17806,
+   "N": 59,
+   "exact": 44,
+   "trunc": 0
+  },
+  "boost": {
+   "score": 82.88021,
+   "N": 59,
+   "exact": 44,
+   "trunc": 0
+  },
+  "decode": {
+   "score": 84.80849,
+   "N": 59,
+   "exact": 45,
+   "trunc": 0
+  },
+  "front": {
+   "score": 77.70365,
+   "N": 59,
+   "exact": 42,
+   "trunc": 0
+  },
+  "full": {
+   "score": 85.17806,
+   "N": 59,
+   "exact": 44,
+   "trunc": 0
+  },
+  "last": {
+   "score": 77.17734,
+   "N": 59,
+   "exact": 41,
+   "trunc": 0
+  },
+  "mid": {
+   "score": 80.53488,
+   "N": 59,
+   "exact": 43,
+   "trunc": 0
+  },
+  "prefill": {
+   "score": 83.82213,
+   "N": 59,
+   "exact": 44,
+   "trunc": 0
+  },
+  "qfront": {
+   "score": 68.54143,
+   "N": 59,
+   "exact": 28,
+   "trunc": 0
+  },
+  "qlast": {
+   "score": 73.53657,
+   "N": 59,
+   "exact": 32,
+   "trunc": 0
+  },
+  "qmid": {
+   "score": 74.90973,
+   "N": 59,
+   "exact": 37,
+   "trunc": 0
+  },
+  "qspaced": {
+   "score": 78.08504,
+   "N": 59,
+   "exact": 38,
+   "trunc": 0
+  },
+  "quarter": {
+   "score": 83.98525,
+   "N": 59,
+   "exact": 45,
+   "trunc": 0
+  },
+  "quarter_late": {
+   "score": 78.79558,
+   "N": 59,
+   "exact": 41,
+   "trunc": 0
+  },
+  "spaced": {
+   "score": 80.9618,
+   "N": 59,
+   "exact": 43,
+   "trunc": 0
+  }
+ },
+ "paired": {
+  "quarter vs full": {
+   "n": 59,
+   "images": 59,
+   "gap": -1.1928,
+   "ci": [
+    -4.0036,
+    0.8266
+   ],
+   "up": 2,
+   "down": 2,
+   "changed": 7,
+   "first": 2
+  },
+  "spaced vs front": {
+   "n": 59,
+   "images": 59,
+   "gap": 3.2581,
+   "ci": [
+    -4.8807,
+    11.4648
+   ],
+   "up": 7,
+   "down": 3,
+   "changed": 11,
+   "first": 7
+  },
+  "qspaced vs qfront": {
+   "n": 59,
+   "images": 59,
+   "gap": 9.5436,
+   "ci": [
+    3.3947,
+    16.7166
+   ],
+   "up": 18,
+   "down": 3,
+   "changed": 27,
+   "first": 7
+  }
+ }
+}

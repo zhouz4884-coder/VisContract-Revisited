@@ -1,0 +1,185 @@
+{
+ "n": 118,
+ "pages": 59,
+ "scores": {
+  "all": {
+   "score": 90.33446,
+   "N": 118,
+   "exact": 98,
+   "trunc": 0
+  },
+  "copy": {
+   "score": 88.43153,
+   "N": 118,
+   "exact": 98,
+   "trunc": 0
+  },
+  "impact": {
+   "score": 88.21967,
+   "N": 118,
+   "exact": 97,
+   "trunc": 0
+  },
+  "local": {
+   "score": 90.49665,
+   "N": 118,
+   "exact": 98,
+   "trunc": 0
+  },
+  "localraw": {
+   "score": 90.5078,
+   "N": 118,
+   "exact": 99,
+   "trunc": 0
+  },
+  "period": {
+   "score": 89.95695,
+   "N": 118,
+   "exact": 99,
+   "trunc": 0
+  },
+  "same": {
+   "score": 88.43153,
+   "N": 118,
+   "exact": 98,
+   "trunc": 0
+  },
+  "smoothfree": {
+   "score": 88.423,
+   "N": 118,
+   "exact": 96,
+   "trunc": 0
+  },
+  "spread": {
+   "score": 88.21967,
+   "N": 118,
+   "exact": 97,
+   "trunc": 0
+  },
+  "stride": {
+   "score": 69.69682,
+   "N": 118,
+   "exact": 62,
+   "trunc": 0
+  }
+ },
+ "paired": {
+  "local vs same": {
+   "n": 118,
+   "images": 59,
+   "gap": 2.0651,
+   "ci": [
+    -0.3643,
+    5.0066
+   ],
+   "up": 3,
+   "down": 2,
+   "changed": 7,
+   "first": 3
+  },
+  "period vs same": {
+   "n": 118,
+   "images": 59,
+   "gap": 1.5254,
+   "ci": [
+    -1.6949,
+    4.7458
+   ],
+   "up": 3,
+   "down": 1,
+   "changed": 7,
+   "first": 4
+  },
+  "smoothfree vs same": {
+   "n": 118,
+   "images": 59,
+   "gap": -0.0085,
+   "ci": [
+    -1.5612,
+    2.2072
+   ],
+   "up": 1,
+   "down": 4,
+   "changed": 8,
+   "first": 2
+  },
+  "impact vs same": {
+   "n": 118,
+   "images": 59,
+   "gap": -0.2119,
+   "ci": [
+    -0.6356,
+    0.0
+   ],
+   "up": 0,
+   "down": 1,
+   "changed": 4,
+   "first": 2
+  },
+  "localraw vs same": {
+   "n": 118,
+   "images": 59,
+   "gap": 2.0763,
+   "ci": [
+    0.0,
+    4.6197
+   ],
+   "up": 3,
+   "down": 0,
+   "changed": 5,
+   "first": 2
+  },
+  "all vs same": {
+   "n": 118,
+   "images": 59,
+   "gap": 1.9029,
+   "ci": [
+    -0.5265,
+    4.9718
+   ],
+   "up": 3,
+   "down": 2,
+   "changed": 7,
+   "first": 3
+  },
+  "stride vs same": {
+   "n": 118,
+   "images": 59,
+   "gap": -18.7347,
+   "ci": [
+    -26.1123,
+    -11.1964
+   ],
+   "up": 6,
+   "down": 45,
+   "changed": 58,
+   "first": 27
+  },
+  "spread vs same": {
+   "n": 118,
+   "images": 59,
+   "gap": -0.2119,
+   "ci": [
+    -0.6356,
+    0.0
+   ],
+   "up": 0,
+   "down": 1,
+   "changed": 3,
+   "first": 2
+  },
+  "localraw vs smoothfree": {
+   "n": 118,
+   "images": 59,
+   "gap": 2.0848,
+   "ci": [
+    0.2978,
+    4.398
+   ],
+   "up": 7,
+   "down": 1,
+   "changed": 9,
+   "first": 2
+  }
+ }
+}

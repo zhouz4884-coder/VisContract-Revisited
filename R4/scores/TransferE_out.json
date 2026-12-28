@@ -1,0 +1,91 @@
+{
+ "n": 27,
+ "pages": 27,
+ "scores": {
+  "bf": {
+   "score": 87.55144,
+   "N": 27,
+   "exact": 23,
+   "trunc": 0
+  },
+  "center": {
+   "score": 87.8211,
+   "N": 27,
+   "exact": 20,
+   "trunc": 0
+  },
+  "copy": {
+   "score": 87.8211,
+   "N": 27,
+   "exact": 20,
+   "trunc": 0
+  },
+  "high": {
+   "score": 84.65021,
+   "N": 27,
+   "exact": 20,
+   "trunc": 0
+  },
+  "manual": {
+   "score": 87.8211,
+   "N": 27,
+   "exact": 20,
+   "trunc": 0
+  },
+  "mask21": {
+   "score": 88.73045,
+   "N": 27,
+   "exact": 21,
+   "trunc": 0
+  }
+ },
+ "paired": {
+  "high vs manual": {
+   "n": 27,
+   "images": 27,
+   "gap": -3.1709,
+   "ci": [
+    -11.6049,
+    2.0923
+   ],
+   "up": 1,
+   "down": 2,
+   "changed": 3,
+   "first": 1
+  },
+  "center vs manual": {
+   "n": 27,
+   "images": 27,
+   "gap": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "up": 0,
+   "down": 0,
+   "changed": 0,
+   "first": 0
+  },
+  "mask21 vs manual": {
+   "n": 27,
+   "images": 27,
+   "gap": 0.9094,
+   "ci": [
+    -7.7929,
+    11.039
+   ],
+   "up": 3,
+   "down": 3,
+   "changed": 6,
+   "first": 1
+  }
+ },
+ "kl": {
+  "bf": 0.0,
+  "high": 0.0776673405874775,
+  "manual": 0.08583031610598685,
+  "center": 0.08583031610598685,
+  "mask21": 0.062202715574164395
+ },
+ "stable": 27
+}
