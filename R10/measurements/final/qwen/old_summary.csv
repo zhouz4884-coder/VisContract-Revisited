@@ -1,0 +1,4 @@
+name,turns,n_parents,old_seq_n,old_seq_match,old_text_n,old_text_match,top_same_n,top_same_match,native_old_n,native_old_match,b45_old_n,b45_old_match,b45_solo_n,b45_solo_match,native_match_n,native_match_match,native_kl_absmax,b45_kl_delta_absmax,native_max_absmax,b45_max_solo_absmax,U_common
+full,16,8,16,16,16,16,16,16,16,16,16,16,16,16,16,16,0.005902968510587876,0.0,0.25,0.3125,100.0
+u22,16,8,16,15,16,15,16,16,16,16,16,16,16,15,0,0,,1.6653345369377348e-16,,0.3125,98.75
+u33,16,8,16,16,16,16,16,16,16,16,16,16,16,16,0,0,,2.0816681711721685e-17,,0.25,100.0
