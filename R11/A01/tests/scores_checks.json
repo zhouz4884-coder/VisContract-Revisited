@@ -1,0 +1,14 @@
+{
+  "scope": "synthetic scoring tests only",
+  "status": "PASS",
+  "cases": [
+    "opposite rankings",
+    "ties",
+    "identical rankings",
+    "external weights",
+    "paired bootstrap",
+    "two batches",
+    "dominant page",
+    "missing page"
+  ]
+}

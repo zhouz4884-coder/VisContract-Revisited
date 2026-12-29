@@ -1,0 +1,990 @@
+{
+ "status": "PASS",
+ "kind": "Synthetic only. No measurement, labels, external locks, or new sample.",
+ "count": 25,
+ "old_sha256": "0fc7c64d58df8b2c1f24ef64cfbc19f9426dba589318fd7d8543007465d62cb9",
+ "sha256": "925d04d19d8955d69971104ce97872f0757dee93d3f01d540f74df30f0a4cc4e",
+ "test_sha256": "4083e12fa42c1792bcd46f7aa040f22fed2cd7768b24f4005d2b9446ec4ca7c5",
+ "cases": [
+  {
+   "name": "valid_null",
+   "actual": "NO_GO_STANDALONE",
+   "expected": "NO_GO_STANDALONE",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [],
+    "eligible": true,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "external_4_at_threshold",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": true,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "4"
+    ],
+    "eligible": false,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "external_4_below_threshold",
+   "actual": "NO_GO_STANDALONE",
+   "expected": "NO_GO_STANDALONE",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [],
+    "eligible": true,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "external_6_at_threshold",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": true,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "6"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "external_7_at_threshold",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": true,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "7"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "external_8_at_threshold",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": true
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "8"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "other_confirmed_boundary",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "confirmed_control"
+    ],
+    "eligible": false,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "known_F_rejection_unavailable_local_H",
+   "actual": "NO_GO_STANDALONE",
+   "expected": "NO_GO_STANDALONE",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": false,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [],
+    "eligible": true,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "known_rejection_incomplete_nonprimary",
+   "actual": "NO_GO_STANDALONE",
+   "expected": "NO_GO_STANDALONE",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": false,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [],
+    "eligible": true,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "missing_required_negative_evidence",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": null,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": false,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [
+     6
+    ],
+    "supported_boundary": [],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "NO_GO_upper_boundary_strict",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [],
+    "eligible": true,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "NO_GO_second_clause",
+   "actual": "NO_GO_STANDALONE",
+   "expected": "NO_GO_STANDALONE",
+   "flags": {
+    "F": true,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [],
+    "eligible": true,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "NO_GO_second_clause_upper_TP_at_1",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": true,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [],
+    "eligible": true,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "H_missing_with_reachable_GO",
+   "actual": "TECHNICAL_BLOCK",
+   "expected": "TECHNICAL_BLOCK",
+   "flags": {
+    "F": true,
+    "M": null,
+    "A": true,
+    "P": true,
+    "E": {
+     "4": true,
+     "6": true,
+     "7": true,
+     "8": true
+    }
+   },
+   "negative_review": {
+    "all_complete": false,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [
+     2
+    ],
+    "supported_boundary": [
+     "4",
+     "6",
+     "7",
+     "8"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "missing_external_reachable_predictive",
+   "actual": "TECHNICAL_BLOCK",
+   "expected": "TECHNICAL_BLOCK",
+   "flags": {
+    "F": true,
+    "M": true,
+    "A": true,
+    "P": true,
+    "E": {
+     "4": true,
+     "6": null,
+     "7": true,
+     "8": true
+    }
+   },
+   "negative_review": {
+    "all_complete": false,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [
+     6
+    ],
+    "supported_boundary": [
+     "4",
+     "7",
+     "8"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "missing_external_not_needed_for_mechanism",
+   "actual": "GO_MECHANISM",
+   "expected": "GO_MECHANISM",
+   "flags": {
+    "F": true,
+    "M": true,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": true,
+     "6": null,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": false,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [
+     6
+    ],
+    "supported_boundary": [
+     "4"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "prediction_coverage_two",
+   "actual": "GO_PREDICTIVE",
+   "expected": "GO_PREDICTIVE",
+   "flags": {
+    "F": true,
+    "M": true,
+    "A": true,
+    "P": true,
+    "E": {
+     "4": true,
+     "6": true,
+     "7": true,
+     "8": true
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "4",
+     "6",
+     "7",
+     "8"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "prediction_coverage_one",
+   "actual": "GO_MECHANISM",
+   "expected": "GO_MECHANISM",
+   "flags": {
+    "F": true,
+    "M": true,
+    "A": true,
+    "P": false,
+    "E": {
+     "4": true,
+     "6": true,
+     "7": true,
+     "8": true
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "4",
+     "6",
+     "7",
+     "8"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "predicted_E8_not_required",
+   "actual": "GO_PREDICTIVE",
+   "expected": "GO_PREDICTIVE",
+   "flags": {
+    "F": true,
+    "M": true,
+    "A": true,
+    "P": true,
+    "E": {
+     "4": true,
+     "6": true,
+     "7": true,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "4",
+     "6",
+     "7"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "Q_rotation_only",
+   "actual": "GO_MECHANISM",
+   "expected": "GO_MECHANISM",
+   "flags": {
+    "F": true,
+    "M": true,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": true,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "4"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "Q_rotation_only_unresolved",
+   "actual": "TECHNICAL_BLOCK",
+   "expected": "TECHNICAL_BLOCK",
+   "flags": {
+    "F": true,
+    "M": true,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": true,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "4"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "frame_null_incomplete_H",
+   "actual": "NO_GO_STANDALONE",
+   "expected": "NO_GO_STANDALONE",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": false,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": false,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [],
+    "eligible": true,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "frame_E4_rescues_negative",
+   "actual": "HOLD_SCOPED",
+   "expected": "HOLD_SCOPED",
+   "flags": {
+    "F": false,
+    "M": false,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": true,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "4"
+    ],
+    "eligible": false,
+    "no_go_condition": true
+   }
+  },
+  {
+   "name": "frame_mechanism_Q",
+   "actual": "GO_MECHANISM",
+   "expected": "GO_MECHANISM",
+   "flags": {
+    "F": true,
+    "M": true,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": true,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": true,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [],
+    "supported_boundary": [
+     "4"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  },
+  {
+   "name": "frame_needed_H_incomplete",
+   "actual": "TECHNICAL_BLOCK",
+   "expected": "TECHNICAL_BLOCK",
+   "flags": {
+    "F": true,
+    "M": null,
+    "A": false,
+    "P": false,
+    "E": {
+     "4": true,
+     "6": false,
+     "7": false,
+     "8": false
+    }
+   },
+   "negative_review": {
+    "all_complete": false,
+    "required": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unavailable": [
+     2,
+     3
+    ],
+    "supported_boundary": [
+     "4"
+    ],
+    "eligible": false,
+    "no_go_condition": false
+   }
+  }
+ ]
+}

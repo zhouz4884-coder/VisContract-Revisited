@@ -1,0 +1,25 @@
+{
+  "scope": "CPU algebra and synthetic examples only",
+  "seed": 20261229,
+  "random_trials": 256,
+  "dp_checks": 12,
+  "max_abs": {
+    "delta": 1.7763568394002505e-14,
+    "kl": 2.6645352591003757e-14,
+    "projection": 7.993605777301127e-15,
+    "composition": 8.659739592076221e-15,
+    "fit": 2.0816681711721685e-16
+  },
+  "examples": {
+    "rot_pair_outputs": [
+      0.5752103826044415,
+      -0.5752103826044415
+    ],
+    "rot_equal_prior_mse_floor": 0.3308669842559479,
+    "rtn_pair_outputs": [
+      -0.028179158303932736,
+      0.028179158303932736
+    ],
+    "rtn_equal_prior_mse_floor": 0.0007940649627181012
+  }
+}

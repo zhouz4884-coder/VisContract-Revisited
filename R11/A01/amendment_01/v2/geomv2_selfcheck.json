@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-29T10:55:03.661058+00:00",
+  "synthetic_only": true,
+  "inputs": {
+    "geomv2.py": "a2bcb4b8874a63e0cee3ce80ae4d853cef54aa010716847d5b8119e2ed346f57",
+    "geomv2_fit.py": "cc697c1ef0d0cc76bf134156cec14a5ee8186ad00de81c28fc22aace49625f19",
+    "geomv2_test.py": "1c4938ccac72d022e244624a47c3e059042865305e2d812994a898f75ceb02c0",
+    "choice_check.py": "3b9772a610340d95528a4ded162a035580c97ea20486370cd72b5ecec1fdca01"
+  },
+  "E_maxerr": 8.526512829121202e-14,
+  "MSE_maxerr": 0.0,
+  "nested_held_kl": 0.29207390721450555,
+  "synthetic_geometries": 36,
+  "ok": true
+}

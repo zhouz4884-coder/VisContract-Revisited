@@ -1,0 +1,125 @@
+{
+ "tag": "M",
+ "n": 48,
+ "complete": true,
+ "scored": true,
+ "status": {
+  "12": "CLOSED_NATIVE",
+  "21": "CLOSED_NATIVE"
+ },
+ "diagnostics": {
+  "12": {
+   "tag": "M",
+   "layout": "12",
+   "n": 48,
+   "status": "CLOSED_NATIVE",
+   "audits": [
+    0,
+    1,
+    24,
+    25
+   ],
+   "local": [],
+   "sham": [],
+   "nohook": [],
+   "endpoint": {
+    "residual": [],
+    "nshift": []
+   },
+   "score_mismatch": [],
+   "mixed": {
+    "00": [],
+    "10": [
+     25,
+     27,
+     30,
+     39
+    ],
+    "01": [
+     20,
+     25
+    ],
+    "11": []
+   },
+   "maxima": {
+    "delta_alpha": 0.846439778804779,
+    "residual_step": 3.8310048580169678,
+    "residual_cast": 3.8359375,
+    "nshift_step": 3.8359375,
+    "bias": 6.871265411376953,
+    "bias_round": 0.015621185302734375,
+    "split_shift": 9.5367431640625e-06,
+    "ratio": 0.18175114691257477,
+    "residual_identity": 9.5367431640625e-07,
+    "native_split_base": 0.019383907318115234,
+    "residual_native_shift": 0.03125,
+    "shift_applied": 0.01970389485359192,
+    "native_shift_applied": 0.01951456069946289,
+    "nshift_zero_action": 0.0,
+    "identity_ratio": 0.04094772785902023
+   },
+   "fp64_max": [
+    4.5883225539000705e-06,
+    4.6349082367669325e-06,
+    0.015833541750907898,
+    0.011116664856672287
+   ]
+  },
+  "21": {
+   "tag": "M",
+   "layout": "21",
+   "n": 48,
+   "status": "CLOSED_NATIVE",
+   "audits": [
+    0,
+    1,
+    24,
+    25
+   ],
+   "local": [],
+   "sham": [],
+   "nohook": [],
+   "endpoint": {
+    "residual": [],
+    "nshift": []
+   },
+   "score_mismatch": [],
+   "mixed": {
+    "00": [],
+    "10": [
+     25
+    ],
+    "01": [
+     4,
+     13,
+     19
+    ],
+    "11": []
+   },
+   "maxima": {
+    "delta_alpha": 0.38331928849220276,
+    "residual_step": 1.3636038303375244,
+    "residual_cast": 1.36328125,
+    "nshift_step": 1.3671875,
+    "bias": 2.8583545684814453,
+    "bias_round": 0.0078105926513671875,
+    "split_shift": 8.106231689453125e-06,
+    "ratio": 0.17728900909423828,
+    "residual_identity": 9.5367431640625e-07,
+    "native_split_base": 0.019382953643798828,
+    "residual_native_shift": 0.03125,
+    "shift_applied": 0.003993690013885498,
+    "native_shift_applied": 0.01944446563720703,
+    "nshift_zero_action": 0.0,
+    "identity_ratio": 0.015952443704009056
+   },
+   "fp64_max": [
+    5.882615823793458e-06,
+    6.07882020631223e-06,
+    0.017058636993169785,
+    0.010401248000562191
+   ]
+  }
+ },
+ "closed": true
+}

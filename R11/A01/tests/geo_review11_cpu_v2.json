@@ -1,0 +1,198 @@
+{
+ "script_sha": "c46e839190888d3dd66dfab06eeb8cfd06c4f8e851f6d8ae140a584cc626f61a",
+ "synthetic_only": true,
+ "mask": {
+  "cases": 16,
+  "heads_positions": 3224,
+  "worst_bf16": 0.0078125,
+  "p99_bf16": 0.0009765625,
+  "scalar_oracle_mask_error": 1.52587890625e-05,
+  "scalar_uncoupled_reduction_ratio": 1.3819361274082491,
+  "fp64_oracle_bias_round_max": 0.12427804840540091,
+  "fp32_abs": 2.3762806392602087e-05,
+  "fp32_vs_fp64": 1.3347532589244098,
+  "ratio32": 0.1392914056777954,
+  "fp64_explicit": 5.828670879282072e-15,
+  "source": "8173f4f8dba781b8c18becdafb1969832523c08df98d072628e2a34f08d0ad1f",
+  "cross": [
+   {
+    "dim": 128,
+    "h": 4,
+    "heads": 28,
+    "stage": 0,
+    "reader": 0,
+    "ratio32": 0.023798851296305656,
+    "fp32_vs_fp64": 0.026696277450781295
+   },
+   {
+    "dim": 128,
+    "h": 4,
+    "heads": 28,
+    "stage": 1,
+    "reader": 0,
+    "ratio32": 0.012891271151602268,
+    "fp32_vs_fp64": 0.008598879593553708
+   },
+   {
+    "dim": 128,
+    "h": 4,
+    "heads": 28,
+    "stage": 0,
+    "reader": 1,
+    "ratio32": 0.023798851296305656,
+    "fp32_vs_fp64": 0.026325096285732763
+   },
+   {
+    "dim": 128,
+    "h": 4,
+    "heads": 28,
+    "stage": 1,
+    "reader": 1,
+    "ratio32": 0.010234667919576168,
+    "fp32_vs_fp64": 0.011701738688307562
+   },
+   {
+    "dim": 256,
+    "h": 2,
+    "heads": 8,
+    "stage": 0,
+    "reader": 0,
+    "ratio32": 0.06998196244239807,
+    "fp32_vs_fp64": 1.3151758527995234
+   },
+   {
+    "dim": 256,
+    "h": 2,
+    "heads": 8,
+    "stage": 1,
+    "reader": 0,
+    "ratio32": 0.0754527822136879,
+    "fp32_vs_fp64": 0.2445489169614252
+   },
+   {
+    "dim": 256,
+    "h": 2,
+    "heads": 8,
+    "stage": 0,
+    "reader": 1,
+    "ratio32": 0.07621770352125168,
+    "fp32_vs_fp64": 1.3151758527995234
+   },
+   {
+    "dim": 256,
+    "h": 2,
+    "heads": 8,
+    "stage": 1,
+    "reader": 1,
+    "ratio32": 0.09504437446594238,
+    "fp32_vs_fp64": 0.3318974738492773
+   },
+   {
+    "dim": 512,
+    "h": 1,
+    "heads": 8,
+    "stage": 0,
+    "reader": 0,
+    "ratio32": 0.06943648308515549,
+    "fp32_vs_fp64": 1.1046548710423427
+   },
+   {
+    "dim": 512,
+    "h": 1,
+    "heads": 8,
+    "stage": 1,
+    "reader": 0,
+    "ratio32": 0.016403818503022194,
+    "fp32_vs_fp64": 0.09964488134872836
+   },
+   {
+    "dim": 512,
+    "h": 1,
+    "heads": 8,
+    "stage": 0,
+    "reader": 1,
+    "ratio32": 0.06943648308515549,
+    "fp32_vs_fp64": 1.1046548710423427
+   },
+   {
+    "dim": 512,
+    "h": 1,
+    "heads": 8,
+    "stage": 1,
+    "reader": 1,
+    "ratio32": 0.006793188396841288,
+    "fp32_vs_fp64": 0.09905471604039398
+   },
+   {
+    "dim": 512,
+    "h": 2,
+    "heads": 8,
+    "stage": 0,
+    "reader": 0,
+    "ratio32": 0.1392914056777954,
+    "fp32_vs_fp64": 1.1107046403658172
+   },
+   {
+    "dim": 512,
+    "h": 2,
+    "heads": 8,
+    "stage": 1,
+    "reader": 0,
+    "ratio32": 0.08486616611480713,
+    "fp32_vs_fp64": 0.09957230914806671
+   },
+   {
+    "dim": 512,
+    "h": 2,
+    "heads": 8,
+    "stage": 0,
+    "reader": 1,
+    "ratio32": 0.1392914056777954,
+    "fp32_vs_fp64": 1.3347532589244098
+   },
+   {
+    "dim": 512,
+    "h": 2,
+    "heads": 8,
+    "stage": 1,
+    "reader": 1,
+    "ratio32": 0.05424661934375763,
+    "fp32_vs_fp64": 0.09957230922942009
+   }
+  ]
+ },
+ "geometry": {
+  "cases": 6,
+  "observations": 1056,
+  "max_errors": {
+   "cal_bf": 0.0,
+   "ell": 9.982643485173526e-07,
+   "m": 1.0072008402861599e-06,
+   "text": 1.6071666041339583e-06,
+   "cal_raw": 8.984814754420256e-07,
+   "E_read": 1.7859040573497964e-05,
+   "astar": 4.649167987258451e-07,
+   "delta_net": 5.88275546498096e-07,
+   "terminal_shift": 0.0,
+   "assembly mean": 8.881784197001252e-16,
+   "assembly lower": 8.881784197001252e-16,
+   "mse_no_reuse_double": 5.551115123125783e-17
+  },
+  "hashes": {
+   "exec10": "324476ca4311e31b8ae948b0369bb6dc020f413c7a60a82c40105a35913959b9",
+   "codec10": "188d5c23846545425079d09579dcf82511c38c1ef8cb81cef3eca305e8cd65ab",
+   "geom11": "4b887766b49bbfab302213b5111748f4b8c07857d520726d9a2cb1e5bf958089",
+   "cal11": "cbc3e822169af8c859855eca621a69ac7905de205b1e217d54c042b089ee0c54"
+  }
+ },
+ "fit": {
+  "source": "51551285dca4ff5be99469b44b2945cb2f1a86daba6a8bdc75e3b7c9329544d1",
+  "reference": "2efef874a9feaf8ba9f43cf38d9b8f5fdcc6f6eb82368251d771be08f5cfbb41",
+  "score_weight": "page equal",
+  "T": "1-4",
+  "boundaries": 78,
+  "zero": 39,
+  "max_gradient_after_fp32": 1.2818303237031744e-09,
+  "heldout_independence": true
+ }
+}

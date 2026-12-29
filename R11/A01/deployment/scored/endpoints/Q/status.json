@@ -1,0 +1,124 @@
+{
+ "tag": "Q",
+ "n": 48,
+ "complete": true,
+ "scored": true,
+ "status": {
+  "12": "CLOSED_NATIVE",
+  "21": "CLOSED_NATIVE"
+ },
+ "diagnostics": {
+  "12": {
+   "tag": "Q",
+   "layout": "12",
+   "n": 48,
+   "status": "CLOSED_NATIVE",
+   "audits": [
+    0,
+    1,
+    24,
+    25
+   ],
+   "local": [],
+   "sham": [],
+   "nohook": [],
+   "endpoint": {
+    "residual": [],
+    "nshift": []
+   },
+   "score_mismatch": [],
+   "mixed": {
+    "00": [],
+    "10": [
+     14,
+     18
+    ],
+    "01": [
+     43
+    ],
+    "11": []
+   },
+   "maxima": {
+    "alpha_step": 0.9999998807907104,
+    "residual_increment": 23.36960792541504,
+    "residual_write": 23.3671875,
+    "shift_write": 23.359375,
+    "raw_write": 23.359375,
+    "bias_abs": 38.24575424194336,
+    "bias_round": 0.12350082397460938,
+    "split_shift": 1.71661376953125e-05,
+    "ratio": 0.1801472306251526,
+    "identity_ratio": 0.15525829792022705,
+    "native_split": 0.08593559265136719,
+    "masked_minus_native": 0.125,
+    "raw_vs_ideal": 0.1316852569580078,
+    "corrected_vs_raw": 0.125,
+    "shift_vs_residual": 0.125,
+    "joint_shift_error": 0.0005832910537719727,
+    "mass_lse_offset_error": 0.0009765625
+   },
+   "fp64_max": [
+    0.00048097700346261263,
+    0.00047954649198800325,
+    0.057472098618745804,
+    0.045018959790468216,
+    0.045018959790468216
+   ]
+  },
+  "21": {
+   "tag": "Q",
+   "layout": "21",
+   "n": 48,
+   "status": "CLOSED_NATIVE",
+   "audits": [
+    0,
+    1,
+    24,
+    25
+   ],
+   "local": [],
+   "sham": [],
+   "nohook": [],
+   "endpoint": {
+    "residual": [],
+    "nshift": []
+   },
+   "score_mismatch": [],
+   "mixed": {
+    "00": [],
+    "10": [],
+    "01": [
+     30
+    ],
+    "11": []
+   },
+   "maxima": {
+    "alpha_step": 0.9846923351287842,
+    "residual_increment": 10.99057388305664,
+    "residual_write": 11.0,
+    "shift_write": 11.0,
+    "raw_write": 11.0,
+    "bias_abs": 12.563287734985352,
+    "bias_round": 0.03125,
+    "split_shift": 1.9073486328125e-05,
+    "ratio": 0.16668495535850525,
+    "identity_ratio": 0.07106657326221466,
+    "native_split": 0.08773231506347656,
+    "masked_minus_native": 0.125,
+    "raw_vs_ideal": 0.08744239807128906,
+    "corrected_vs_raw": 0.125,
+    "shift_vs_residual": 0.125,
+    "joint_shift_error": 0.0001811981201171875,
+    "mass_lse_offset_error": 0.0009765625
+   },
+   "fp64_max": [
+    0.00014818762429058552,
+    0.00014818762429058552,
+    0.056132614612579346,
+    0.03550063446164131,
+    0.03550063446164131
+   ]
+  }
+ },
+ "closed": true
+}

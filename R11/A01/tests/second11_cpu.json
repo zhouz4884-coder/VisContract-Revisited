@@ -1,0 +1,29 @@
+{
+ "scope": "CPU synthetic only",
+ "sha": "0fc7c64d58df8b2c1f24ef64cfbc19f9426dba589318fd7d8543007465d62cb9",
+ "tests": [
+  "GO_PREDICTIVE",
+  "GO_PREDICTIVE",
+  "TECHNICAL_BLOCK",
+  "TECHNICAL_BLOCK",
+  "TECHNICAL_BLOCK",
+  "duplicate rejected",
+  "GO_MECHANISM",
+  "GO_MECHANISM",
+  "GO_MECHANISM",
+  "GO_PREDICTIVE",
+  "NO_GO_STANDALONE",
+  "HOLD_SCOPED",
+  "HOLD_SCOPED",
+  "HOLD_SCOPED",
+  "fragile or negative",
+  "fragile or negative",
+  "fragile or negative",
+  "fragile or negative",
+  "fragile or negative",
+  "paired and stratified draws",
+  "exact signs",
+  "frozen ordinal predictions on synthetic U",
+  "sensitivity to change"
+ ]
+}

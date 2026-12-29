@@ -1,0 +1,38 @@
+{
+ "original_sha256": {
+  "protocol.lock.json": "394f16ffeb9f01464a95081c808f9991d8a632ac53dbac6392b559d0bd71f968",
+  "protocol.r2.lock.json": "6e130c28168c2e46c8b339a08c2fd648b8475fda2bfade8164491e04010a271f",
+  "predictions.local.lock.json": "9092d63f94205df102fa8fa2c8425ad5b642527ebb368ccdfc57a8726294e1a0",
+  "predictions.full.lock.json": "a6225dec48b6d382864de4f79438ab093f69290d35f581d5cfe6e6727bd438db",
+  "layouts.lock.json": "f0b677da2cd2ec20fd19feb5ec3ef8ebc0af30582c0f82857cbde9dd9b182979",
+  "decision_card.zh.md": "1c17a89d96401ba7d7fc749f335971f8b5cd7efee32e9220c8bd440b22d5fbc9",
+  "verdict.json": "59c9915dc18346ab86be4106dd463fa3a01c8120790960f31e5edd8e9c7d4ca4",
+  "frozen11.json": "4e383b8993bc3e7362b3ae517de8e6a2e6083d9f0cf783bbe27361d5ac0e33ff",
+  "observed.json": "1b333fe274668d6caa9bd4cf380cfce2cdbb214112e3916f8059d5887246a298",
+  "workers11.jsonl": "e555c1ff0a2f721c31362abd3c6262035995494dd1b99212d014cacec93a50f6",
+  "kit/R11_Goal.md": "fc03ffcb79075f501ce8dbd58d0f370be0c91268e2b37afaf30f66df1b736594",
+  "amendment_01/v2/amendment.md": "7cadcf12cb626099c14853409dfc1203fef4749c277adba753b8393a963c1b90",
+  "amendment_01/v2/chronov2.json": "87ca88c487e5d8a7441de264db18fbc585439f9f16e1e0b9698d8d54acfe772c",
+  "amendment_01/v2/choices.lock.json": "a9a53eddbce9acb8780439f16811c28b09ab7a9bc976b38b85a1f82cedf48518"
+ },
+ "timeline_utc": {
+  "protocol": "2026-12-29T03:59:28.654234+00:00",
+  "r2": "2026-12-29T04:00:10.567857+00:00",
+  "layouts": "2026-12-29T04:08:34.836428+00:00",
+  "local": "2026-12-29T04:11:29.207118+00:00",
+  "full": "2026-12-29T04:21:10.018742+00:00",
+  "first_dev_utc": "2026-12-29T04:21:13.129685+00:00"
+ },
+ "revision_notes": [
+  "BankB aborted before first page in model metadata: Gemma4 has per-layer attributes. Read serialized config and actual module shapes. Static check also found local archive import missing in runner. No U, no prediction or experimental change.",
+  "Pre-score independent code review (no DEV scores): NO_GO guard on positive E and relevance if F false in the secondary implementation, per 8.2. No change to primary gate, priors, scoring or arms. 25 synthetic controls.",
+  "Uniform call omitted frozen fold in TestB before any generations. Fix linkage, rerun all pairs. Reserve preemptively retired old TestQ job id before it starts. Record Q native stopping token via real positive top-2 or tie check instead of assuming first stop id.",
+  "Q native endpoint traces, before any Q DEV deployment. Exact R10 qq10_8.no_hook body with actual generated sequence also returned, including any second stop token or exact tie. Native numerical path unchanged. Supersedes top-gap assumption in run11c.",
+  "Non-scoring roundtrip and validation of paths, controls and sources. 2 parents (0,24) on opposite cards, Gemma 4 E2B & Qwen 7B, same file and both codecs. Single panel controls collected on all 48 for every frozen action, before any scoring, to guarantee complete paired retests.",
+  "Offline analysis on workstation only after complete experiments and bank audit. All panels have full batch and single runs. Apply same sign change rule to auxiliary C vs matched variants and exact whole-matrix decision flip. Scored histories never available to predictors.",
+  "Q_rot DEV2 page j0, both native paired sequences correct but FP32 raw split/joint ratio 9.593/4.271 exceeds 1. Preserve partial TestQ2. Same-input FP64 probe and common-max re-centering, no changed tolerances. No scores opened. Replace entire Q run after diagnostics.",
+  "FP32 center-only probe reduced worst 9.593 to 0.236 but a long joint P@V sum still deviated from FP64 under mild logits. Follow-up same-input independent 32-term block products for both direct and split sums, FP32 reduction; no effect on native BF16 endpoints or tolerance.",
+  "Both fixed-query panels of ProbeQB pass same-input FP32 and FP64. Qwen §5.3 only: compute common-max differences before LSE subtraction, form an independent joint softmax in centered coordinates, reduce probability-value products by 32-term FP32 blocks, recompute literal uncentered path discrepancy and preserve independent BF16 mask operation. Rerun every Q page, codec and arm. No scores opened."
+ ],
+ "public_note": "Original protocol locks embed external instructions. This public index preserves hashes and time bindings only."
+}
