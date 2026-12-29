@@ -1,0 +1,23 @@
+PASS: 120 exact DP comparisons, infeasible cap, mixed-read checks.
+B 2.0 1-bit K sources 10 / 15 shared global [5, 5]
+B 1.5 1-bit K sources 12 / 15 shared global [4, 4]
+B 1.25 1-bit K sources 14 / 15 shared global [3, 3]
+E 2.0 1-bit K sources 17 / 24 shared global [5, 5]
+E 1.5 1-bit K sources 21 / 24 shared global [5, 5]
+E 1.25 1-bit K sources 23 / 24 shared global [4, 4]
+N 2.0 1-bit K sources 10 / 20 shared global [5, 5]
+N 1.5 1-bit K sources 16 / 20 shared global [5, 5]
+N 1.25 1-bit K sources 18 / 20 shared global [4, 4]
+M 2.0 1-bit K sources 12 / 20 shared global [5, 5]
+M 1.5 1-bit K sources 16 / 20 shared global [5, 5]
+M 1.25 1-bit K sources 18 / 20 shared global [4, 4]
+PASS: 16 archived 2-bit layouts matched. No new inference.
+PASS: 12 integrated covariance checks plus shift controls.
+Toy signed gaps -0.01723504268768513 0.0011060714072741217 no-path prediction -0.0038831329406196543 with path 0.0011060714072741208
+Toy signed gaps -0.024124215881713026 0.03282211607449593 no-path prediction 0.007417624546018423 with path 0.03282211607449593
+PASS: Fisher scaling, 150 interaction identities, replay, two toy reversals, signed cost tables.
+Both examples are synthetic. No real model or codec was evaluated.
+B net 2.00, mean bytes 719597.00, vs projection 9.01% saved
+B net 1.50, mean bytes 571325.00, vs projection 27.76% saved
+B net 1.25, mean bytes 497189.00, vs projection 37.13% saved
+PASS: B full-position payload units all 54. Regret examples checked. 1.5/1.25 sizes estimated.

@@ -1,0 +1,20 @@
+{
+ "source": "user-provided suggestions, not a delegated instruction source",
+ "documents": {
+  "VisContract_R9_Codex_Goal (1).md": "b81806c88bf795b618a59ce83efece5a3e2ce92d4da7ec8378cb80d33815efc4",
+  "stage1_checklist.zh.md": "631a43cf6215617d09affb4811163a54d38394f65dc6714967e66e038d1bfac5",
+  "R9_related_work.zh.md": "acdacde64841a0fc907098247e04792ee7abdb936be3efdc4c7f68b38917e9d2",
+  "decision_card.zh.md": "434b99babb143551438fa0a8d8e28ab62fb47b913c6d1d404a7fc5bbeede8908",
+  "VisContract_R9_Codex_Kit.zip": "2f8db5f1219e126edffb065886f1baf6c79c1afb9bd61f95de1eb52626ef2008"
+ },
+ "base": "a34acbe6a3a689548d516ab10bf6a054a6376723",
+ "preflight": {
+  "prior_kit\\calibration_plans.json": "c1d09e039c512bc85557cc2534a0cd9e433f1112e0c9bb7b9fbb41a54f79dde5",
+  "prior_kit\\checks.txt": "ca655fe946a796c003048f320018efab5a11f57023435ff7cc45b8e10a27995b",
+  "prior_kit\\decision.json": "2b1c151d45e7afce0caf7f406a898e3c5f905cf5cb1c6f2b73d36eab1598cbdb",
+  "prior_kit\\r9_design.py": "b1aee373a2a298ef513d43709f6046481e3e284fa594e10b31664f6be3fa3f76",
+  "prior_kit\\r9_math.py": "292c7bd24617621b5b13545a67e7e72ec3f3e10664af6fda2ba76834f5332e13",
+  "prior_kit\\r9_seed.py": "16cb0d6fe3910b8eb536c1b92ba28f7d4c29692c58ab788fd03c21a2b8996a36",
+  "prior_kit\\summary.csv": "f80c2138b58092278b1c3371ba986526aac51f27d4e1bc2f8258249a09ca37c2"
+ }
+}
