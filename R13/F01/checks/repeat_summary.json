@@ -1,0 +1,22 @@
+{
+ "all_sha": true,
+ "baselines": 47,
+ "by_arm": {
+  "HHI": 68,
+  "HHL": 4,
+  "LLH": 2,
+  "LLI": 58
+ },
+ "by_model": {
+  "B": 6,
+  "E": 11,
+  "M": 14,
+  "N": 3,
+  "Q": 98
+ },
+ "changed_U_variants": 85,
+ "count": 132,
+ "identical": 132,
+ "max_mass_error": 0.0,
+ "phase": "technical replay, selected postscore. no new task arms"
+}

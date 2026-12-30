@@ -1,0 +1,33 @@
+{
+  "synthetic_only": true,
+  "real_measurements": false,
+  "fingerprint": "daca8ecd2703010aabe8ba31d6fd9432143af6553898f50c1db32dbd5ad84374",
+  "intervals": {
+    "n_active": 3,
+    "q": 2.3696041604102493
+  },
+  "prediction": {
+    "n_refits": 50000,
+    "independent_lstsq_max_abs_error": 2.220446049250313e-16
+  },
+  "pipeline": {
+    "synthetic_scores": 3792,
+    "produced_tables": [
+      "contrasts.json",
+      "precision.json",
+      "predictions.json",
+      "paired.csv",
+      "paired_contrasts.csv",
+      "plot_data.csv",
+      "prediction_oof.csv",
+      "verdict.json"
+    ],
+    "branches_checked": 4,
+    "primary_widths": [
+      6,
+      10,
+      27,
+      22
+    ]
+  }
+}

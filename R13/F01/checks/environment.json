@@ -1,0 +1,62 @@
+{
+ "B": {
+  "bench": false,
+  "cuda": "12.8",
+  "det": false,
+  "native_hash": "ef52f24a6ad92277dbdbde1c7edfc086253d9bee818e088bc3c1ad73af4e25f9",
+  "prior_env": "84b89feaaee3e6b7c70bba5c524c63d57beb57a6275cc45d2043a688bc23906c",
+  "seed": 6123012,
+  "tf32": false,
+  "torch": "2.9.1+cu128",
+  "transformers": "5.22.1",
+  "version": "3.12.13"
+ },
+ "E": {
+  "bench": false,
+  "cuda": "12.8",
+  "det": false,
+  "native_hash": "ef52f24a6ad92277dbdbde1c7edfc086253d9bee818e088bc3c1ad73af4e25f9",
+  "prior_env": "a20d432a807dd1337eb2cc1064a899714bc4e0512b65530aa64aac0fa7a270f1",
+  "seed": 6123012,
+  "tf32": false,
+  "torch": "2.9.1+cu128",
+  "transformers": "5.22.1",
+  "version": "3.12.13"
+ },
+ "M": {
+  "bench": false,
+  "cuda": "12.8",
+  "det": false,
+  "native_hash": "93d046e2d4facf052c5c33afb735aa971396925ea166f29d27aa9c3c545108bd",
+  "prior_env": "9bfed29af4c09b093ed50c7ce36db4e436dc1396550b271aa2476d04883aa095",
+  "seed": 6123012,
+  "tf32": false,
+  "torch": "2.9.1+cu128",
+  "transformers": "4.57.6",
+  "version": "3.12.13"
+ },
+ "N": {
+  "bench": false,
+  "cuda": "12.8",
+  "det": false,
+  "native_hash": "93d046e2d4facf052c5c33afb735aa971396925ea166f29d27aa9c3c545108bd",
+  "prior_env": "64a820ce5db5f8757dabb0349bf100f5c96fdb5a0dc5e5187f22471a7c6ba299",
+  "seed": 6123012,
+  "tf32": false,
+  "torch": "2.9.1+cu128",
+  "transformers": "4.57.6",
+  "version": "3.12.13"
+ },
+ "Q": {
+  "bench": false,
+  "cuda": "12.8",
+  "det": false,
+  "native_hash": "77ba07962afe10ac9f298c13a532f65cafdc9fbf48fc58c5cfdd89ff85f4f07d",
+  "prior_env": "a0de848e057c5e3553dffdfc6e8bbfe76e74b3f8da523816051fe698dd3b0f21",
+  "seed": 6123012,
+  "tf32": false,
+  "torch": "2.9.1+cu128",
+  "transformers": "4.57.6",
+  "version": "3.12.13"
+ }
+}

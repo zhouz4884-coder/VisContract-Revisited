@@ -1,0 +1,310 @@
+{
+  "technical_valid": true,
+  "groups": {
+    "G": {
+      "technical": true,
+      "FA": false,
+      "FA_components": {
+        "g_L": {
+          "lower_positive": false,
+          "splits_nonnegative": true
+        },
+        "g_H": {
+          "lower_positive": false,
+          "splits_nonnegative": false
+        },
+        "LLH-CL": {
+          "lower_positive": true,
+          "splits_nonnegative": true
+        }
+      },
+      "native_gain": false,
+      "high_dependence": false,
+      "low_specific": true,
+      "high_specific": false,
+      "control_valid": {
+        "L": true,
+        "H": true
+      },
+      "U_only": false,
+      "conflicts": [],
+      "budget": false,
+      "budget_components": {
+        "FA": false,
+        "old_21_gt_12": true,
+        "LLH_noninferior": false,
+        "P_behind_gt2": false,
+        "LLH_gt_P": false
+      },
+      "practical_to_noninferior": false,
+      "original_R12_21_minus_12": {
+        "mean": 8.8,
+        "lo": 1.23
+      },
+      "substitutes": {
+        "T": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        },
+        "P": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        },
+        "R": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        },
+        "S": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        },
+        "Q": {
+          "improves": true,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        }
+      },
+      "shape_flip": false,
+      "interaction3": false,
+      "opposite_sign_fraction": 0.08333333333333333,
+      "P_T_negative_22_X_positive_fraction": 0.0625
+    },
+    "Q": {
+      "technical": true,
+      "FA": false,
+      "FA_components": {
+        "g_L": {
+          "lower_positive": true,
+          "splits_nonnegative": true
+        },
+        "g_H": {
+          "lower_positive": true,
+          "splits_nonnegative": true
+        },
+        "LLH-CL": {
+          "lower_positive": true,
+          "splits_nonnegative": true
+        }
+      },
+      "native_gain": true,
+      "high_dependence": true,
+      "low_specific": false,
+      "high_specific": false,
+      "control_valid": {
+        "L": false,
+        "H": false
+      },
+      "U_only": false,
+      "conflicts": [],
+      "budget": false,
+      "budget_components": {
+        "FA": false,
+        "old_21_gt_12": true,
+        "LLH_noninferior": false,
+        "P_behind_gt2": false,
+        "LLH_gt_P": false
+      },
+      "practical_to_noninferior": false,
+      "original_R12_21_minus_12": {
+        "mean": 13.16,
+        "lo": 0.7
+      },
+      "substitutes": {
+        "T": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        },
+        "P": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        },
+        "R": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        },
+        "S": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        },
+        "Q": {
+          "improves": false,
+          "improves_gt2": false,
+          "noninferior21": false,
+          "equivalent21": false,
+          "equivalent22": false,
+          "replace": false,
+          "matches22": false,
+          "status": "unresolved"
+        }
+      },
+      "shape_flip": false,
+      "interaction3": false,
+      "opposite_sign_fraction": 0.020833333333333332,
+      "P_T_negative_22_X_positive_fraction": 0.0
+    }
+  },
+  "replicated": false,
+  "followup": {
+    "action": "STOP",
+    "groups": []
+  },
+  "independent_confirmation_authorized": false,
+  "deployment_decision_changed": false,
+  "prediction": {
+    "G": {
+      "mean": 1.985146078026478,
+      "active": true,
+      "bootstrap_sd": 1.941959811389206,
+      "ordinary": [
+        -2.2288524844277067,
+        5.238538373031394
+      ],
+      "lo": -2.683196717414006,
+      "hi": 6.653488873466962,
+      "dev2": -1.4306996509074688,
+      "dev1": 5.400991806960424,
+      "resolved": true,
+      "beats_displacement": false,
+      "baseline_minus_B_F": {
+        "zero": -6.313671497532553,
+        "train_mean": -0.9591683614373849,
+        "train_median": -6.313671497532553
+      },
+      "useful": false
+    },
+    "Q": {
+      "mean": 0.5436884978019911,
+      "active": true,
+      "bootstrap_sd": 1.7890935373972525,
+      "ordinary": [
+        -2.831414201543277,
+        4.588292709891542
+      ],
+      "lo": -3.757173897338313,
+      "hi": 4.844550892942295,
+      "dev2": -0.1355939898486592,
+      "dev1": 1.2229709854526372,
+      "resolved": true,
+      "beats_displacement": false,
+      "baseline_minus_B_F": {
+        "zero": -5.83623298640263,
+        "train_mean": 1.0231500475493647,
+        "train_median": -5.83623298640263
+      },
+      "useful": false
+    }
+  },
+  "controls_by_model": {
+    "B": {
+      "L": true,
+      "H": true
+    },
+    "E": {
+      "L": true,
+      "H": true
+    },
+    "N": {
+      "L": true,
+      "H": true
+    },
+    "M": {
+      "L": true,
+      "H": true
+    },
+    "Q": {
+      "L": false,
+      "H": false
+    }
+  },
+  "Q_run": {
+    "G": true,
+    "Q": true
+  },
+  "resampling": {
+    "seed": 6123012,
+    "draws": 50000,
+    "index_sha256": "daca8ecd2703010aabe8ba31d6fd9432143af6553898f50c1db32dbd5ad84374",
+    "parent_order": "DEV2(24), DEV1(24)",
+    "simultaneous": "95% max absolute centered bootstrap deviation / column bootstrap SD",
+    "ordinary": "95% marginal bootstrap percentile",
+    "win_tie_epsilon": 1e-10
+  },
+  "n_parents": 48,
+  "n_independent": 0,
+  "decision": "STOP",
+  "assessment_zh": "结束 R13，保留开发集上的条件效应。暂不进入独立确认，不支持用当前位置排序主张冲击高水平会议。",
+  "scope": {
+    "models": 5,
+    "cal_parents": 12,
+    "cal_questions": 12,
+    "dev_parents": 48,
+    "dev_questions": 96,
+    "cells": 3360,
+    "answers": 6720,
+    "independent": 0,
+    "ordered_projection": true,
+    "matched_random": false,
+    "extra_scientific_arm": false,
+    "postscore_technical_replay": 132
+  },
+  "integrity": {
+    "protocol": "9b0b2f87a96150c35a45241f00272f80f6a43ab823f5c23ae8df61905f83792d",
+    "predictors": "65f8bb639ded1929d116b2e7ed71e2ebf03be1a6ff7e40627c8287135322c9d7",
+    "primary": "25bc14f9ed6b2c9ee9a12f3fd5f48c552c60de543095ad97a62156f9d5047b9c",
+    "stat_automatic": "858eedd6c1b87416f0ed0db9a4c4f173685dec9542d3d01d5aa701114af7a715",
+    "independent_GPU_repeat": "3d2e64421f87ab53d2c0ab69f30b1389757bf28d19ff4c8fd4603415fc514f9f"
+  }
+}

@@ -1,0 +1,5 @@
+stage,termination,runs,seconds
+main,complete,6,15619.0
+postscore_replay,complete,6,1120.0
+preflight,complete,18,2753.0
+preflight,pilot-estimate,7,634.0
