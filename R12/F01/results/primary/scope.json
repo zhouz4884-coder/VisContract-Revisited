@@ -1,0 +1,1 @@
+{"supplemental_closure":[],"descriptive_only":true,"negative_KL":"nkl is negative full-vocabulary KL. B.RF and B.RT are KL improvements.","external_labels":"external G12=G24, G21=G42. Separate 2-bit contrasts.","rates":"cut/both/empty shares in 0..1. Scores in 0..100. Split is DEV2 then DEV1."}

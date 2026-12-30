@@ -1,0 +1,10 @@
+# F01 记录接口
+所有行均包含字符串 run='F01'，cell 如 B_rot, E_rot, N_rot, M_rot, Q_rot, B_rtn, M_rtn, Q_rtn, B_kivi, Q_kivi。j 为 0..47 整数，split='DEV2'/'DEV1'，anonymous_parent 为 64 位父源摘要，execution_id 唯一字符串。行主键为 (cell,panel,scope,group,background,layout,decoder,mask,donor,impl,j)。以下字段均为字符串，未注明固定为 scope='GLOBAL', group='-', background='-', decoder='FIT', mask='-', donor='-', impl='native'。group 指 plan.groups 中顺序号 '0'..'6'，无前缀。mask 是 '00','10','01','11'，首位 K。所有 layout 字段均为字符串。
+- panel=A，layout='11','12','21','22'，scope=GLOBAL，decoder=FIT 四 mask。12/21 还有 scope=ALL decoder=FIT 四格；GLOBAL decoder='soloK','soloV','stress' mask='10','01','11' 各一；22 有 '22self' mask='11'。另 'BF' layout='BF',mask='00'。ROT GLOBAL 的 12/21 有 'FIX' 四格，'IP'/'CONST12' mask='10'，B/Q 另 'NORM'/'IPboth' mask='11'。RTN 12/21 另 'ZERO' mask='00', 'C' mask='10'。
+- panel=A22，group 必填，layout='12'代表 A22_Ki、'21'代表 A22_Vi，全组 FIT 四格，另 'target' mask='10'(12)或'01'(21)，ROT 12另'CONST1'/'ORACLE' mask='10'，RTN两侧另 'ZERO' mask='00','C' mask='10'。全部高参照 H 直接用 panel=A 的 22。
+- panel=X，cell=B_kivi,Q_kivi，scope=ALL，layout='24','42' FIT 四格，'22' FIT '00'；'BF' layout='BF',mask='00'。
+- panel=C1，ROT GLOBAL layout='12'/'21'，decoder=FIT，donor='LL','GL','LG','GG'；impl='res'或'shift'。panel=C2，ROT GLOBAL layout='12'，group 必填，decoder=CONST1，donor 再含 BL、BG，impl 同 C1。两 panel 均 mask='-'。Q 额外保留 'raw'，不计主族。
+- panel=B，ROT GLOBAL layout='12'，group 必填，background='ISO','CLEAN','RAW','CAL'，decoder='L','G','P','T','H','Hc'。六个代表组有 U 等生成结果，其余组只保留固定历史 KL 与 KL_T，禁止填零。额外 ISO 行附 E 为该条件对 BF 教师同查询该组局部误差（用于 L、G 两臂触发）。
+- panel=V，六组，layout='21'，background='CLEAN'(其余BF)或'RAW'(其余默认22)，decoder='T','H','Kfit'(目标 K 为完整/K2默认/K2校准)，mask='00'/'01'。
+- 数值字段 U,first,second,soft,soft1,soft2 为 0..100；KL 与 KL_T 是正向页内均值；cut1,cut2,empty1,empty2,both 均整数 0/1。非生成格除 KL、KL_T、E 之外填 None 或空字符串。P1 另表。
+- tech 的键均 bool，核心字段 data,isolation,pricing,archive,locks,endpoints,numeric,replication,coverage,scoring,statistics，外部 external_verified，external_complete。缺失时保守标未验证。结果门槛、额外高参照、ALL及软核验按附录；优先使用原始 48 页，不使用 R11 分数替代。

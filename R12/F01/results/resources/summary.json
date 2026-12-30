@@ -1,0 +1,1 @@
+{"card_hours":[15.753682958358258,15.22077781634554],"gpu_hours":30.9744607747038,"elapsed_wall_h":16.797162186238502,"failures":["CalQ"],"failure_hours":0.17905903403776594,"observations":1007,"sampled_peak_MiB":[21898,21962],"peak_allocated":19441891840,"disk_free_min":4926595649536,"disk_delta":19824320512,"read_bytes":257424666080}
