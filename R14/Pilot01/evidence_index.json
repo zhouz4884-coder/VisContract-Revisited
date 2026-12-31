@@ -1,0 +1,53 @@
+{
+  "protocol": [
+    "Goal.md",
+    "protocol_delta.zh.md",
+    "design.lock.json",
+    "implementation.lock.json"
+  ],
+  "P0": [
+    "public/runtime.json",
+    "public/decode_B.json",
+    "public/decode_Q.json",
+    "public/R14_Gates.test.json",
+    "public/R14_Pilot_Reference.test.json"
+  ],
+  "P1": [
+    "p1/errors.zh.md",
+    "p1/public_files.json",
+    "p1/results.json",
+    "p1/paired.csv"
+  ],
+  "P2": [
+    "observations.zip",
+    "observations.json",
+    "tables/unit_receipts.csv",
+    "tables/technical.csv",
+    "tables/cal_oof.csv",
+    "tables/arm_means.csv",
+    "tables/effects.csv",
+    "tables/diagnostics.json",
+    "tables/attribution.csv",
+    "tables/audit_detail.json",
+    "tables/audit.json",
+    "tables/cal_screen.json",
+    "tables/cal_gate.json",
+    "tables/independent.json"
+  ],
+  "P3": "not triggered",
+  "P4": [
+    "public/retarget_B.json",
+    "public/retarget_Q.json",
+    "tables/retarget_audit.json",
+    "verdict.json",
+    "summary.zh.md"
+  ],
+  "offline_replay": [
+    "reproduce14.py",
+    "attest14.py",
+    "independent14.py",
+    "detail14.py",
+    "screen14.py",
+    "README.md"
+  ]
+}

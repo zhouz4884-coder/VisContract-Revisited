@@ -1,0 +1,34 @@
+{
+ "B": {
+  "absolute_step_error": 2.098321516541546e-14,
+  "step_threshold": 1e-07,
+  "sites": 420,
+  "nd_count_S": 283,
+  "nd_count_F": 279,
+  "err": {
+   "L": 1.1102230246251565e-16,
+   "KLpos": 1.1102230246251565e-16
+  },
+  "ctrl_pg": 9.946293788587468e-12,
+  "min_P_changed_rows": 1.0,
+  "parents": 12,
+  "cross_gpu": 2,
+  "no_donor_replays": 2
+ },
+ "Q": {
+  "absolute_step_error": 2.0816681711721685e-14,
+  "step_threshold": 1e-07,
+  "sites": 336,
+  "nd_count_S": 111,
+  "nd_count_F": 111,
+  "err": {
+   "L": 3.3306690738754696e-16,
+   "KLpos": 2.1094237467877974e-15
+  },
+  "ctrl_pg": 7.032062880204426e-11,
+  "min_P_changed_rows": 1.0,
+  "parents": 12,
+  "cross_gpu": 2,
+  "no_donor_replays": 2
+ }
+}

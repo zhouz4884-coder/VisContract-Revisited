@@ -1,0 +1,58 @@
+{
+  "B": {
+    "table": {
+      "K": {
+        "mean_cpu": 0.0010039300811375787,
+        "mean_gpu": 0.0010039314785423718,
+        "positive_cpu": 10,
+        "positive_gpu": 10,
+        "max_page_difference": 6.247268976439235e-09
+      },
+      "V": {
+        "mean_cpu": 5.876302436466235e-06,
+        "mean_gpu": 5.877875390060731e-06,
+        "positive_cpu": 4,
+        "positive_gpu": 4,
+        "max_page_difference": 1.48483665901979e-08
+      },
+      "VA": {
+        "mean_cpu": 0.00146147458172788,
+        "mean_gpu": 0.0014614764935708948,
+        "positive_cpu": 6,
+        "positive_gpu": 6,
+        "max_page_difference": 1.90887738393819e-08
+      }
+    },
+    "ref64_error": 1.5987211554602254e-14,
+    "site_sensitivity": 4.844596042941074e-07,
+    "identity_error": 5.551115123125783e-17
+  },
+  "Q": {
+    "table": {
+      "K": {
+        "mean_cpu": 0.0004376319650692975,
+        "mean_gpu": 0.000437631965069297,
+        "positive_cpu": 12,
+        "positive_gpu": 12,
+        "max_page_difference": 7.318364664277155e-18
+      },
+      "V": {
+        "mean_cpu": -0.000404540704867129,
+        "mean_gpu": -0.000404540704867129,
+        "positive_cpu": 0,
+        "positive_gpu": 0,
+        "max_page_difference": 3.7947076036992655e-18
+      },
+      "VA": {
+        "mean_cpu": -0.0005141925727776486,
+        "mean_gpu": -0.0005141925727776487,
+        "positive_cpu": 0,
+        "positive_gpu": 0,
+        "max_page_difference": 7.15573433840433e-18
+      }
+    },
+    "ref64_error": 3.637978807091713e-12,
+    "site_sensitivity": 1.7607443281164592e-16,
+    "identity_error": 5.204170427930421e-18
+  }
+}

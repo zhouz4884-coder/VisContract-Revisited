@@ -1,0 +1,96 @@
+{
+  "decision": "STOP_CURRENT",
+  "phase": "R14/Pilot01",
+  "status": "complete",
+  "cal_gate": "NO_ROUTE",
+  "cal_fallback": [],
+  "P3_executed": false,
+  "selected": null,
+  "primary_control": null,
+  "primary_control_note": "未晋级，不按任务分另选对手。",
+  "routes": {
+    "ADDR": {
+      "B": false,
+      "Q": false
+    },
+    "COST": {
+      "B": false,
+      "Q": false
+    },
+    "BOTH": {
+      "B": false,
+      "Q": false
+    },
+    "ENERGY": {
+      "B": false,
+      "Q": false
+    }
+  },
+  "local": {
+    "B": {
+      "raw": 0.16028536229320334,
+      "half": 0.15053431538101367,
+      "head": 0.14160699259570644,
+      "layer": 0.14374104459786555,
+      "dF": 0.15296226012832384,
+      "dKN": 0.1544967396728605,
+      "dS": 0.1526685572434823,
+      "SS": 0.15141280238436758,
+      "SF": 0.15040887090582516,
+      "FS": 0.15140127012317092,
+      "FF": 0.15038551609470094,
+      "eF": 0.1441992731840084,
+      "oracle": 0.1404189956290172
+    },
+    "Q": {
+      "raw": 0.17476314372360147,
+      "half": 0.15357128728719122,
+      "head": 0.15064626569818668,
+      "layer": 0.15786968349935024,
+      "dF": 0.15955099830620467,
+      "dKN": 0.1384648161000563,
+      "dS": 0.15879290674655586,
+      "SS": 0.15825974393549433,
+      "SF": 0.15782211197042506,
+      "FS": 0.15817948618027944,
+      "FF": 0.15761055531929233,
+      "eF": 0.15720271031628208,
+      "oracle": 0.1386330175869833
+    }
+  },
+  "mechanism": {
+    "ADDR": "两模型均未胜过 K 加相邻分数的同容量对手",
+    "COST": "SF 在两模型对 SS 有配对局部增量，不能击败逐头静态或通过直接估计删页检查",
+    "BOTH": "Q 的交互通过，FF 局部损失未通过强对照。B 的交互删最佳页后转负",
+    "ENERGY": "单斜率方案未胜逐头静态和 K-only 能量对照",
+    "competing_field": "OCR 辅助线索，语义率未定。无法据此解释总体收益"
+  },
+  "storage": "21 (K2/V1), historical ROT whole-page GLOBAL FIT development decision retained, no new task comparison",
+  "statistics": "12 CAL parents shared across B and Q, all new fits leave one parent out, old FIT reused; no independent inference",
+  "observations": {
+    "B": 420,
+    "Q": 336,
+    "P1_old_outputs": 1920
+  },
+  "replay_verified": true,
+  "not_run": [
+    "supplementary CAL KLword (position gate failed)",
+    "new DEV inference, new U and 21 fits",
+    "24 synthetic pairs",
+    "serving timing and DEV bootstrap",
+    "independent confirmation"
+  ],
+  "technical": "Verified native carrier repeats, physical payloads, GQA maps, view permutations, per-fold donors, CPU double scoring and retargeting. Operational test invocation fixes in protocol_delta.zh.md.",
+  "independent_access": 0,
+  "reserve_access": 0,
+  "access_evidence": [
+    "design.lock.json",
+    "implementation.lock.json",
+    "p1/p1.binding.json",
+    "tables/audit.json",
+    "public/decode_B.json",
+    "public/decode_Q.json"
+  ],
+  "fallback": "no eligible candidate",
+  "next": "停止当前候选。只在未来另立授权问题时验证哪一种参考能够事前预告自然错误。"
+}

@@ -1,0 +1,158 @@
+{
+ "jobs": [
+  {
+   "stage": "p0a",
+   "job": "capture14 B capA 0 2",
+   "card": 0,
+   "start": "2027-01-01T00:27:54+08:00",
+   "duration_including_startup": 261.0
+  },
+  {
+   "stage": "p0b",
+   "job": "capture14 Q capA 0 2",
+   "card": 1,
+   "start": "2027-01-01T00:27:54+08:00",
+   "duration_including_startup": 303.0
+  },
+  {
+   "stage": "x0",
+   "job": "capture14 Q crossA 0 2",
+   "card": 0,
+   "start": "2027-01-01T00:32:25+08:00",
+   "duration_including_startup": 293.0
+  },
+  {
+   "stage": "x0",
+   "job": "fullcap14 B capA 2 12",
+   "card": 0,
+   "start": "2027-01-01T00:37:18+08:00",
+   "duration_including_startup": 90.0
+  },
+  {
+   "stage": "x1",
+   "job": "capture14 B crossA 0 2",
+   "card": 1,
+   "start": "2027-01-01T00:33:00+08:00",
+   "duration_including_startup": 216.0
+  },
+  {
+   "stage": "x1",
+   "job": "fullcap14 Q capA 2 12",
+   "card": 1,
+   "start": "2027-01-01T00:36:36+08:00",
+   "duration_including_startup": 275.0
+  },
+  {
+   "stage": "self0",
+   "job": "self14 B",
+   "card": 0,
+   "start": "2027-01-01T00:31:26+08:00",
+   "duration_including_startup": 66.0
+  },
+  {
+   "stage": "self1",
+   "job": "test_fit14 --cuda",
+   "card": 0,
+   "start": "2027-01-01T00:32:45+08:00",
+   "duration_including_startup": 12.0
+  },
+  {
+   "stage": "perm0",
+   "job": "perms14 B",
+   "card": 0,
+   "start": "2027-01-01T00:29:03+08:00",
+   "duration_including_startup": 320.0
+  },
+  {
+   "stage": "decode0",
+   "job": "decodecheck14 B",
+   "card": 0,
+   "start": "2027-01-01T00:40:35+08:00",
+   "duration_including_startup": 13.0
+  },
+  {
+   "stage": "decode0",
+   "job": "decodecheck14 Q",
+   "card": 0,
+   "start": "2027-01-01T00:41:12+08:00",
+   "duration_including_startup": 33.0
+  },
+  {
+   "stage": "pipe0",
+   "job": "train14 B fitA",
+   "card": 0,
+   "start": "2027-01-01T00:38:50+08:00",
+   "duration_including_startup": 61.0,
+   "within_training_seconds": 49.03
+  },
+  {
+   "stage": "pipe0",
+   "job": "evaluate14 B fitA evalA",
+   "card": 0,
+   "start": "2027-01-01T00:39:51+08:00",
+   "duration_including_startup": 62.0
+  },
+  {
+   "stage": "pipe1",
+   "job": "train14 Q fitA",
+   "card": 1,
+   "start": "2027-01-01T00:41:12+08:00",
+   "duration_including_startup": 135.0,
+   "within_training_seconds": 116.09
+  },
+  {
+   "stage": "pipe1",
+   "job": "evaluate14 Q fitA evalA",
+   "card": 1,
+   "start": "2027-01-01T00:43:27+08:00",
+   "duration_including_startup": 174.0
+  },
+  {
+   "stage": "screen0",
+   "job": "screen14 fitA evalA resultsA",
+   "card": 0,
+   "start": "2027-01-01T00:46:23+08:00",
+   "duration_including_startup": 1.0
+  },
+  {
+   "stage": "screen0",
+   "job": "collect14 fitA evalA resultsA observations",
+   "card": 0,
+   "start": "2027-01-01T00:46:24+08:00",
+   "duration_including_startup": 2.0
+  }
+ ],
+ "synth": {
+  "synthetic_only": true,
+  "trials": 1000,
+  "seed": 1414,
+  "errors": {
+   "probability": 5.865455117071068e-16,
+   "shift": 1.0529154379746688e-15,
+   "mass": 1.4114424991432821e-16,
+   "permutation": 1.261643605772099e-13,
+   "paired_rows": 1.9898548372898362e-16,
+   "ortho": 5.017113161923625e-13,
+   "leave_self": 1.2103170690481576e-14,
+   "head_sum": 3.5019252571930544e-15,
+   "interaction": 9.37663015233353e-15,
+   "gain": 5.086248195112667e-15,
+   "projection": 3.3104379468780094e-15,
+   "proxy": 6.45185173992567e-15,
+   "endpoint": 1.6653345369377348e-16,
+   "fixed_ratio": 4.3709567898628207e-17
+  }
+ },
+ "fit": {
+  "addr_profile_max_abs": 5.3734794391857577e-14,
+  "addr_autograd_max_pg": 8.743894497342808e-12,
+  "head_reference_max_abs": 5.240252676230739e-14,
+  "head_max_pg": 1.911715453945273e-14,
+  "head_cases": 1000,
+  "seconds": 9.112792183062993,
+  "passed": true,
+  "cuda_requested": true
+ },
+ "capture_fit_evaluation_seconds": 1870.0,
+ "note": "Wall seconds per bound worker, including I/O. CPU and overlapping diagnostics not summed as GPU work."
+}

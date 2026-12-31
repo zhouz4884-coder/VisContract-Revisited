@@ -1,0 +1,491 @@
+{
+ "created_utc": "2026-12-31T16:37:34Z",
+ "implementation": {
+  "Goal.md": "5c87f29a63362090dfd1d0ed1b0a08ae2c1c52ff3b699cad335825a32ca6b5ec",
+  "design.lock.json": "28b6a9fef4b740568fe9b749b1344cc15752c5304ec2a4114f3bcb573a680d81",
+  "runner14.sh": "48de960b1c9f4913a3d5b6dd7101211b5e5babf2126024746ec1723ff57aeff8",
+  "lock14.py": "3c007ed42ae245878b20a4508730fc995257bb0111f6a4ceedae1143d5bc35fa",
+  "capture14.py": "6dd13f7d87841d0e2e54952a0a674d8402e341fb9851851a8ba8871772752f61",
+  "fullcap14.py": "06466ee87e5ce2bfbef4ab8192aab639f606b30414d9439e8ccfed33e78d5afb",
+  "train14.py": "6c34251de4e0e2cbac82d026f09cc30a1ed25d132b232cc01354f946206fb70b",
+  "fit14.py": "1e748763a2469e8f9577c55ec6baa68e45cc309c5202adee78ef6635da5955c7",
+  "calc14.py": "7dedebfcb8e5c4bc3d8079f9e6231c8376c26a840b2bc2099eb09d0a505224b1",
+  "evaluate14.py": "b4dc9ed931471a12d045eec62299e0a28e3321be58310f087c2be54faddf489a",
+  "verify14.py": "ebaf6e45931ca43f048159a2fd706c564d8348e2bb810cec49400c1a4e4634f2",
+  "view14.py": "fccdbe9745038d96459244da3bb7d83d2edae94be9007ed93f5d499d0c9cfc45",
+  "perms14.py": "6d30c8a1317c0d7f08e33a5e58a22d7b57451d6cfd59d9e4c346080f68958fcc",
+  "self14.py": "0d0c2114d43665efb06d39f2aa09722a5f6ab5b3fb6b6ade1c15e7c210699199",
+  "test_score14.py": "4be4d71f319d823424f4720442c15c72de988267e53bd75569ad18b2175c32b8",
+  "test_fit14.py": "1a4228bfa3bdad9dc0df5540b1478fd492cf703fb9525afe3414adc367d4e2e2",
+  "R14_Gates.py": "90d54937a83204ee6598ae44a740098901d3de490154842a00010872a6f5bcbb",
+  "R14_Pilot_Reference.py": "f2de36ea3706e88aeb08bf3d15a2195b2f3852e90980aecf051af1bf15c4edd9",
+  "independent14.py": "68549713f5a20013a9aaa101a4d6ed87dd7ce1e144f9dc17fa1610b07a3899d1",
+  "seal14.py": "a75559780acc17ae21f92aa585013a579992779a7e7d177c0f1b6ce64509217d",
+  "screen14.py": "f12f0493623bc34fe40970bb59da64801a18055e945f4a03ad0b0ff58177dc6e"
+ },
+ "folds": [
+  {
+   "j": 0,
+   "train": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 1,
+   "train": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 2,
+   "train": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 3,
+   "train": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 4,
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 5,
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 6,
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 7,
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 8,
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 9,
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "j": 10,
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+   ]
+  },
+  {
+   "j": 11,
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "views": "Goal §4.3 literal compact JSON, PCG64, 1401:1403, M in training portion only",
+ "technical": "controlled native 12; fp64 joint after W; CPU NumPy implementation on each test site; FP32, BF16 sensitivity; offline teaching separated. Cross GPU capture 0,1",
+ "P2": "12 on CAL. 21 trained for P3 only per §7.2-7.3. No scores before locked implementation.",
+ "nd": "max(1e-7,10*max abs signed pair step error including constituent step abs errors), fallback excluded; all-layer mean",
+ "gate": "Goal §7.3 exact; arm P uses 3 individual results before averaging; no re-selection on DEV",
+ "P3": {
+  "menu": {
+   "ADDR": {
+    "arm": "dF",
+    "mandatory": [
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dP",
+     "dM"
+    ],
+    "layout12": [
+     "dF",
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dP",
+     "dM"
+    ],
+    "layout21": [
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF"
+    ],
+    "layout22": [
+     "raw"
+    ],
+    "frozen_swaps": "S,P1,P2,P3,M for claims using trained F"
+   },
+   "COST": {
+    "arm": "SF",
+    "mandatory": [
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "SS",
+     "SP",
+     "SM"
+    ],
+    "layout12": [
+     "SF",
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "SS",
+     "SP",
+     "SM",
+     "FS",
+     "FF"
+    ],
+    "layout21": [
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "SF",
+     "SS",
+     "FS",
+     "FF"
+    ],
+    "layout22": [
+     "raw"
+    ],
+    "frozen_swaps": "S,P1,P2,P3,M for claims using trained F"
+   },
+   "BOTH": {
+    "arm": "FF",
+    "mandatory": [
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "SS",
+     "SF",
+     "FS",
+     "PF",
+     "MF",
+     "FP",
+     "FM"
+    ],
+    "layout12": [
+     "FF",
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "SS",
+     "SF",
+     "FS",
+     "PF",
+     "MF",
+     "FP",
+     "FM"
+    ],
+    "layout21": [
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "FF",
+     "SS",
+     "SF",
+     "FS"
+    ],
+    "layout22": [
+     "raw"
+    ],
+    "frozen_swaps": "S,P1,P2,P3,M for claims using trained F"
+   },
+   "ENERGY": {
+    "arm": "eF",
+    "mandatory": [
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "eK",
+     "eS",
+     "eP",
+     "eM"
+    ],
+    "layout12": [
+     "eF",
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "eK",
+     "eS",
+     "eP",
+     "eM"
+    ],
+    "layout21": [
+     "raw",
+     "half",
+     "full",
+     "layer",
+     "head",
+     "dK",
+     "dKN",
+     "dS",
+     "dF",
+     "eF"
+    ],
+    "layout22": [
+     "raw"
+    ],
+    "frozen_swaps": "S,P1,P2,P3,M for claims using trained F"
+   }
+  },
+  "parents": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "models": [
+   "B",
+   "Q"
+  ],
+  "synth_pairs": 24,
+  "bootstrap": 50000
+ },
+ "P4": "Goal §9; user requests public anonymous materials"
+}

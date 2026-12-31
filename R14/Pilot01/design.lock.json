@@ -1,0 +1,78 @@
+{
+ "stage": "R14 Pilot01",
+ "version": 1,
+ "at": "2026-12-31T16:26:02.175819+00:00",
+ "algorithms": {
+  "Goal.md": "5c87f29a63362090dfd1d0ed1b0a08ae2c1c52ff3b699cad335825a32ca6b5ec",
+  "p1/p1.lock.json": "e75714c71a44d06e9a9fb3aaf32768c34606a37c1eb061bfd013bbf5a8b37494",
+  "R14_Gates.py": "90d54937a83204ee6598ae44a740098901d3de490154842a00010872a6f5bcbb",
+  "R14_Pilot_Reference.py": "f2de36ea3706e88aeb08bf3d15a2195b2f3852e90980aecf051af1bf15c4edd9",
+  "runner14.sh": "48de960b1c9f4913a3d5b6dd7101211b5e5babf2126024746ec1723ff57aeff8",
+  "lock14.py": "3c007ed42ae245878b20a4508730fc995257bb0111f6a4ceedae1143d5bc35fa"
+ },
+ "upstream": {
+  "R10/allow10.json": "4e475ecc6b586422227708dfc24f850ae51167ffb7ea96164f396054b64dbd3a",
+  "R12/F01/guard12.py": "73474dd7df5fa8c46611c5d8faa8862ddaa761261ee0632104a886166786b4ad",
+  "R12/F01/metric12.py": "35810e30de3837c801016f71409e09d2a37cfe9de4d76749a226ccf6764cd3b2",
+  "R12/F01/execution.lock.json": "52d38d688b4e3d7b50398e528601558db047b8dcb21bf355fc1082953124030a",
+  "R12/F01/pack12.py": "6c8317d469c8333cb379db8377629cdc9d79e733197a7ab82b762b0cd7148102",
+  "R12/F01/routing12c.py": "a4f1fb6839b72075f16367e2b668997b1605b1e4746de10fafddc3283d0ce42a",
+  "R13/F01/main.receipt.json": "25bc14f9ed6b2c9ee9a12f3fd5f48c552c60de543095ad97a62156f9d5047b9c",
+  "R13/F01/protocol.lock.json": "9b0b2f87a96150c35a45241f00272f80f6a43ab823f5c23ae8df61905f83792d",
+  "R13/F01/base13b.py": "da5de12808b52ecb37a00d87a6bda6bf400b741a22abbc9ad35aece0dbaaacaf",
+  "R13/F01/runner13.sh": "867cb79fcee061565d4caba321e5eef58522db889897fb5b5c994cc2adc151ba",
+  "R13/F01/hookmain.py": "d337a17bd510b42208f4bdd92af0ac6592bf6e75063dedf40b3baf20c1077bbf"
+ },
+ "history_env": {
+  "B": {
+   "tag": "B",
+   "torch": "2.9.1+cu128",
+   "transformers": "5.22.1",
+   "cuda": "12.8",
+   "prior_env": "84b89feaaee3e6b7c70bba5c524c63d57beb57a6275cc45d2043a688bc23906c"
+  },
+  "Q": {
+   "tag": "Q",
+   "torch": "2.9.1+cu128",
+   "transformers": "4.57.6",
+   "cuda": "12.8",
+   "prior_env": "a0de848e057c5e3553dffdfc6e8bbfe76e74b3f8da523816051fe698dd3b0f21"
+  }
+ },
+ "protocol": "Goal.md sections 0-9 replace local pilot design. Public delivery only by explicit user instruction. No change to frozen upstream.",
+ "models": {
+  "B": 0,
+  "Q": 1
+ },
+ "precision": "native BF16 plus FP64; FP32 sensitivity",
+ "devices": "dual RTX 3090 cross-run CAL 0,1",
+ "fit": "ROT GLOBAL K,V. 12 leave-one-parent-out; existing FIT reused. 21 independent in P3.",
+ "access": {
+  "cal": 12,
+  "dev": 48,
+  "authorized_qids": 108,
+  "independent_access": 0,
+  "reserve_access": 0,
+  "fake_rejections": 5
+ },
+ "p1": "masked old licensed records only; no feedback",
+ "seeds": {
+  "P": [
+   1401,
+   1402,
+   1403
+  ],
+  "synth": 1414,
+  "bootstrap": 6123012
+ },
+ "views": "K KN S F P M per physical owner see Goal 4.3",
+ "routes": [
+  "ADDR",
+  "COST",
+  "BOTH",
+  "ENERGY"
+ ],
+ "trigger": "Goal 7.3, max passing models, fixed tie order, single optional ADDR KLword; NO_ROUTE forbids further generation",
+ "evaluation": "5 references incl static and representative native as defined in Goal; locked implementation before CAL screening; decision Goal section 9",
+ "scope": "P2 on B and Q CAL only. P3 on DEV48 and 24 synthetic pairs only if triggered."
+}
