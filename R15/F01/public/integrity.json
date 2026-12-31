@@ -1,0 +1,52 @@
+{
+ "calibration": {
+  "E": "GL",
+  "Q": {
+   "actual": {
+    "R": "half",
+    "RV": "full",
+    "RAV": "full",
+    "KLpos": "full"
+   },
+   "unit": {
+    "R": "half",
+    "RV": "half",
+    "RAV": "half",
+    "KLpos": "full"
+   }
+  }
+ },
+ "technical": {
+  "E": {
+   "pages": 96,
+   "measured_turns_excluding_BF": 768,
+   "archive_min": 1747880,
+   "archive_max": 1825832,
+   "n_range": [
+    252,
+    266
+   ],
+   "joint_elapsed": 1435.6457375499886,
+   "peak_bytes": 16089705984,
+   "max_probability_drift": 0.0,
+   "interventions_nonidentity": 0,
+   "nonbaseline_Q_checks": 0
+  },
+  "Q": {
+   "pages": 96,
+   "measured_turns_excluding_BF": 1728,
+   "archive_min": 13882432,
+   "archive_max": 18331968,
+   "n_range": [
+    2226,
+    2990
+   ],
+   "joint_elapsed": 2189.8078913145,
+   "peak_bytes": 17883483648,
+   "max_probability_drift": 1.1102230246251565e-15,
+   "interventions_nonidentity": 1344,
+   "nonbaseline_Q_checks": 1344
+  }
+ },
+ "ordered_public_record_set": "6ee6a12d79888ef20db6aac5640877ea29bdfd852445a8b8886a8f00f136ea1c"
+}

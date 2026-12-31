@@ -1,0 +1,36 @@
+{
+ "model": "Q",
+ "calibration": "e77fefe5d3fec7461fa5082209e21a7df80d7db91480590f36aef1b29da2a64e",
+ "manifest": "052110e79db1ce4fdee645db19f10714c280489e2d19b6721959b7f9efc225ee",
+ "code": {
+  "common15.py": "2b845c26e2a1113a6392926362e1a72431715118ad64f1ad99c40deffa0b50b8",
+  "design.zh.md": "e5c454a7569ce40a3e5e412502036ac2a31d0a33b50d638e467889f1c9c67a99",
+  "natural_plan.zh.md": "6009d688b8e1e84da36acb5e93c345d9af2d6afe3bcf305f7d05789021e840ff",
+  "read15.py": "16b25cb30f7034bbec2ec98759ab57312a97e0a3941ac889bd8517e68e27a7a3",
+  "geom15.py": "dad75f16ef015b8a95b2b366a52d3e6dc88c5a6740a308f10a25a774b31a944d",
+  "cal15.py": "dede3a95f21123954ea98954b525d83c9ce720e2c3110450214ffcf103c55b31",
+  "path15.py": "71d4c8f7c6f2b3cb27881c6d00bcbe6c1aa6fc0fac3f74bd4a55ac571ec43d8f",
+  "qread15.py": "81451a6a54c751a0cf1401efda52f75e4a4c45002d26c86b78963c2ba3078590",
+  "newpage15.py": "1db1dc363f32a8bc72e596998ae202bfb0d456ebd747cda974c7990703fabfba",
+  "natural15.py": "5b2427d39d34050523e4642c5f2e78849655865feca2d7aa71346995960e2e33",
+  "resident15.py": "137dc0c44d59b688196176bb471c5ce8a0b61eef83ca1f69167cbdb5ed2b43b0",
+  "runner15.sh": "1742e8cec20ce42ffcf591cca38a644fa73bcce070e770c71cf9aa7176af0e5d",
+  "new15_hd.lock.json": "b3e752e64317f42a54038f328526a7bd0ebeea844fc6fda018e3f0a7972a07a8"
+ },
+ "arms": [
+  "BF",
+  "raw",
+  "half",
+  "full",
+  "unit_raw",
+  "unit_half",
+  "unit_full",
+  "equal",
+  "head",
+  "dKN"
+ ],
+ "n": 96,
+ "gold_visible": false,
+ "control": "locked before first evaluation per technical version; no scores until completion",
+ "amendments": []
+}

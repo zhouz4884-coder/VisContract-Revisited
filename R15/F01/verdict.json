@@ -1,0 +1,77 @@
+{
+ "stage": "R15/F01",
+ "decision": "HOLD_SCOPED",
+ "complete": true,
+ "primary": {
+  "E_fixed_GG_minus_selected": {
+   "mean": 4.961641549691863,
+   "simultaneous95": [
+    -2.6031869492463073,
+    12.526470048630033
+   ],
+   "ordinary95": [
+    -1.6496509735442033,
+    11.54541411052442
+   ],
+   "U": {
+    "mean": 4.961641549691865,
+    "first48": 6.855941490375453,
+    "last48": 3.0673416090082752,
+    "located87": 4.6988071407936935
+   },
+   "drop_best": 3.961237776530726,
+   "wins": 20,
+   "ties": 68,
+   "losses": 8
+  },
+  "Q_RV_minus_R": {
+   "mean": -1.456737706737706,
+   "simultaneous95": [
+    -4.921848714800321,
+    2.0083733013249088
+   ],
+   "ordinary95": [
+    -4.5518236826830565,
+    1.522760153619529
+   ],
+   "U": {
+    "mean": -1.4567377067377063,
+    "first48": -1.4619813057313058,
+    "last48": -1.4514941077441073,
+    "located87": -2.362771328288569
+   },
+   "drop_best": -1.9983875773349453,
+   "wins": 12,
+   "ties": 71,
+   "losses": 13
+  }
+ },
+ "conclusion": "保留结构性路径和测量偏差研究；新任务的两个主比较都跨零，暂不建议打开独立集。",
+ "coverage": {
+  "new_parents": 96,
+  "new_unique_questions": 192,
+  "new_model_arm_parent_records": 1440,
+  "new_free_responses": 2880,
+  "historical_first_question_replay": 48,
+  "historical_direction_sites": 756,
+  "old_late_negative_controls": 108,
+  "new_late_negative_controls": 250
+ },
+ "stronger_descriptive_only": "E4B unit V GG - GL +11.78 U, not a primary contrast. The effect difference across V backgrounds remains uncertain.",
+ "lost_predictions": [
+  "Qwen R no longer selects half on the new development geometry.",
+  "No stable first-order scaling on the BF16 suffix.",
+  "E4B historical low-mass joint ordering did not transfer in the calibrated background."
+ ],
+ "retained": [
+  "Fixed directional perturbations eliminate the original sign boundary.",
+  "Late earlier-text intervention has zero current effect at both endpoints.",
+  "Earlier text and late current reads can separately change first-divergence decisions."
+ ],
+ "no_budget_claim": true,
+ "independent_access": 0,
+ "reserve_access": 0,
+ "actual_selection": "E: GL. Q actual: half vs full. Q unit: half vs half.",
+ "independent_confirmation": false,
+ "next": "复核 E4B 在两种 V 背景下的预锁读法和局部指标对真实答案的选择代价，不扩展优化器。"
+}

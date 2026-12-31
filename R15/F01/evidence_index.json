@@ -1,0 +1,55 @@
+{
+ "summary": [
+  "summary.zh.md",
+  "verdict.json"
+ ],
+ "design": [
+  "design.zh.md",
+  "protocol_notes.zh.md",
+  "natural_plan.zh.md",
+  "probe_protocol.zh.md",
+  "new_E.lock.json",
+  "new_Q.lock.json"
+ ],
+ "history": [
+  "history/README.zh.md",
+  "history/audit.json"
+ ],
+ "direction": [
+  "direction.png",
+  "xi_results.zh.md",
+  "public/xi_B.json",
+  "public/xi_Q.json",
+  "xi15_summary.json"
+ ],
+ "path": [
+  "pathstats.zh.md",
+  "public/path_scores.csv",
+  "public/pathstats.json"
+ ],
+ "temperature": [
+  "slope.zh.md",
+  "public/slope.json"
+ ],
+ "prospective": [
+  "public/E_cal.json",
+  "public/Q_cal.json",
+  "public/new_scores.csv",
+  "public/new_stats.json",
+  "public/integrity.json",
+  "public/sensitivity.json",
+  "effects.png"
+ ],
+ "transfer": [
+  "transfer.zh.md",
+  "public/transfer.json",
+  "public/bridge.json"
+ ],
+ "replay": [
+  "README.md",
+  "replay15.py",
+  "records.json",
+  "records.zip",
+  "SHA256SUMS"
+ ]
+}

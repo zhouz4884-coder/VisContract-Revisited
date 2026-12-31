@@ -1,0 +1,110 @@
+{
+  "source_sha": {
+    "p0/anonymous.csv.gz": "a040eb343cefc3b3db9b84df41887df0f1d32e8c86a93bd83f90ea420cec5620",
+    "p0/turns.csv.gz": "5a967269e1697e67a52f68c093812cdff6db6eb70878df610816164565a2a934",
+    "cal_summary/grid.csv.gz": "dc3fc1550cffbc2100b418094046ce54a9afe0d4564d2cfb0a064d2280a8c099",
+    "geometry/geo12_uniform.csv": "bf12f37c4b9c54c1a9ec8ba076647f9d81408a8832477ac2a6f70a0952913413",
+    "geometry/geo12_groups.csv": "cd8b5502a74b33477a7d2e0ec8285c32d2ba8099a5e355718426fa28385ce9d7",
+    "observations.zip": "f131568ef986b5b7b5fca47ab95e42552e7e89762b64becf2bf38003e355ebb0"
+  },
+  "draws": 50000,
+  "seed": 150115,
+  "all_partitions": 18116083216,
+  "historical_replay_only": true,
+  "Xi_error_half": 6.661338147750939e-16,
+  "Xi_error_linear": 3.608224830031759e-16,
+  "E4B": {
+    "res": {
+      "U_GL": 54.89105593151226,
+      "U_GG": 71.45083894064872,
+      "first_GL": 72.91867954911434,
+      "first_GG": 88.5922159887798,
+      "wins": 11,
+      "losses": 1,
+      "first_gain_share": 0.6941400666984278,
+      "both_gain_share": 0.47701745555465946,
+      "KL1_delta_sum": 19.362469359725118,
+      "KL1_delta_six": 19.380643890964123,
+      "KL1_delta_other_mean": -0.0004327269342620108,
+      "KL1_GL": 0.4108360367117028,
+      "KL1_GG": 0.8142208150393095,
+      "KL1_median_GL": 0.07044874645709108,
+      "KL1_median_GG": 0.01941344561941588,
+      "KL1_lower": 28,
+      "KLOld_GL": 0.3915051481205977,
+      "KLOld_GG": 0.6031129544418473,
+      "BF_perfect_n": 39,
+      "BF_perfect_KL1_delta": 0.31595548586775407,
+      "BF_perfect_exact_GL": 27,
+      "BF_perfect_exact_GG": 35,
+      "conditional_bounds": {
+        "13": {
+          "teacher_top_max": 0.679178699175393,
+          "gl_teacher_top_max": 0.46879062662624377,
+          "gg_teacher_top_min": 0.0001431255170429761,
+          "gg_teacher_top_max": 0.9740426428022031,
+          "teacher_margin_improvement_min": 3.75,
+          "selected_bernoulli_increase_max": 5.294495795405825,
+          "other_conditional_term_increase_min": -2.8989295987729173,
+          "nearest_tie_KL_max": 0.06566019882659008
+        },
+        "39": {
+          "teacher_top_max": 0.6224593312018546,
+          "gl_teacher_top_max": 0.16451646289656316,
+          "gg_teacher_top_min": 1.709605997914463e-05,
+          "gg_teacher_top_max": 0.8175744761936437,
+          "teacher_margin_improvement_min": 3.125,
+          "selected_bernoulli_increase_max": 5.6412914241605305,
+          "other_conditional_term_increase_min": 2.266999756155678,
+          "nearest_tie_KL_max": 0.030299861980765924
+        }
+      }
+    },
+    "shift": {
+      "U_GL": 54.89105593151226,
+      "U_GG": 71.45083894064872,
+      "first_GL": 72.91867954911434,
+      "first_GG": 88.5922159887798,
+      "wins": 11,
+      "losses": 1,
+      "first_gain_share": 0.6941400666984278,
+      "both_gain_share": 0.47701745555465946,
+      "KL1_delta_sum": 19.605429146391415,
+      "KL1_delta_six": 19.3503027711223,
+      "KL1_delta_other_mean": 0.006074437506407566,
+      "KL1_GL": 0.40577437448948817,
+      "KL1_GG": 0.8142208150393095,
+      "KL1_median_GL": 0.07131327260075851,
+      "KL1_median_GG": 0.01941344561941588,
+      "KL1_lower": 29,
+      "KLOld_GL": 0.3918391161079304,
+      "KLOld_GG": 0.6031129544418473,
+      "BF_perfect_n": 39,
+      "BF_perfect_KL1_delta": 0.3211612365649734,
+      "BF_perfect_exact_GL": 27,
+      "BF_perfect_exact_GG": 35,
+      "conditional_bounds": {
+        "13": {
+          "teacher_top_max": 0.679178699175393,
+          "gl_teacher_top_max": 0.46879062662624377,
+          "gg_teacher_top_min": 0.0001431255170429761,
+          "gg_teacher_top_max": 0.9740426428022031,
+          "teacher_margin_improvement_min": 3.75,
+          "selected_bernoulli_increase_max": 5.294495795405825,
+          "other_conditional_term_increase_min": -2.9765706947468917,
+          "nearest_tie_KL_max": 0.06566019882659008
+        },
+        "39": {
+          "teacher_top_max": 0.6224593312018546,
+          "gl_teacher_top_max": 0.18242552380635635,
+          "gg_teacher_top_min": 1.709605997914463e-05,
+          "gg_teacher_top_max": 0.8175744761936437,
+          "teacher_margin_improvement_min": 3.0,
+          "selected_bernoulli_increase_max": 5.697430197963669,
+          "other_conditional_term_increase_min": 2.2521217190430267,
+          "nearest_tie_KL_max": 0.030299861980765924
+        }
+      }
+    }
+  }
+}

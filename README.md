@@ -1,5 +1,11 @@
 # VisContract 再研究
 
+**[R15 机制测量报告](R15/F01/summary.zh.md) · [实际干预](R15/F01/pathstats.zh.md) · [96 份新财报](R15/F01/transfer.zh.md) · [CPU 复算](R15/F01/README.md)**
+
+R15 在相同视觉归档上改变读法。统一温度方向后，首读与后读原有的符号分界消失。E4B 的 358 次前文晚层负对照均未改变当前词表。两项任务主比较的同时区间均跨零。判决 **HOLD_SCOPED**，独立与候补材料继续封存。
+
+## R14 历史记录
+
 **[R14 预检报告](R14/Pilot01/summary.zh.md) · [匿名 CPU 复算](R14/Pilot01/README.md) · [逐页数据](R14/Pilot01/tables/cal_oof.csv)**
 
 在同一份 K1/V2 缓存里，用本页 V 幅值评价修正力度，相对符号视图在 Gemma 4 E2B 的 10/12 页和 Qwen2.5-VL-7B 的 12/12 页降低了局部读出损失。但两款模型的逐头静态校准都更好。四条路线均未通过预设筛选，判决 **STOP_CURRENT**。未触发新双问生成，独立集与候补集继续封存。
