@@ -1,0 +1,51 @@
+{
+  "hash": "97cd75e6a41f8b265973d451f6fecb93ca8c12727360ecc616f2b35a996ace79",
+  "same": {
+    "single": {
+      "n": 576,
+      "full": 395,
+      "choice": 407,
+      "reverse_row_full": 77,
+      "reverse_row_choice": 83,
+      "valid": 551,
+      "tie_full": 0,
+      "tie_choice": 0
+    },
+    "pooled": {
+      "n": 576,
+      "full": 572,
+      "choice": 576,
+      "reverse_row_full": 0,
+      "reverse_row_choice": 0,
+      "valid": 572,
+      "tie_full": 0,
+      "tie_choice": 0
+    },
+    "max_replay_error": 0,
+    "whole_gap": 5.626678466796875e-05
+  },
+  "reverse": {
+    "single": {
+      "n": 576,
+      "full": 247,
+      "choice": 253,
+      "reverse_row_full": 128,
+      "reverse_row_choice": 131,
+      "valid": 549,
+      "tie_full": 0,
+      "tie_choice": 0
+    },
+    "pooled": {
+      "n": 576,
+      "full": 448,
+      "choice": 448,
+      "reverse_row_full": 48,
+      "reverse_row_choice": 48,
+      "valid": 576,
+      "tie_full": 0,
+      "tie_choice": 0
+    },
+    "max_replay_error": null,
+    "whole_gap": 5.2928924560546875e-05
+  }
+}

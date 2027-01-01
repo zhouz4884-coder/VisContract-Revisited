@@ -1,5 +1,7 @@
 # VisContract 再研究
 
+**[两张映射表的组合预检](probes/TextCompose01/README.md) · [分解与对照](probes/TextCompose01/contrasts.json)**　穷举四个实体的 576 种两表组合，比较单次读取、保持事实不变的重编号及两表行序对照。单模型探索，独立于正式 R16。
+
 **[合成文本 KV 传递预检](probes/TextRelay01/README.md) · [复算结果](probes/TextRelay01/results.json)**　单模型 CPU 诊断。两次隔离写入的层边界通过检查。相同过渡文字的状态可区分，模型首选未跟随事实变化，外部读出对行序敏感。独立于 R15 与正式 R16。
 
 **[R15 机制测量报告](R15/F01/summary.zh.md) · [实际干预](R15/F01/pathstats.zh.md) · [96 份新财报](R15/F01/transfer.zh.md) · [CPU 复算](R15/F01/README.md)**

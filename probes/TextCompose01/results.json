@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "python": "3.13.5",
+    "torch": "2.11.0+cpu",
+    "transformers": "5.4.0",
+    "tokenizers": "0.22.2",
+    "precision": "float32",
+    "source": {
+      "worlds.py": "17acaca1b988829a56b6a5ca84f6721dd7a2859502812261ee64b59a009f6f9e",
+      "measure.py": "3077a6a40dd9dca06b6adaed1a13bc6204efd3c30b28cc8fb73da75502df678a"
+    },
+    "bounds": [
+      32,
+      60,
+      92
+    ],
+    "control_gap": 4.887580871582031e-05,
+    "v_cache_blocked_gap": 0.0,
+    "masked_query_controls": "exact",
+    "target": "A"
+  },
+  "whole_vocab": {
+    "correct": {
+      "F": 429,
+      "P": 144,
+      "V": 540
+    },
+    "patterns_PVF": {
+      "000": 6,
+      "010": 141,
+      "011": 285,
+      "101": 30,
+      "111": 114
+    },
+    "both_subquestions": 114,
+    "both_correct_F_wrong": 0,
+    "union_lower_bound": 0,
+    "single_source_F_correct": [
+      0,
+      84
+    ],
+    "serial": {
+      "C_count_over_6": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "D_count_over_24": [
+        [
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          21,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ],
+      "correct": 78,
+      "correct_via_wrong_box": 0,
+      "correct_only_serial": 0,
+      "correct_only_direct": 351
+    },
+    "op_triples": {
+      "eligible": 30,
+      "two_directions": {
+        "mixed": 24,
+        "row": 2,
+        "right": 2,
+        "out": 2
+      },
+      "all_steps": {
+        "right": 19,
+        "value": 9,
+        "entity": 5,
+        "row": 15,
+        "out": 12
+      }
+    },
+    "component_pass_triples": {
+      "eligible": 0,
+      "two_directions": {},
+      "all_steps": {}
+    },
+    "squares": {
+      "all": 432,
+      "P_V_all": 0,
+      "P_V_all_F_not_all": 0,
+      "F_all": 131,
+      "P_V_F_all": 0
+    }
+  },
+  "four_choices": {
+    "correct": {
+      "F": 455,
+      "P": 286,
+      "V": 570
+    },
+    "patterns_PVF": {
+      "010": 79,
+      "011": 211,
+      "100": 6,
+      "110": 36,
+      "111": 244
+    },
+    "both_subquestions": 280,
+    "both_correct_F_wrong": 36,
+    "union_lower_bound": 0,
+    "single_source_F_correct": [
+      144,
+      144
+    ],
+    "serial": {
+      "C_count_over_6": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ]
+      ],
+      "D_count_over_24": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          21,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          21
+        ]
+      ],
+      "correct": 210,
+      "correct_via_wrong_box": 3,
+      "correct_only_serial": 16,
+      "correct_only_direct": 261
+    },
+    "op_triples": {
+      "eligible": 38,
+      "two_directions": {
+        "mixed": 31,
+        "row": 3,
+        "right": 4
+      },
+      "all_steps": {
+        "right": 33,
+        "value": 12,
+        "entity": 8,
+        "row": 23
+      }
+    },
+    "component_pass_triples": {
+      "eligible": 12,
+      "two_directions": {
+        "mixed": 9,
+        "right": 3
+      },
+      "all_steps": {
+        "right": 15,
+        "row": 8,
+        "value": 1
+      }
+    },
+    "squares": {
+      "all": 432,
+      "P_V_all": 64,
+      "P_V_all_F_not_all": 23,
+      "F_all": 175,
+      "P_V_F_all": 41
+    }
+  },
+  "decomposition": {
+    "mean_target_margin": 2.1775036145139626,
+    "additive_margin": 0.0,
+    "mixed_margin": 2.1775036145139626,
+    "square_mean": 2.1775036145139626,
+    "square_positive": 432,
+    "square_negative": 0,
+    "strict_four": 175,
+    "additive_hit": 164,
+    "full_hit": 455,
+    "fixed": 291,
+    "broken": 0
+  },
+  "formats": {
+    "F": {
+      "valid": 533,
+      "top_ties": 0,
+      "candidate_ties": 0
+    },
+    "P": {
+      "valid": 144,
+      "top_ties": 0,
+      "candidate_ties": 0
+    },
+    "V": {
+      "valid": 546,
+      "top_ties": 0,
+      "candidate_ties": 0
+    }
+  }
+}
