@@ -1,5 +1,7 @@
 # VisContract 再研究
 
+**[合成文本 KV 传递预检](probes/TextRelay01/README.md) · [复算结果](probes/TextRelay01/results.json)**　单模型 CPU 诊断。两次隔离写入的层边界通过检查。相同过渡文字的状态可区分，模型首选未跟随事实变化，外部读出对行序敏感。独立于 R15 与正式 R16。
+
 **[R15 机制测量报告](R15/F01/summary.zh.md) · [实际干预](R15/F01/pathstats.zh.md) · [96 份新财报](R15/F01/transfer.zh.md) · [CPU 复算](R15/F01/README.md)**
 
 R15 在相同视觉归档上改变读法。统一温度方向后，首读与后读原有的符号分界消失。E4B 的 358 次前文晚层负对照均未改变当前词表。两项任务主比较的同时区间均跨零。判决 **HOLD_SCOPED**，独立与候补材料继续封存。
