@@ -1,0 +1,1331 @@
+{
+  "1234": {
+    "base": {
+      "visible": {
+        "target": 80,
+        "control": 101
+      },
+      "donor": {
+        "target": 39,
+        "control": 101
+      },
+      "visible_native": {
+        "target": 78,
+        "control": 98
+      },
+      "donor_native": {
+        "target": 37,
+        "control": 98
+      },
+      "changed": {
+        "target": 0,
+        "control": 0
+      },
+      "rescued": {
+        "target": 0,
+        "control": 0
+      },
+      "lost": {
+        "target": 0,
+        "control": 0
+      },
+      "mean_visible_advantage": 0.6473396519819895,
+      "median_advantage": 0.6396843194961548,
+      "changed_visible_to_donor": 0,
+      "matching": {
+        "n": 96,
+        "raw": 181,
+        "ctr": 248,
+        "fixed": 94,
+        "broken": 27,
+        "raw_all": 1,
+        "ctr_all": 12,
+        "gt": 52,
+        "zero": 0,
+        "separated": 51,
+        "unrecoverable": 44,
+        "two_ok": 55,
+        "two_only": 3,
+        "near": 0,
+        "min_gamma": -1.2047109603881836,
+        "median_gamma": 0.01741647720336914,
+        "max_gamma": 0.9163042704264323,
+        "quantiles": [
+          -0.786628007888794,
+          -0.21016430854797363,
+          0.15019965171813965,
+          0.49883413314819336
+        ],
+        "raw_worst_median": -1.0710859298706055
+      },
+      "pair_positive": 84,
+      "pair_flip": 0,
+      "to_donor_positive": 12,
+      "donor_shift_blocks": 0
+    },
+    "K": {
+      "visible": {
+        "target": 46,
+        "control": 102
+      },
+      "donor": {
+        "target": 72,
+        "control": 102
+      },
+      "visible_native": {
+        "target": 42,
+        "control": 100
+      },
+      "donor_native": {
+        "target": 71,
+        "control": 100
+      },
+      "changed": {
+        "target": 62,
+        "control": 33
+      },
+      "rescued": {
+        "target": 6,
+        "control": 11
+      },
+      "lost": {
+        "target": 40,
+        "control": 10
+      },
+      "mean_visible_advantage": -0.3908135195573171,
+      "median_advantage": -0.450748085975647,
+      "changed_visible_to_donor": 24,
+      "matching": {
+        "n": 96,
+        "raw": 148,
+        "ctr": 168,
+        "fixed": 53,
+        "broken": 33,
+        "raw_all": 1,
+        "ctr_all": 5,
+        "gt": 12,
+        "zero": 0,
+        "separated": 11,
+        "unrecoverable": 84,
+        "two_ok": 14,
+        "two_only": 2,
+        "near": 0,
+        "min_gamma": -1.8105640411376953,
+        "median_gamma": -0.5892176628112793,
+        "max_gamma": 0.4784688949584961,
+        "quantiles": [
+          -1.4029018878936768,
+          -0.9386067390441895,
+          -0.15119504928588867,
+          0.20159196853637695
+        ],
+        "raw_worst_median": -1.5869417190551758
+      },
+      "pair_positive": 25,
+      "pair_flip": 59,
+      "to_donor_positive": 71,
+      "donor_shift_blocks": 24
+    },
+    "V": {
+      "visible": {
+        "target": 86,
+        "control": 102
+      },
+      "donor": {
+        "target": 38,
+        "control": 102
+      },
+      "visible_native": {
+        "target": 84,
+        "control": 100
+      },
+      "donor_native": {
+        "target": 38,
+        "control": 100
+      },
+      "changed": {
+        "target": 9,
+        "control": 3
+      },
+      "rescued": {
+        "target": 7,
+        "control": 2
+      },
+      "lost": {
+        "target": 1,
+        "control": 1
+      },
+      "mean_visible_advantage": 0.6896317501862844,
+      "median_advantage": 0.6857777833938599,
+      "changed_visible_to_donor": 1,
+      "matching": {
+        "n": 96,
+        "raw": 188,
+        "ctr": 250,
+        "fixed": 90,
+        "broken": 28,
+        "raw_all": 1,
+        "ctr_all": 15,
+        "gt": 52,
+        "zero": 0,
+        "separated": 51,
+        "unrecoverable": 44,
+        "two_ok": 54,
+        "two_only": 2,
+        "near": 0,
+        "min_gamma": -1.2393913269042969,
+        "median_gamma": 0.02384455998738607,
+        "max_gamma": 0.8535639444986979,
+        "quantiles": [
+          -0.6927804946899414,
+          -0.1922940413157145,
+          0.17610621452331543,
+          0.5597586631774902
+        ],
+        "raw_worst_median": -1.0846681594848633
+      },
+      "pair_positive": 83,
+      "pair_flip": 1,
+      "to_donor_positive": 13,
+      "donor_shift_blocks": 4
+    },
+    "KV": {
+      "visible": {
+        "target": 49,
+        "control": 103
+      },
+      "donor": {
+        "target": 69,
+        "control": 103
+      },
+      "visible_native": {
+        "target": 45,
+        "control": 101
+      },
+      "donor_native": {
+        "target": 67,
+        "control": 101
+      },
+      "changed": {
+        "target": 61,
+        "control": 33
+      },
+      "rescued": {
+        "target": 7,
+        "control": 11
+      },
+      "lost": {
+        "target": 38,
+        "control": 9
+      },
+      "mean_visible_advantage": -0.3511228660742442,
+      "median_advantage": -0.3705102205276489,
+      "changed_visible_to_donor": 22,
+      "matching": {
+        "n": 96,
+        "raw": 152,
+        "ctr": 167,
+        "fixed": 50,
+        "broken": 35,
+        "raw_all": 1,
+        "ctr_all": 6,
+        "gt": 12,
+        "zero": 0,
+        "separated": 11,
+        "unrecoverable": 84,
+        "two_ok": 14,
+        "two_only": 2,
+        "near": 0,
+        "min_gamma": -1.7456302642822266,
+        "median_gamma": -0.47017765045166016,
+        "max_gamma": 0.49283599853515625,
+        "quantiles": [
+          -1.3754684925079346,
+          -0.8550817966461182,
+          -0.12668371200561523,
+          0.19329023361206055
+        ],
+        "raw_worst_median": -1.5333871841430664
+      },
+      "pair_positive": 25,
+      "pair_flip": 59,
+      "to_donor_positive": 71,
+      "donor_shift_blocks": 24
+    },
+    "hideP": {
+      "visible": {
+        "target": 54,
+        "control": 47
+      },
+      "donor": {
+        "target": 52,
+        "control": 47
+      },
+      "visible_native": {
+        "target": 48,
+        "control": 44
+      },
+      "donor_native": {
+        "target": 42,
+        "control": 44
+      },
+      "changed": {
+        "target": 92,
+        "control": 80
+      },
+      "rescued": {
+        "target": 13,
+        "control": 2
+      },
+      "lost": {
+        "target": 39,
+        "control": 56
+      },
+      "mean_visible_advantage": 0.02288605769475301,
+      "median_advantage": 0.0065228939056396484,
+      "changed_visible_to_donor": 21,
+      "matching": {
+        "n": 96,
+        "raw": 101,
+        "ctr": 98,
+        "fixed": 63,
+        "broken": 66,
+        "raw_all": 0,
+        "ctr_all": 1,
+        "gt": 1,
+        "zero": 0,
+        "separated": 1,
+        "unrecoverable": 95,
+        "two_ok": 2,
+        "two_only": 1,
+        "near": 0,
+        "min_gamma": -0.31626319885253906,
+        "median_gamma": -0.11383565266927084,
+        "max_gamma": 0.03827095031738281,
+        "quantiles": [
+          -0.2712736129760742,
+          -0.18845462799072266,
+          -0.06762154897054036,
+          -0.011784076690673828
+        ],
+        "raw_worst_median": -1.0194625854492188
+      },
+      "pair_positive": 55,
+      "pair_flip": 32,
+      "to_donor_positive": 41,
+      "donor_shift_blocks": 24
+    },
+    "digit": {
+      "visible": {
+        "target": 46,
+        "control": 103
+      },
+      "donor": {
+        "target": 68,
+        "control": 103
+      },
+      "visible_native": {
+        "target": 42,
+        "control": 101
+      },
+      "donor_native": {
+        "target": 67,
+        "control": 101
+      },
+      "changed": {
+        "target": 61,
+        "control": 32
+      },
+      "rescued": {
+        "target": 6,
+        "control": 11
+      },
+      "lost": {
+        "target": 40,
+        "control": 9
+      },
+      "mean_visible_advantage": -0.38367001215616864,
+      "median_advantage": -0.4520716667175293,
+      "changed_visible_to_donor": 22,
+      "matching": {
+        "n": 96,
+        "raw": 149,
+        "ctr": 168,
+        "fixed": 53,
+        "broken": 34,
+        "raw_all": 1,
+        "ctr_all": 5,
+        "gt": 11,
+        "zero": 0,
+        "separated": 10,
+        "unrecoverable": 85,
+        "two_ok": 13,
+        "two_only": 2,
+        "near": 0,
+        "min_gamma": -1.8755865097045898,
+        "median_gamma": -0.5104084014892578,
+        "max_gamma": 0.5104246139526367,
+        "quantiles": [
+          -1.3397290706634521,
+          -0.9010567665100098,
+          -0.160675048828125,
+          0.18957948684692383
+        ],
+        "raw_worst_median": -1.559432029724121
+      },
+      "pair_positive": 24,
+      "pair_flip": 60,
+      "to_donor_positive": 72,
+      "donor_shift_blocks": 24
+    },
+    "other": {
+      "visible": {
+        "target": 88,
+        "control": 102
+      },
+      "donor": {
+        "target": 38,
+        "control": 102
+      },
+      "visible_native": {
+        "target": 86,
+        "control": 100
+      },
+      "donor_native": {
+        "target": 38,
+        "control": 100
+      },
+      "changed": {
+        "target": 13,
+        "control": 3
+      },
+      "rescued": {
+        "target": 9,
+        "control": 2
+      },
+      "lost": {
+        "target": 1,
+        "control": 1
+      },
+      "mean_visible_advantage": 0.7237540980180105,
+      "median_advantage": 0.6974314451217651,
+      "changed_visible_to_donor": 1,
+      "matching": {
+        "n": 96,
+        "raw": 190,
+        "ctr": 254,
+        "fixed": 92,
+        "broken": 28,
+        "raw_all": 2,
+        "ctr_all": 15,
+        "gt": 50,
+        "zero": 0,
+        "separated": 48,
+        "unrecoverable": 46,
+        "two_ok": 54,
+        "two_only": 4,
+        "near": 0,
+        "min_gamma": -1.2153472900390625,
+        "median_gamma": 0.010289192199707031,
+        "max_gamma": 1.0812034606933594,
+        "quantiles": [
+          -0.7288968563079834,
+          -0.19902515411376953,
+          0.17235994338989258,
+          0.51849365234375
+        ],
+        "raw_worst_median": -1.1476688385009766
+      },
+      "pair_positive": 84,
+      "pair_flip": 1,
+      "to_donor_positive": 12,
+      "donor_shift_blocks": 2
+    },
+    "id": {
+      "visible": {
+        "target": 87,
+        "control": 102
+      },
+      "donor": {
+        "target": 39,
+        "control": 102
+      },
+      "visible_native": {
+        "target": 85,
+        "control": 99
+      },
+      "donor_native": {
+        "target": 39,
+        "control": 99
+      },
+      "changed": {
+        "target": 12,
+        "control": 4
+      },
+      "rescued": {
+        "target": 9,
+        "control": 2
+      },
+      "lost": {
+        "target": 2,
+        "control": 1
+      },
+      "mean_visible_advantage": 0.7131067415078481,
+      "median_advantage": 0.6857657432556152,
+      "changed_visible_to_donor": 2,
+      "matching": {
+        "n": 96,
+        "raw": 189,
+        "ctr": 254,
+        "fixed": 93,
+        "broken": 28,
+        "raw_all": 2,
+        "ctr_all": 14,
+        "gt": 50,
+        "zero": 0,
+        "separated": 48,
+        "unrecoverable": 46,
+        "two_ok": 53,
+        "two_only": 3,
+        "near": 0,
+        "min_gamma": -1.2153806686401367,
+        "median_gamma": 0.010222911834716797,
+        "max_gamma": 0.9936243693033854,
+        "quantiles": [
+          -0.755291223526001,
+          -0.19570374488830566,
+          0.17080187797546387,
+          0.5295968055725098
+        ],
+        "raw_worst_median": -1.1591472625732422
+      },
+      "pair_positive": 83,
+      "pair_flip": 1,
+      "to_donor_positive": 13,
+      "donor_shift_blocks": 2
+    }
+  },
+  "KMRT": {
+    "base": {
+      "visible": {
+        "target": 86,
+        "control": 80
+      },
+      "donor": {
+        "target": 38,
+        "control": 80
+      },
+      "visible_native": {
+        "target": 68,
+        "control": 64
+      },
+      "donor_native": {
+        "target": 25,
+        "control": 64
+      },
+      "changed": {
+        "target": 0,
+        "control": 0
+      },
+      "rescued": {
+        "target": 0,
+        "control": 0
+      },
+      "lost": {
+        "target": 0,
+        "control": 0
+      },
+      "mean_visible_advantage": 0.4284817973772685,
+      "median_advantage": 0.3527325391769409,
+      "changed_visible_to_donor": 0,
+      "matching": {
+        "n": 96,
+        "raw": 166,
+        "ctr": 280,
+        "fixed": 135,
+        "broken": 21,
+        "raw_all": 1,
+        "ctr_all": 26,
+        "gt": 58,
+        "zero": 0,
+        "separated": 57,
+        "unrecoverable": 38,
+        "two_ok": 59,
+        "two_only": 1,
+        "near": 0,
+        "min_gamma": -0.31685543060302734,
+        "median_gamma": 0.033885955810546875,
+        "max_gamma": 0.3844795227050781,
+        "quantiles": [
+          -0.23834228515625,
+          -0.09204792976379395,
+          0.12291717529296875,
+          0.2650432586669922
+        ],
+        "raw_worst_median": -0.8143959045410156
+      },
+      "pair_positive": 89,
+      "pair_flip": 0,
+      "to_donor_positive": 7,
+      "donor_shift_blocks": 0
+    },
+    "K": {
+      "visible": {
+        "target": 38,
+        "control": 81
+      },
+      "donor": {
+        "target": 84,
+        "control": 81
+      },
+      "visible_native": {
+        "target": 25,
+        "control": 65
+      },
+      "donor_native": {
+        "target": 65,
+        "control": 65
+      },
+      "changed": {
+        "target": 61,
+        "control": 29
+      },
+      "rescued": {
+        "target": 0,
+        "control": 6
+      },
+      "lost": {
+        "target": 48,
+        "control": 5
+      },
+      "mean_visible_advantage": -0.42774354418118793,
+      "median_advantage": -0.37541627883911133,
+      "changed_visible_to_donor": 33,
+      "matching": {
+        "n": 96,
+        "raw": 119,
+        "ctr": 154,
+        "fixed": 81,
+        "broken": 46,
+        "raw_all": 0,
+        "ctr_all": 3,
+        "gt": 4,
+        "zero": 0,
+        "separated": 4,
+        "unrecoverable": 92,
+        "two_ok": 4,
+        "two_only": 0,
+        "near": 0,
+        "min_gamma": -1.1475276947021484,
+        "median_gamma": -0.42380666732788086,
+        "max_gamma": 0.19757366180419922,
+        "quantiles": [
+          -1.0246028900146484,
+          -0.6478016376495361,
+          -0.20760369300842285,
+          -0.037061214447021484
+        ],
+        "raw_worst_median": -1.2508258819580078
+      },
+      "pair_positive": 8,
+      "pair_flip": 81,
+      "to_donor_positive": 88,
+      "donor_shift_blocks": 24
+    },
+    "V": {
+      "visible": {
+        "target": 86,
+        "control": 82
+      },
+      "donor": {
+        "target": 35,
+        "control": 82
+      },
+      "visible_native": {
+        "target": 67,
+        "control": 65
+      },
+      "donor_native": {
+        "target": 24,
+        "control": 65
+      },
+      "changed": {
+        "target": 8,
+        "control": 10
+      },
+      "rescued": {
+        "target": 3,
+        "control": 3
+      },
+      "lost": {
+        "target": 3,
+        "control": 1
+      },
+      "mean_visible_advantage": 0.44004778067270917,
+      "median_advantage": 0.3823341131210327,
+      "changed_visible_to_donor": 1,
+      "matching": {
+        "n": 96,
+        "raw": 168,
+        "ctr": 274,
+        "fixed": 129,
+        "broken": 23,
+        "raw_all": 0,
+        "ctr_all": 22,
+        "gt": 56,
+        "zero": 0,
+        "separated": 56,
+        "unrecoverable": 40,
+        "two_ok": 57,
+        "two_only": 1,
+        "near": 0,
+        "min_gamma": -0.34891414642333984,
+        "median_gamma": 0.031723976135253906,
+        "max_gamma": 0.3450736999511719,
+        "quantiles": [
+          -0.23012399673461914,
+          -0.10265612602233887,
+          0.11410355567932129,
+          0.2594301700592041
+        ],
+        "raw_worst_median": -0.8331699371337891
+      },
+      "pair_positive": 89,
+      "pair_flip": 0,
+      "to_donor_positive": 7,
+      "donor_shift_blocks": 7
+    },
+    "KV": {
+      "visible": {
+        "target": 36,
+        "control": 81
+      },
+      "donor": {
+        "target": 85,
+        "control": 81
+      },
+      "visible_native": {
+        "target": 25,
+        "control": 68
+      },
+      "donor_native": {
+        "target": 64,
+        "control": 68
+      },
+      "changed": {
+        "target": 61,
+        "control": 27
+      },
+      "rescued": {
+        "target": 0,
+        "control": 7
+      },
+      "lost": {
+        "target": 50,
+        "control": 6
+      },
+      "mean_visible_advantage": -0.4173115889231364,
+      "median_advantage": -0.3501185178756714,
+      "changed_visible_to_donor": 36,
+      "matching": {
+        "n": 96,
+        "raw": 117,
+        "ctr": 156,
+        "fixed": 83,
+        "broken": 44,
+        "raw_all": 0,
+        "ctr_all": 2,
+        "gt": 5,
+        "zero": 0,
+        "separated": 5,
+        "unrecoverable": 91,
+        "two_ok": 5,
+        "two_only": 0,
+        "near": 0,
+        "min_gamma": -1.3747797012329102,
+        "median_gamma": -0.3870677947998047,
+        "max_gamma": 0.22244739532470703,
+        "quantiles": [
+          -1.1287548542022705,
+          -0.6608901023864746,
+          -0.1948707103729248,
+          -0.04725337028503418
+        ],
+        "raw_worst_median": -1.244150161743164
+      },
+      "pair_positive": 9,
+      "pair_flip": 80,
+      "to_donor_positive": 87,
+      "donor_shift_blocks": 24
+    },
+    "hideP": {
+      "visible": {
+        "target": 59,
+        "control": 31
+      },
+      "donor": {
+        "target": 58,
+        "control": 31
+      },
+      "visible_native": {
+        "target": 4,
+        "control": 0
+      },
+      "donor_native": {
+        "target": 4,
+        "control": 0
+      },
+      "changed": {
+        "target": 76,
+        "control": 70
+      },
+      "rescued": {
+        "target": 10,
+        "control": 2
+      },
+      "lost": {
+        "target": 37,
+        "control": 51
+      },
+      "mean_visible_advantage": 0.003274291753768921,
+      "median_advantage": 0.0036956071853637695,
+      "changed_visible_to_donor": 18,
+      "matching": {
+        "n": 96,
+        "raw": 90,
+        "ctr": 73,
+        "fixed": 44,
+        "broken": 61,
+        "raw_all": 0,
+        "ctr_all": 0,
+        "gt": 1,
+        "zero": 0,
+        "separated": 1,
+        "unrecoverable": 95,
+        "two_ok": 1,
+        "two_only": 0,
+        "near": 0,
+        "min_gamma": -0.20761807759602866,
+        "median_gamma": -0.09951639175415039,
+        "max_gamma": 0.016729354858398438,
+        "quantiles": [
+          -0.1753990650177002,
+          -0.13231468200683594,
+          -0.06136620044708252,
+          -0.015338897705078125
+        ],
+        "raw_worst_median": -0.7520275115966797
+      },
+      "pair_positive": 50,
+      "pair_flip": 41,
+      "to_donor_positive": 46,
+      "donor_shift_blocks": 24
+    },
+    "digit": {
+      "visible": {
+        "target": 40,
+        "control": 80
+      },
+      "donor": {
+        "target": 78,
+        "control": 80
+      },
+      "visible_native": {
+        "target": 29,
+        "control": 65
+      },
+      "donor_native": {
+        "target": 63,
+        "control": 65
+      },
+      "changed": {
+        "target": 56,
+        "control": 33
+      },
+      "rescued": {
+        "target": 0,
+        "control": 6
+      },
+      "lost": {
+        "target": 46,
+        "control": 6
+      },
+      "mean_visible_advantage": -0.3946765561898549,
+      "median_advantage": -0.35456347465515137,
+      "changed_visible_to_donor": 30,
+      "matching": {
+        "n": 96,
+        "raw": 120,
+        "ctr": 152,
+        "fixed": 80,
+        "broken": 48,
+        "raw_all": 0,
+        "ctr_all": 2,
+        "gt": 4,
+        "zero": 0,
+        "separated": 4,
+        "unrecoverable": 92,
+        "two_ok": 4,
+        "two_only": 0,
+        "near": 0,
+        "min_gamma": -1.1771583557128906,
+        "median_gamma": -0.3839688301086426,
+        "max_gamma": 0.1917104721069336,
+        "quantiles": [
+          -0.9013006687164307,
+          -0.6149263381958008,
+          -0.20479965209960938,
+          -0.038445234298706055
+        ],
+        "raw_worst_median": -1.2512922286987305
+      },
+      "pair_positive": 8,
+      "pair_flip": 81,
+      "to_donor_positive": 88,
+      "donor_shift_blocks": 24
+    },
+    "other": {
+      "visible": {
+        "target": 92,
+        "control": 81
+      },
+      "donor": {
+        "target": 37,
+        "control": 81
+      },
+      "visible_native": {
+        "target": 71,
+        "control": 63
+      },
+      "donor_native": {
+        "target": 24,
+        "control": 63
+      },
+      "changed": {
+        "target": 6,
+        "control": 5
+      },
+      "rescued": {
+        "target": 6,
+        "control": 1
+      },
+      "lost": {
+        "target": 0,
+        "control": 0
+      },
+      "mean_visible_advantage": 0.49581123391787213,
+      "median_advantage": 0.40586066246032715,
+      "changed_visible_to_donor": 0,
+      "matching": {
+        "n": 96,
+        "raw": 173,
+        "ctr": 278,
+        "fixed": 126,
+        "broken": 21,
+        "raw_all": 1,
+        "ctr_all": 24,
+        "gt": 58,
+        "zero": 0,
+        "separated": 57,
+        "unrecoverable": 38,
+        "two_ok": 58,
+        "two_only": 0,
+        "near": 0,
+        "min_gamma": -0.3235902786254883,
+        "median_gamma": 0.03946876525878906,
+        "max_gamma": 0.3449414571126302,
+        "quantiles": [
+          -0.24030709266662598,
+          -0.10278940200805664,
+          0.13897967338562012,
+          0.24221086502075195
+        ],
+        "raw_worst_median": -0.8477983474731445
+      },
+      "pair_positive": 89,
+      "pair_flip": 0,
+      "to_donor_positive": 7,
+      "donor_shift_blocks": 2
+    },
+    "id": {
+      "visible": {
+        "target": 91,
+        "control": 81
+      },
+      "donor": {
+        "target": 37,
+        "control": 81
+      },
+      "visible_native": {
+        "target": 67,
+        "control": 64
+      },
+      "donor_native": {
+        "target": 24,
+        "control": 64
+      },
+      "changed": {
+        "target": 7,
+        "control": 10
+      },
+      "rescued": {
+        "target": 6,
+        "control": 2
+      },
+      "lost": {
+        "target": 1,
+        "control": 1
+      },
+      "mean_visible_advantage": 0.4878810445467631,
+      "median_advantage": 0.4037078619003296,
+      "changed_visible_to_donor": 0,
+      "matching": {
+        "n": 96,
+        "raw": 172,
+        "ctr": 276,
+        "fixed": 126,
+        "broken": 22,
+        "raw_all": 1,
+        "ctr_all": 24,
+        "gt": 55,
+        "zero": 0,
+        "separated": 54,
+        "unrecoverable": 41,
+        "two_ok": 55,
+        "two_only": 0,
+        "near": 0,
+        "min_gamma": -0.32767772674560547,
+        "median_gamma": 0.033505121866861984,
+        "max_gamma": 0.3489061991373698,
+        "quantiles": [
+          -0.24341535568237305,
+          -0.10560878117879231,
+          0.12657856941223145,
+          0.24079513549804688
+        ],
+        "raw_worst_median": -0.8593196868896484
+      },
+      "pair_positive": 89,
+      "pair_flip": 0,
+      "to_donor_positive": 7,
+      "donor_shift_blocks": 3
+    }
+  },
+  "extra": {
+    "base": {
+      "visible": {
+        "target": 80,
+        "control": 87
+      },
+      "donor": {
+        "target": 44,
+        "control": 87
+      },
+      "visible_native": {
+        "target": 69,
+        "control": 75
+      },
+      "donor_native": {
+        "target": 27,
+        "control": 75
+      },
+      "changed": {
+        "target": 0,
+        "control": 0
+      },
+      "rescued": {
+        "target": 0,
+        "control": 0
+      },
+      "lost": {
+        "target": 0,
+        "control": 0
+      },
+      "mean_visible_advantage": 0.43747401237487793,
+      "median_advantage": 0.36989080905914307,
+      "changed_visible_to_donor": 0,
+      "matching": {
+        "n": 96,
+        "raw": 167,
+        "ctr": 263,
+        "fixed": 116,
+        "broken": 20,
+        "raw_all": 0,
+        "ctr_all": 12,
+        "gt": 53,
+        "zero": 0,
+        "separated": 53,
+        "unrecoverable": 43,
+        "two_ok": 54,
+        "two_only": 1,
+        "near": 0,
+        "min_gamma": -0.2438182830810547,
+        "median_gamma": 0.01752758026123047,
+        "max_gamma": 0.3856630325317383,
+        "quantiles": [
+          -0.22098612785339355,
+          -0.06455707550048828,
+          0.08847165107727051,
+          0.24554181098937988
+        ],
+        "raw_worst_median": -1.0420808792114258
+      },
+      "pair_positive": 89,
+      "pair_flip": 0,
+      "to_donor_positive": 7,
+      "donor_shift_blocks": 0
+    },
+    "K": {
+      "visible": {
+        "target": 42,
+        "control": 93
+      },
+      "donor": {
+        "target": 84,
+        "control": 93
+      },
+      "visible_native": {
+        "target": 29,
+        "control": 74
+      },
+      "donor_native": {
+        "target": 69,
+        "control": 74
+      },
+      "changed": {
+        "target": 62,
+        "control": 38
+      },
+      "rescued": {
+        "target": 1,
+        "control": 10
+      },
+      "lost": {
+        "target": 39,
+        "control": 4
+      },
+      "mean_visible_advantage": -0.44975733757019043,
+      "median_advantage": -0.3944505453109741,
+      "changed_visible_to_donor": 23,
+      "matching": {
+        "n": 96,
+        "raw": 135,
+        "ctr": 154,
+        "fixed": 62,
+        "broken": 43,
+        "raw_all": 0,
+        "ctr_all": 2,
+        "gt": 6,
+        "zero": 0,
+        "separated": 6,
+        "unrecoverable": 90,
+        "two_ok": 6,
+        "two_only": 0,
+        "near": 1,
+        "min_gamma": -1.2132177352905273,
+        "median_gamma": -0.4853396415710449,
+        "max_gamma": 0.15556812286376953,
+        "quantiles": [
+          -0.9957318305969238,
+          -0.6995820999145508,
+          -0.15653276443481445,
+          0.0022139549255371094
+        ],
+        "raw_worst_median": -1.4104194641113281
+      },
+      "pair_positive": 10,
+      "pair_flip": 79,
+      "to_donor_positive": 86,
+      "donor_shift_blocks": 24
+    },
+    "V": {
+      "visible": {
+        "target": 82,
+        "control": 93
+      },
+      "donor": {
+        "target": 44,
+        "control": 93
+      },
+      "visible_native": {
+        "target": 70,
+        "control": 75
+      },
+      "donor_native": {
+        "target": 30,
+        "control": 75
+      },
+      "changed": {
+        "target": 13,
+        "control": 14
+      },
+      "rescued": {
+        "target": 3,
+        "control": 6
+      },
+      "lost": {
+        "target": 1,
+        "control": 0
+      },
+      "mean_visible_advantage": 0.46172510584195453,
+      "median_advantage": 0.40514540672302246,
+      "changed_visible_to_donor": 1,
+      "matching": {
+        "n": 96,
+        "raw": 175,
+        "ctr": 262,
+        "fixed": 110,
+        "broken": 23,
+        "raw_all": 0,
+        "ctr_all": 12,
+        "gt": 50,
+        "zero": 0,
+        "separated": 50,
+        "unrecoverable": 46,
+        "two_ok": 52,
+        "two_only": 2,
+        "near": 0,
+        "min_gamma": -0.2855663299560547,
+        "median_gamma": 0.0031938552856445312,
+        "max_gamma": 0.37275028228759766,
+        "quantiles": [
+          -0.21564364433288574,
+          -0.06738535563151042,
+          0.08404199282328288,
+          0.26812291145324707
+        ],
+        "raw_worst_median": -1.073256492614746
+      },
+      "pair_positive": 87,
+      "pair_flip": 2,
+      "to_donor_positive": 9,
+      "donor_shift_blocks": 6
+    },
+    "KV": {
+      "visible": {
+        "target": 42,
+        "control": 87
+      },
+      "donor": {
+        "target": 83,
+        "control": 87
+      },
+      "visible_native": {
+        "target": 28,
+        "control": 75
+      },
+      "donor_native": {
+        "target": 66,
+        "control": 75
+      },
+      "changed": {
+        "target": 58,
+        "control": 36
+      },
+      "rescued": {
+        "target": 0,
+        "control": 7
+      },
+      "lost": {
+        "target": 38,
+        "control": 7
+      },
+      "mean_visible_advantage": -0.42480552196502686,
+      "median_advantage": -0.3621196746826172,
+      "changed_visible_to_donor": 24,
+      "matching": {
+        "n": 96,
+        "raw": 129,
+        "ctr": 154,
+        "fixed": 65,
+        "broken": 40,
+        "raw_all": 0,
+        "ctr_all": 1,
+        "gt": 5,
+        "zero": 0,
+        "separated": 5,
+        "unrecoverable": 91,
+        "two_ok": 6,
+        "two_only": 1,
+        "near": 0,
+        "min_gamma": -1.1540374755859375,
+        "median_gamma": -0.4283456802368164,
+        "max_gamma": 0.1433124542236328,
+        "quantiles": [
+          -1.0107786655426025,
+          -0.6804394721984863,
+          -0.15918493270874023,
+          0.0009286403656005859
+        ],
+        "raw_worst_median": -1.3463068008422852
+      },
+      "pair_positive": 10,
+      "pair_flip": 79,
+      "to_donor_positive": 86,
+      "donor_shift_blocks": 24
+    },
+    "hideP": {
+      "visible": {
+        "target": 50,
+        "control": 55
+      },
+      "donor": {
+        "target": 48,
+        "control": 55
+      },
+      "visible_native": {
+        "target": 3,
+        "control": 9
+      },
+      "donor_native": {
+        "target": 2,
+        "control": 9
+      },
+      "changed": {
+        "target": 76,
+        "control": 93
+      },
+      "rescued": {
+        "target": 7,
+        "control": 12
+      },
+      "lost": {
+        "target": 37,
+        "control": 44
+      },
+      "mean_visible_advantage": -0.003135591745376587,
+      "median_advantage": -0.0010998249053955078,
+      "changed_visible_to_donor": 9,
+      "matching": {
+        "n": 96,
+        "raw": 105,
+        "ctr": 108,
+        "fixed": 76,
+        "broken": 73,
+        "raw_all": 0,
+        "ctr_all": 2,
+        "gt": 4,
+        "zero": 0,
+        "separated": 4,
+        "unrecoverable": 92,
+        "two_ok": 7,
+        "two_only": 3,
+        "near": 0,
+        "min_gamma": -0.21069812774658203,
+        "median_gamma": -0.08994436264038086,
+        "max_gamma": 0.08107821146647136,
+        "quantiles": [
+          -0.16913747787475586,
+          -0.11400198936462402,
+          -0.05226882298787435,
+          -0.006482124328613281
+        ],
+        "raw_worst_median": -0.8461217880249023
+      },
+      "pair_positive": 45,
+      "pair_flip": 47,
+      "to_donor_positive": 51,
+      "donor_shift_blocks": 24
+    }
+  }
+}

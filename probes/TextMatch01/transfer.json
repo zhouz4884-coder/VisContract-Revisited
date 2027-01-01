@@ -1,0 +1,572 @@
+{
+  "natural": {
+    "gap": 3.910064697265625e-05,
+    "arms": {
+      "base": {
+        "choice": 66,
+        "full": 65,
+        "valid": 95,
+        "gained": 0,
+        "lost": 0,
+        "gamma_positive": 23,
+        "gamma_median": 0.6002600987752278,
+        "m_all": 1,
+        "sep": 22,
+        "stopped": 96,
+        "exact_stopped": 65,
+        "prefix_wins_ties_losses": [
+          0,
+          24,
+          0
+        ],
+        "exact_gain_loss": [
+          0,
+          0
+        ],
+        "joint_pass_before_after": {
+          "held": 23,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "center": {
+        "choice": 84,
+        "full": 84,
+        "valid": 96,
+        "gained": 19,
+        "lost": 0,
+        "gamma_positive": 23,
+        "gamma_median": 0.914973258972168,
+        "m_all": 12,
+        "sep": 11,
+        "stopped": 96,
+        "exact_stopped": 84,
+        "prefix_wins_ties_losses": [
+          15,
+          9,
+          0
+        ],
+        "exact_gain_loss": [
+          19,
+          0
+        ],
+        "joint_pass_before_after": {
+          "held": 23,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "amplify": {
+        "choice": 54,
+        "full": 51,
+        "valid": 93,
+        "gained": 0,
+        "lost": 14,
+        "gamma_positive": 19,
+        "gamma_median": 0.27618090311686194,
+        "m_all": 0,
+        "sep": 19
+      },
+      "mean_only": {
+        "choice": 35,
+        "full": 32,
+        "valid": 87,
+        "gained": 0,
+        "lost": 33,
+        "gamma_positive": 16,
+        "gamma_median": 0.12546014785766602,
+        "m_all": 0,
+        "sep": 16
+      },
+      "roll1": {
+        "choice": 55,
+        "full": 55,
+        "valid": 94,
+        "gained": 0,
+        "lost": 10,
+        "gamma_positive": 21,
+        "gamma_median": 0.40772581100463867,
+        "m_all": 0,
+        "sep": 21
+      },
+      "roll2": {
+        "choice": 52,
+        "full": 50,
+        "valid": 94,
+        "gained": 0,
+        "lost": 15,
+        "gamma_positive": 19,
+        "gamma_median": 0.2639174461364746,
+        "m_all": 0,
+        "sep": 19
+      },
+      "roll3": {
+        "choice": 74,
+        "full": 70,
+        "valid": 91,
+        "gained": 14,
+        "lost": 9,
+        "gamma_positive": 23,
+        "gamma_median": 0.6124639511108398,
+        "m_all": 5,
+        "sep": 18
+      }
+    }
+  },
+  "replica_sorted": {
+    "gap": 4.0411949157714844e-05,
+    "arms": {
+      "base": {
+        "choice": 61,
+        "full": 58,
+        "valid": 92,
+        "gained": 0,
+        "lost": 0,
+        "gamma_positive": 21,
+        "gamma_median": 0.42224788665771484,
+        "m_all": 0,
+        "sep": 21,
+        "stopped": 95,
+        "exact_stopped": 58,
+        "prefix_wins_ties_losses": [
+          0,
+          24,
+          0
+        ],
+        "exact_gain_loss": [
+          0,
+          0
+        ],
+        "joint_pass_before_after": {
+          "held": 21,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "center": {
+        "choice": 71,
+        "full": 69,
+        "valid": 93,
+        "gained": 11,
+        "lost": 0,
+        "gamma_positive": 22,
+        "gamma_median": 0.566993236541748,
+        "m_all": 2,
+        "sep": 20,
+        "stopped": 95,
+        "exact_stopped": 69,
+        "prefix_wins_ties_losses": [
+          10,
+          14,
+          0
+        ],
+        "exact_gain_loss": [
+          11,
+          0
+        ],
+        "joint_pass_before_after": {
+          "held": 21,
+          "lost": 0,
+          "gained": 1
+        }
+      },
+      "amplify": {
+        "choice": 52,
+        "full": 51,
+        "valid": 94,
+        "gained": 0,
+        "lost": 7,
+        "gamma_positive": 18,
+        "gamma_median": 0.18786001205444336,
+        "m_all": 0,
+        "sep": 18
+      },
+      "mean_only": {
+        "choice": 39,
+        "full": 32,
+        "valid": 84,
+        "gained": 0,
+        "lost": 26,
+        "gamma_positive": 12,
+        "gamma_median": 0.00017452239990234375,
+        "m_all": 0,
+        "sep": 12
+      },
+      "roll1": {
+        "choice": 60,
+        "full": 58,
+        "valid": 93,
+        "gained": 3,
+        "lost": 3,
+        "gamma_positive": 18,
+        "gamma_median": 0.25424671173095703,
+        "m_all": 0,
+        "sep": 18
+      },
+      "roll2": {
+        "choice": 53,
+        "full": 50,
+        "valid": 91,
+        "gained": 0,
+        "lost": 8,
+        "gamma_positive": 18,
+        "gamma_median": 0.23184871673583984,
+        "m_all": 0,
+        "sep": 18
+      },
+      "roll3": {
+        "choice": 65,
+        "full": 63,
+        "valid": 92,
+        "gained": 10,
+        "lost": 5,
+        "gamma_positive": 21,
+        "gamma_median": 0.48639583587646484,
+        "m_all": 3,
+        "sep": 18
+      }
+    }
+  },
+  "replica_opposite": {
+    "gap": 3.6716461181640625e-05,
+    "arms": {
+      "base": {
+        "choice": 46,
+        "full": 46,
+        "valid": 96,
+        "gained": 0,
+        "lost": 0,
+        "gamma_positive": 14,
+        "gamma_median": 0.13162994384765625,
+        "m_all": 0,
+        "sep": 14,
+        "stopped": 96,
+        "exact_stopped": 46,
+        "prefix_wins_ties_losses": [
+          0,
+          24,
+          0
+        ],
+        "exact_gain_loss": [
+          0,
+          0
+        ],
+        "joint_pass_before_after": {
+          "held": 14,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "center": {
+        "choice": 43,
+        "full": 43,
+        "valid": 96,
+        "gained": 1,
+        "lost": 4,
+        "gamma_positive": 14,
+        "gamma_median": 0.07907867431640625,
+        "m_all": 0,
+        "sep": 14,
+        "stopped": 96,
+        "exact_stopped": 43,
+        "prefix_wins_ties_losses": [
+          1,
+          19,
+          4
+        ],
+        "exact_gain_loss": [
+          1,
+          4
+        ],
+        "joint_pass_before_after": {
+          "held": 14,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "amplify": {
+        "choice": 49,
+        "full": 48,
+        "valid": 95,
+        "gained": 3,
+        "lost": 1,
+        "gamma_positive": 15,
+        "gamma_median": 0.156402587890625,
+        "m_all": 0,
+        "sep": 15
+      },
+      "mean_only": {
+        "choice": 34,
+        "full": 33,
+        "valid": 95,
+        "gained": 0,
+        "lost": 13,
+        "gamma_positive": 9,
+        "gamma_median": -0.03781747817993164,
+        "m_all": 0,
+        "sep": 9
+      },
+      "roll1": {
+        "choice": 49,
+        "full": 49,
+        "valid": 96,
+        "gained": 3,
+        "lost": 0,
+        "gamma_positive": 16,
+        "gamma_median": 0.14596939086914062,
+        "m_all": 0,
+        "sep": 16
+      },
+      "roll2": {
+        "choice": 45,
+        "full": 45,
+        "valid": 96,
+        "gained": 0,
+        "lost": 1,
+        "gamma_positive": 14,
+        "gamma_median": 0.1493678092956543,
+        "m_all": 0,
+        "sep": 14
+      },
+      "roll3": {
+        "choice": 47,
+        "full": 47,
+        "valid": 96,
+        "gained": 3,
+        "lost": 2,
+        "gamma_positive": 15,
+        "gamma_median": 0.11260461807250977,
+        "m_all": 0,
+        "sep": 15
+      }
+    }
+  },
+  "replica_together": {
+    "gap": 3.8623809814453125e-05,
+    "arms": {
+      "base": {
+        "choice": 52,
+        "full": 49,
+        "valid": 93,
+        "gained": 0,
+        "lost": 0,
+        "gamma_positive": 22,
+        "gamma_median": 0.25167417526245117,
+        "m_all": 0,
+        "sep": 22,
+        "stopped": 96,
+        "exact_stopped": 49,
+        "prefix_wins_ties_losses": [
+          0,
+          24,
+          0
+        ],
+        "exact_gain_loss": [
+          0,
+          0
+        ],
+        "joint_pass_before_after": {
+          "held": 22,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "center": {
+        "choice": 58,
+        "full": 57,
+        "valid": 94,
+        "gained": 8,
+        "lost": 0,
+        "gamma_positive": 22,
+        "gamma_median": 0.29715633392333984,
+        "m_all": 1,
+        "sep": 21,
+        "stopped": 96,
+        "exact_stopped": 57,
+        "prefix_wins_ties_losses": [
+          7,
+          17,
+          0
+        ],
+        "exact_gain_loss": [
+          8,
+          0
+        ],
+        "joint_pass_before_after": {
+          "held": 22,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "amplify": {
+        "choice": 52,
+        "full": 51,
+        "valid": 94,
+        "gained": 2,
+        "lost": 0,
+        "gamma_positive": 19,
+        "gamma_median": 0.1441483497619629,
+        "m_all": 1,
+        "sep": 18
+      },
+      "mean_only": {
+        "choice": 36,
+        "full": 35,
+        "valid": 92,
+        "gained": 0,
+        "lost": 14,
+        "gamma_positive": 10,
+        "gamma_median": -0.011377334594726562,
+        "m_all": 0,
+        "sep": 10
+      },
+      "roll1": {
+        "choice": 51,
+        "full": 50,
+        "valid": 94,
+        "gained": 3,
+        "lost": 2,
+        "gamma_positive": 21,
+        "gamma_median": 0.1619701385498047,
+        "m_all": 0,
+        "sep": 21
+      },
+      "roll2": {
+        "choice": 50,
+        "full": 50,
+        "valid": 95,
+        "gained": 3,
+        "lost": 2,
+        "gamma_positive": 18,
+        "gamma_median": 0.14188861846923828,
+        "m_all": 0,
+        "sep": 18
+      },
+      "roll3": {
+        "choice": 46,
+        "full": 45,
+        "valid": 94,
+        "gained": 2,
+        "lost": 6,
+        "gamma_positive": 19,
+        "gamma_median": 0.1856379508972168,
+        "m_all": 1,
+        "sep": 18
+      }
+    }
+  },
+  "replica_independent": {
+    "gap": 3.4689903259277344e-05,
+    "arms": {
+      "base": {
+        "choice": 54,
+        "full": 54,
+        "valid": 94,
+        "gained": 0,
+        "lost": 0,
+        "gamma_positive": 16,
+        "gamma_median": 0.1204071044921875,
+        "m_all": 0,
+        "sep": 16,
+        "stopped": 94,
+        "exact_stopped": 54,
+        "prefix_wins_ties_losses": [
+          0,
+          24,
+          0
+        ],
+        "exact_gain_loss": [
+          0,
+          0
+        ],
+        "joint_pass_before_after": {
+          "held": 16,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "center": {
+        "choice": 54,
+        "full": 54,
+        "valid": 95,
+        "gained": 7,
+        "lost": 7,
+        "gamma_positive": 16,
+        "gamma_median": 0.11595487594604492,
+        "m_all": 1,
+        "sep": 15,
+        "stopped": 95,
+        "exact_stopped": 54,
+        "prefix_wins_ties_losses": [
+          6,
+          12,
+          6
+        ],
+        "exact_gain_loss": [
+          7,
+          7
+        ],
+        "joint_pass_before_after": {
+          "held": 16,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "amplify": {
+        "choice": 54,
+        "full": 54,
+        "valid": 95,
+        "gained": 0,
+        "lost": 0,
+        "gamma_positive": 15,
+        "gamma_median": 0.1036992073059082,
+        "m_all": 0,
+        "sep": 15
+      },
+      "mean_only": {
+        "choice": 33,
+        "full": 32,
+        "valid": 91,
+        "gained": 0,
+        "lost": 22,
+        "gamma_positive": 11,
+        "gamma_median": -0.01820516586303711,
+        "m_all": 0,
+        "sep": 11
+      },
+      "roll1": {
+        "choice": 48,
+        "full": 48,
+        "valid": 95,
+        "gained": 4,
+        "lost": 10,
+        "gamma_positive": 17,
+        "gamma_median": 0.1065053939819336,
+        "m_all": 0,
+        "sep": 17
+      },
+      "roll2": {
+        "choice": 45,
+        "full": 45,
+        "valid": 94,
+        "gained": 0,
+        "lost": 9,
+        "gamma_positive": 15,
+        "gamma_median": 0.09506464004516602,
+        "m_all": 0,
+        "sep": 15
+      },
+      "roll3": {
+        "choice": 49,
+        "full": 48,
+        "valid": 93,
+        "gained": 1,
+        "lost": 7,
+        "gamma_positive": 16,
+        "gamma_median": 0.08290719985961914,
+        "m_all": 0,
+        "sep": 16
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "ordinary": {
+    "same_prefix": {
+      "n": 576,
+      "raw": 1545,
+      "ctr": 2087,
+      "fixed": 547,
+      "broken": 5,
+      "raw_all": 49,
+      "ctr_all": 379,
+      "gt": 540,
+      "zero": 0,
+      "separated": 491,
+      "unrecoverable": 36,
+      "two_ok": 541,
+      "two_only": 1,
+      "near": 0,
+      "min_gamma": -0.41008663177490234,
+      "median_gamma": 0.5369008382161458,
+      "max_gamma": 1.787109375,
+      "quantiles": [
+        -0.01747751235961914,
+        0.2955160140991211,
+        0.7896847724914551,
+        1.200812816619873
+      ],
+      "raw_worst_median": -1.0238847732543945
+    },
+    "other_prefix_Pcycle": {
+      "n": 576,
+      "raw": 1545,
+      "ctr": 2191,
+      "fixed": 646,
+      "broken": 0,
+      "raw_all": 59,
+      "ctr_all": 463,
+      "gt": 573,
+      "zero": 0,
+      "separated": 514,
+      "unrecoverable": 3,
+      "two_ok": 573,
+      "two_only": 0,
+      "near": 0,
+      "min_gamma": -0.09195613861083984,
+      "median_gamma": 0.5680193901062012,
+      "max_gamma": 1.6861791610717773,
+      "quantiles": [
+        0.1767270565032959,
+        0.39934492111206055,
+        0.7388424873352051,
+        1.0680813789367676
+      ],
+      "raw_worst_median": -0.9269790649414062
+    },
+    "assignment": {
+      "joint_exact": 2230,
+      "joint_all": 540,
+      "greedy_exact": 2214,
+      "greedy_all": 532,
+      "equal": 564,
+      "joint_ties": 0,
+      "fixed_joint": 699,
+      "broken_joint": 14
+    },
+    "group_ctr_gained": 330,
+    "group_ctr_lost": 0,
+    "raw_errors_in_Gamma_positive_groups": 699,
+    "full_hits": 1520,
+    "by_limit_length": [
+      531,
+      45,
+      0
+    ]
+  },
+  "masked": {
+    "same_prefix": {
+      "n": 576,
+      "raw": 1777,
+      "ctr": 2030,
+      "fixed": 298,
+      "broken": 45,
+      "raw_all": 165,
+      "ctr_all": 348,
+      "gt": 497,
+      "zero": 0,
+      "separated": 332,
+      "unrecoverable": 79,
+      "two_ok": 497,
+      "two_only": 0,
+      "near": 0,
+      "min_gamma": -1.0993499755859375,
+      "median_gamma": 0.6855716705322266,
+      "max_gamma": 2.2578439712524414,
+      "quantiles": [
+        -0.3010060787200928,
+        0.2826249599456787,
+        1.0883979797363281,
+        1.5368645191192627
+      ],
+      "raw_worst_median": -0.4293346405029297
+    },
+    "other_prefix_Pcycle": {
+      "n": 576,
+      "raw": 1777,
+      "ctr": 2157,
+      "fixed": 406,
+      "broken": 26,
+      "raw_all": 147,
+      "ctr_all": 429,
+      "gt": 572,
+      "zero": 0,
+      "separated": 425,
+      "unrecoverable": 4,
+      "two_ok": 572,
+      "two_only": 0,
+      "near": 0,
+      "min_gamma": -0.03571510314941406,
+      "median_gamma": 0.6783928871154785,
+      "max_gamma": 1.7173328399658203,
+      "quantiles": [
+        0.17149639129638672,
+        0.4987516403198242,
+        0.8915948867797852,
+        1.2008106708526611
+      ],
+      "raw_worst_median": -0.4508228302001953
+    },
+    "assignment": {
+      "joint_exact": 2146,
+      "joint_all": 497,
+      "greedy_exact": 2143,
+      "greedy_all": 496,
+      "equal": 575,
+      "joint_ties": 0,
+      "fixed_joint": 401,
+      "broken_joint": 32
+    },
+    "group_ctr_gained": 193,
+    "group_ctr_lost": 10,
+    "raw_errors_in_Gamma_positive_groups": 401,
+    "full_hits": 1751,
+    "by_limit_length": [
+      538,
+      38,
+      0
+    ]
+  },
+  "paired": {
+    "gamma_gt_lost": 56,
+    "gamma_gt_gained": 13,
+    "raw_lost": 64,
+    "raw_gained": 296
+  }
+}

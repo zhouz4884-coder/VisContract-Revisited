@@ -1,5 +1,7 @@
 # VisContract 再研究
 
+**[同前缀四问的匹配与逐题决策](probes/TextMatch01/README.md) · [配对复算](probes/TextMatch01/matching.json) · [布局复测](probes/TextMatch01/transfer.json)**　Qwen2.5-0.5B 的受控文本预检。测量完整配对、数字位置的 K 替换和共同读出偏好。收益依赖两表布局。
+
 **[两张映射表的组合预检](probes/TextCompose01/README.md) · [分解与对照](probes/TextCompose01/contrasts.json)**　穷举四个实体的 576 种两表组合，比较单次读取、保持事实不变的重编号及两表行序对照。单模型探索，独立于正式 R16。
 
 **[合成文本 KV 传递预检](probes/TextRelay01/README.md) · [复算结果](probes/TextRelay01/results.json)**　单模型 CPU 诊断。两次隔离写入的层边界通过检查。相同过渡文字的状态可区分，模型首选未跟随事实变化，外部读出对行序敏感。独立于 R15 与正式 R16。

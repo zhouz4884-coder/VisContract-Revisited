@@ -1,0 +1,106 @@
+{
+  "natural": {
+    "base": {
+      "full": 65,
+      "choice": 66,
+      "corrected": 0,
+      "broken": 0
+    },
+    "current": {
+      "full": 84,
+      "choice": 84,
+      "corrected": 19,
+      "broken": 0
+    },
+    "row": {
+      "full": 83,
+      "choice": 83,
+      "corrected": 19,
+      "broken": 1
+    },
+    "value": {
+      "full": 69,
+      "choice": 71,
+      "corrected": 7,
+      "broken": 3
+    }
+  },
+  "replica_sorted": {
+    "base": {
+      "full": 58,
+      "choice": 61,
+      "corrected": 0,
+      "broken": 0
+    },
+    "current": {
+      "full": 69,
+      "choice": 71,
+      "corrected": 11,
+      "broken": 0
+    },
+    "row": {
+      "full": 67,
+      "choice": 69,
+      "corrected": 12,
+      "broken": 3
+    },
+    "value": {
+      "full": 59,
+      "choice": 61,
+      "corrected": 2,
+      "broken": 1
+    }
+  },
+  "replica_opposite": {
+    "base": {
+      "full": 46,
+      "choice": 46,
+      "corrected": 0,
+      "broken": 0
+    },
+    "current": {
+      "full": 43,
+      "choice": 43,
+      "corrected": 1,
+      "broken": 4
+    },
+    "row": {
+      "full": 43,
+      "choice": 43,
+      "corrected": 2,
+      "broken": 5
+    },
+    "value": {
+      "full": 46,
+      "choice": 46,
+      "corrected": 0,
+      "broken": 0
+    }
+  },
+  "replica_independent": {
+    "base": {
+      "full": 54,
+      "choice": 54,
+      "corrected": 0,
+      "broken": 0
+    },
+    "current": {
+      "full": 54,
+      "choice": 54,
+      "corrected": 7,
+      "broken": 7
+    },
+    "row": {
+      "full": 50,
+      "choice": 50,
+      "corrected": 4,
+      "broken": 8
+    },
+    "value": {
+      "full": 51,
+      "choice": 51,
+      "corrected": 0,
+      "broken": 3
+    }
+  }
+}
