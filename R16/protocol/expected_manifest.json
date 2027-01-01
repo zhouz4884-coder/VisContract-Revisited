@@ -1,0 +1,35 @@
+{
+  "files": {
+    "cal_inputs.jsonl": {
+      "n": 192,
+      "sha256": "2783fc4dd54b839d31401c597e6b555333a959520a701a8dabb4c0be14c88270"
+    },
+    "cal_truth.jsonl": {
+      "n": 192,
+      "sha256": "8b240251df4c929d22aed734c40fa75d7fa712211e2d390f57c9f3217d9b0e0c"
+    },
+    "dev_inputs.jsonl": {
+      "n": 1536,
+      "sha256": "6a7257b5e560587d86a3958d78b27cfa21117591d242f83d47f793cd3babd760"
+    },
+    "dev_truth.jsonl": {
+      "n": 1536,
+      "sha256": "c772103e098299cc4e10b46a97fa2d00be589a03a9bb74f5720abee60769ee7a"
+    },
+    "xfer_inputs.jsonl": {
+      "n": 768,
+      "sha256": "83f606a4dfc0a6b6698112059395a119b18c3c95b96e40f40ca678bb9cf7b849"
+    },
+    "xfer_truth.jsonl": {
+      "n": 768,
+      "sha256": "6e1041f8a58b5001ae29e71d07b5990282c07a5324efc474dafcf259e6c0264f"
+    }
+  },
+  "seed": 16061437,
+  "split_counts": {
+    "cal": 24,
+    "dev": 192,
+    "xfer": 96
+  },
+  "version": "R16-1"
+}

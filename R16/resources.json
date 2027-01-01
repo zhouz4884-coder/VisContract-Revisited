@@ -1,0 +1,60 @@
+{
+  "cards": "2 x RTX 3090",
+  "units": "One card per model. Q then L on device 0. E on device 1. Durations include their job IO. Excludes loading, CAL, post hoc and auxiliary instrument jobs from main GPU hours.",
+  "models": {
+    "Q": {
+      "model_name": "Qwen2.5-VL-7B-Instruct",
+      "main_worker_sec": {
+        "panel": 5451.06118,
+        "matched_replay": 2208.53985,
+        "bridge": 372.62562
+      },
+      "busy_gpu_hours": 2.231174069444444,
+      "peak_allocated_gib": 16.555595874786377,
+      "questions": 248832,
+      "repeated_four_question_records": 29184,
+      "sealed_local": "2027-01-01T20:57:19.673172+08:00",
+      "supplemental_worker_seconds_without_model_load": {
+        "instrument": 249.91246104240417,
+        "factor": 248,
+        "precision": 87.38869023323059
+      }
+    },
+    "E": {
+      "model_name": "Gemma-4-E4B-it",
+      "main_worker_sec": {
+        "panel": 7005.79584,
+        "matched_replay": 2951.44633,
+        "bridge": 628.99372
+      },
+      "busy_gpu_hours": 2.9406210805555557,
+      "peak_allocated_gib": 17.97481632232666,
+      "questions": 248832,
+      "repeated_four_question_records": 29184,
+      "sealed_local": "2027-01-01T21:39:49.121499+08:00",
+      "supplemental_worker_seconds_without_model_load": {
+        "instrument": 433.88627529144287,
+        "factor": 332,
+        "precision": 80.7171995639801
+      }
+    },
+    "L": {
+      "model_name": "Llama-3.1-8B-Instruct",
+      "main_worker_sec": {
+        "panel": 6574.88882,
+        "matched_replay": 2836.92118,
+        "bridge": 968.83491
+      },
+      "busy_gpu_hours": 2.883512475,
+      "peak_allocated_gib": 17.201422691345215,
+      "questions": 218112,
+      "repeated_four_question_records": 24576,
+      "sealed_local": "2027-01-02T00:01:53.278316+08:00",
+      "supplemental_worker_seconds_without_model_load": {
+        "instrument": 252.20412611961365,
+        "factor": 368,
+        "precision": 60.09634184837341
+      }
+    }
+  }
+}

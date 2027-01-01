@@ -1,0 +1,33 @@
+{
+  "evidence": "CPU identities on random arrays and synthetic design only",
+  "score_test": "synthetic input passed, no model predictions",
+  "pairs": 10000,
+  "cycle_panels": 500,
+  "split_counts": {
+    "cal": 24,
+    "dev": 192,
+    "xfer": 96
+  },
+  "maximum_abs_error": 3.4416913763379853e-15,
+  "errors": {
+    "mass_N": 1.1102230246251565e-16,
+    "mass_A": 1.1102230246251565e-16,
+    "mass_G": 1.1102230246251565e-16,
+    "exposure_A_G": 3.3306690738754696e-16,
+    "gap_N_A": 3.4416913763379853e-15,
+    "gap_formula": 5.551115123125783e-16,
+    "gap_G": 2.220446049250313e-16,
+    "opposite_outputs": 1.1102230246251565e-15,
+    "coefficient": 8.881784197001252e-16,
+    "live_A": 8.881784197001252e-16,
+    "live_G": 8.881784197001252e-16,
+    "live_N": 0.0,
+    "gradient_b": 1.3322676295501878e-15,
+    "gradient_d": 1.1934897514720433e-15,
+    "common_shift_cycle": 1.7763568394002505e-15,
+    "double_center_shift": 1.7763568394002505e-15,
+    "cycle_permutation_agreement": 4.440892098500626e-16,
+    "pair_margin_1": 4.440892098500626e-16,
+    "pair_margin_-1": 4.440892098500626e-16
+  }
+}

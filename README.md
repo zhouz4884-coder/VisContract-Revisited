@@ -1,5 +1,9 @@
 # VisContract 再研究
 
+**[R16 中文报告](R16/report.zh.md) · [统计复算](R16/README.md) · [三主干结果图](R16/figures/primary.png)**
+
+R16 在三款模型、11 个文本和图文面板上检验跨表写入。位置冲突时写入收益更大，移植数字位置 K 能定向改变部分完整答案。等曝光下扩大两问读取差异未稳定提高正确率。保留写入与寻址主线，独立确认尚未启动。
+
 **[同前缀四问的匹配与逐题决策](probes/TextMatch01/README.md) · [配对复算](probes/TextMatch01/matching.json) · [布局复测](probes/TextMatch01/transfer.json)**　Qwen2.5-0.5B 的受控文本预检。测量完整配对、数字位置的 K 替换和共同读出偏好。收益依赖两表布局。
 
 **[两张映射表的组合预检](probes/TextCompose01/README.md) · [分解与对照](probes/TextCompose01/contrasts.json)**　穷举四个实体的 576 种两表组合，比较单次读取、保持事实不变的重编号及两表行序对照。单模型探索，独立于正式 R16。

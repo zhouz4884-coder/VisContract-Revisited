@@ -1,0 +1,314 @@
+{
+  "scope": "R16 S4.4，R15 F01 公开开发双问的描述性复核。没有新增推理，不计入 R16 检验。",
+  "decision": "不具备四问机制对照条件。保留原双问 U 和分叉、截断汇总，不构造四问，不把 GL/GG 的 U 差解释为 R16 写入或读取效应。",
+  "sources": {
+    "release": "R15/F01",
+    "scores": "public/new_scores.csv",
+    "sha256": "b9de4eb6fa1bd3d4a1d0724f3919d3b9aafed0bb46ef8f20849680f6967ed3a2",
+    "archive": "records.zip",
+    "members": "public/new{E,Q}/{000..095}.json",
+    "member_list_sha256": {
+      "E": "9c36604db5e18e24590b8c28d05a708e29c345b1ecb1e941d9962f7b4fdcb5c0",
+      "Q": "d54a2bf1e256399abe73f5eeaa925eac27893c9af63b28c411167009e0f82033"
+    },
+    "digest_rule": "Each model separately, SHA256 of ascending sha256sum-format lines.",
+    "score_rows": 1440,
+    "paired_input_digests": 96
+  },
+  "definitions": {
+    "U": "逐记录 min(first, second)，0–100。表内为 96 条记录均值，first/second 是问题得分。",
+    "both_exact": "两问都精确命中的记录数。cut、same 按第一问和第二问分别计数。",
+    "stop": "cut=1 的记录均为 24 步。both_uncut 只计未标截断的双问。无原始 EOS 记录，不能按 R16 的 8 词元停止协议重判。",
+    "fork": "原始 fork 字段按空值、0、正值计数。E 的分叉位置与 split.prefix_length 一致，first.same 与 fork 不等于 0 一致。",
+    "layout": "raw_N_counts 仅保留 N 的数值分布。未提供自然与受控版式标签或配对关系。",
+    "answer_space": "只见双问分数、精确命中、截断和相同标志。首词是否落入合法答案集合不可核验，diagnostic_agrees 与 same 均不能替代。",
+    "alignment": "输入摘要能在 E、Q 间配对。无同事实四问、共同候选词元及位置、逐候选分数矩阵。不可计算 m、Γ、物理 d 或等曝光读出对照。"
+  },
+  "legal_first_token": null,
+  "natural_layout_contrast": null,
+  "comparable_four_question_sets": 0,
+  "models": {
+    "E": {
+      "n": 96,
+      "arms": {
+        "BF": {
+          "U": 44.01568460288218,
+          "first": 60.900351780285995,
+          "second": 63.82232591228084,
+          "both_exact": 30,
+          "cut": [
+            0,
+            1
+          ],
+          "both_uncut": 95,
+          "diagnostic_agrees": 96,
+          "same": [
+            96,
+            96
+          ]
+        },
+        "GL": {
+          "U": 27.502007359269545,
+          "first": 44.61678466387689,
+          "second": 49.651001809880164,
+          "both_exact": 13,
+          "cut": [
+            1,
+            1
+          ],
+          "both_uncut": 94,
+          "diagnostic_agrees": 71,
+          "same": [
+            41,
+            43
+          ]
+        },
+        "GG": {
+          "U": 32.46364890896141,
+          "first": 47.6096921018796,
+          "second": 53.76973446874763,
+          "both_exact": 18,
+          "cut": [
+            0,
+            1
+          ],
+          "both_uncut": 95,
+          "diagnostic_agrees": 73,
+          "same": [
+            48,
+            53
+          ]
+        },
+        "unit_GL": {
+          "U": 22.257377856827542,
+          "first": 37.70520232260705,
+          "second": 42.0211708308644,
+          "both_exact": 10,
+          "cut": [
+            0,
+            2
+          ],
+          "both_uncut": 94,
+          "diagnostic_agrees": 66,
+          "same": [
+            34,
+            35
+          ]
+        },
+        "unit_GG": {
+          "U": 34.034443565693564,
+          "first": 49.713040827350035,
+          "second": 55.32601085365304,
+          "both_exact": 20,
+          "cut": [
+            0,
+            2
+          ],
+          "both_uncut": 94,
+          "diagnostic_agrees": 73,
+          "same": [
+            50,
+            58
+          ]
+        }
+      },
+      "fork": {
+        "no_recorded_fork": 42,
+        "at_zero": 25,
+        "later": 29
+      },
+      "raw_N_counts": {
+        "252": 4,
+        "266": 92
+      }
+    },
+    "Q": {
+      "n": 96,
+      "arms": {
+        "BF": {
+          "U": 75.01511364792616,
+          "first": 81.09646285427536,
+          "second": 89.33005442721117,
+          "both_exact": 52,
+          "cut": [
+            1,
+            0
+          ],
+          "both_uncut": 95,
+          "diagnostic_agrees": 96,
+          "same": [
+            96,
+            96
+          ]
+        },
+        "raw": {
+          "U": 52.9328291307458,
+          "first": 63.9571679285221,
+          "second": 72.01425220791629,
+          "both_exact": 29,
+          "cut": [
+            1,
+            0
+          ],
+          "both_uncut": 95,
+          "diagnostic_agrees": 72,
+          "same": [
+            48,
+            48
+          ]
+        },
+        "half": {
+          "U": 56.4172286047286,
+          "first": 66.99626617595368,
+          "second": 73.61038755405163,
+          "both_exact": 33,
+          "cut": [
+            1,
+            0
+          ],
+          "both_uncut": 95,
+          "diagnostic_agrees": 76,
+          "same": [
+            55,
+            50
+          ]
+        },
+        "full": {
+          "U": 53.503753191253196,
+          "first": 65.51940391784142,
+          "second": 71.01403375185545,
+          "both_exact": 30,
+          "cut": [
+            2,
+            1
+          ],
+          "both_uncut": 93,
+          "diagnostic_agrees": 76,
+          "same": [
+            48,
+            45
+          ]
+        },
+        "unit_raw": {
+          "U": 57.868319812193164,
+          "first": 70.29809961450586,
+          "second": 73.31521507604319,
+          "both_exact": 32,
+          "cut": [
+            0,
+            0
+          ],
+          "both_uncut": 96,
+          "diagnostic_agrees": 77,
+          "same": [
+            49,
+            46
+          ]
+        },
+        "unit_half": {
+          "U": 51.24510072803658,
+          "first": 68.0083759598925,
+          "second": 68.74608509790586,
+          "both_exact": 28,
+          "cut": [
+            0,
+            0
+          ],
+          "both_uncut": 96,
+          "diagnostic_agrees": 76,
+          "same": [
+            43,
+            43
+          ]
+        },
+        "unit_full": {
+          "U": 49.05427977693603,
+          "first": 67.60718860558015,
+          "second": 63.696369458088206,
+          "both_exact": 25,
+          "cut": [
+            0,
+            0
+          ],
+          "both_uncut": 96,
+          "diagnostic_agrees": 76,
+          "same": [
+            39,
+            41
+          ]
+        },
+        "equal": {
+          "U": 52.76540974457641,
+          "first": 64.09557119192536,
+          "second": 71.73451050354224,
+          "both_exact": 27,
+          "cut": [
+            1,
+            1
+          ],
+          "both_uncut": 94,
+          "diagnostic_agrees": 73,
+          "same": [
+            48,
+            47
+          ]
+        },
+        "head": {
+          "U": 57.82167485292485,
+          "first": 67.80735323704074,
+          "second": 72.84336981552654,
+          "both_exact": 32,
+          "cut": [
+            1,
+            0
+          ],
+          "both_uncut": 95,
+          "diagnostic_agrees": 75,
+          "same": [
+            50,
+            50
+          ]
+        },
+        "dKN": {
+          "U": 41.881679095712116,
+          "first": 59.76106967041519,
+          "second": 59.76765162771596,
+          "both_exact": 23,
+          "cut": [
+            0,
+            1
+          ],
+          "both_uncut": 95,
+          "diagnostic_agrees": 74,
+          "same": [
+            44,
+            36
+          ]
+        }
+      },
+      "fork": {
+        "no_recorded_fork": 63,
+        "at_zero": 11,
+        "later": 22
+      },
+      "raw_N_counts": {
+        "2226": 2,
+        "2268": 1,
+        "2310": 19,
+        "2408": 2,
+        "2451": 1,
+        "2494": 1,
+        "2508": 43,
+        "2520": 10,
+        "2580": 15,
+        "2610": 1,
+        "2990": 1
+      },
+      "unit_fork": {
+        "no_recorded_fork": 68,
+        "at_zero": 9,
+        "later": 19
+      }
+    }
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "Q": {
+    "dev_askp": {
+      "record": {
+        "time": 1798803864.3700235,
+        "count": 384,
+        "peak": 17776435712
+      },
+      "sha256": "c9d29601d6216caeaf112c22eec524debb198d2d18ffdefc9daa207f5927cd05",
+      "four_question_records": 1536,
+      "arms": {
+        "N": 1536
+      }
+    },
+    "dev_askv": {
+      "record": {
+        "time": 1798804027.7543797,
+        "count": 384,
+        "peak": 17776435712
+      },
+      "sha256": "1d490bc40ead1ea0886202f5c920a1951b3942965e1c2d768bfd2dc4a5a06048",
+      "four_question_records": 1536,
+      "arms": {
+        "N": 1536
+      }
+    },
+    "dev_bridge": {
+      "record": {
+        "time": 1798808232.1928952,
+        "count": 96,
+        "peak": 17776435712
+      },
+      "sha256": "c00a7c1b988232ebde06ebf1dac2af0934a92c3c2e6a94e207b74d60a8ffd9f0",
+      "four_question_records": 5760,
+      "arms": {
+        "N": 384,
+        "one": 384,
+        "two": 384,
+        "A": 384,
+        "G": 384,
+        "restore_mean": 384,
+        "restore_diff": 384,
+        "restore_all": 384,
+        "wrong_query": 384,
+        "cut": 384,
+        "reopen": 384,
+        "mirror": 384,
+        "wrong": 384,
+        "format_direct": 384,
+        "format_two": 384
+      }
+    },
+    "dev_explicit": {
+      "record": {
+        "time": 1798805637.0727048,
+        "count": 96,
+        "peak": 17776435712
+      },
+      "sha256": "4f0feda17f2b532bce21dcf9b7b63c6676847330455ecf6191e39549e0ad9c01",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    },
+    "dev_indent": {
+      "record": {
+        "time": 1798805495.787828,
+        "count": 96,
+        "peak": 17776435712
+      },
+      "sha256": "76e2c263b69857e6b486d752dedb114b4efd38b7e8ff0e19be61a7641cf9378e",
+      "four_question_records": 1920,
+      "arms": {
+        "N": 384,
+        "C4": 384,
+        "Row": 384,
+        "Digit": 384,
+        "Wrong": 384
+      }
+    },
+    "dev_newdigits": {
+      "record": {
+        "time": 1798805234.3700857,
+        "count": 96,
+        "peak": 17776435712
+      },
+      "sha256": "50a1bfdc2561b2226d55b58794907ebd2ce96c1cd955cb68384d0008e01637df",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    },
+    "dev_pad": {
+      "record": {
+        "time": 1798805339.1901877,
+        "count": 96,
+        "peak": 17776435712
+      },
+      "sha256": "c563e47c1e26ae5b35a6794a0e0763bca128912e9b0c6c744e995faf3692f86c",
+      "four_question_records": 1920,
+      "arms": {
+        "N": 384,
+        "C4": 384,
+        "Row": 384,
+        "Digit": 384,
+        "Wrong": 384
+      }
+    },
+    "dev_repeat": {
+      "record": {
+        "time": 1798805098.9140813,
+        "count": 96,
+        "peak": 17776435712
+      },
+      "sha256": "a6a0b480e4d96a4984c5de05e22dea01175de8cf96669d8fbae4caaf16178325",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    },
+    "xfer_blank": {
+      "record": {
+        "time": 1798804625.0888464,
+        "count": 192,
+        "peak": 17776435712
+      },
+      "sha256": "658758adca0c21356f059808963a929f06e4a61af7cbf5aa2637b4f86550de36",
+      "four_question_records": 768,
+      "arms": {
+        "N": 768
+      }
+    },
+    "xfer_blank_askp": {
+      "record": {
+        "time": 1798804425.2017057,
+        "count": 192,
+        "peak": 17776435712
+      },
+      "sha256": "c8f2616c4accd857dfe4e09f1192f3e84895199cb58862a44c4c96b97d088f44",
+      "four_question_records": 768,
+      "arms": {
+        "N": 768
+      }
+    },
+    "xfer_full": {
+      "record": {
+        "time": 1798804955.0196373,
+        "count": 192,
+        "peak": 17776435712
+      },
+      "sha256": "4e64702d2db61a2c850aeb160369fbcd1dfbb2362783d9b17e313b1dfbbc4590",
+      "four_question_records": 768,
+      "arms": {
+        "N": 768
+      }
+    },
+    "xfer_image_askp": {
+      "record": {
+        "time": 1798804217.995995,
+        "count": 192,
+        "peak": 17776435712
+      },
+      "sha256": "f228f6373c593cd73b9b17b1d38b54e3d9c03a68a1ce89eadb4711ce1ab05556",
+      "four_question_records": 768,
+      "arms": {
+        "N": 768
+      }
+    }
+  },
+  "E": {
+    "dev_askp": {
+      "record": {
+        "time": 1798805103.7062848,
+        "count": 384,
+        "peak": 19300312064
+      },
+      "sha256": "923590f55cfca2d7fccbf8ab0dd2a9c27927402bd2c7324f94ac8af62ee10206",
+      "four_question_records": 1536,
+      "arms": {
+        "N": 1536
+      }
+    },
+    "dev_askv": {
+      "record": {
+        "time": 1798805316.0006087,
+        "count": 384,
+        "peak": 19300312064
+      },
+      "sha256": "c25a615feaec4e35150284bd25445e6a3781ce4e407f59b1791146b30c0b2756",
+      "four_question_records": 1536,
+      "arms": {
+        "N": 1536
+      }
+    },
+    "dev_bridge": {
+      "record": {
+        "time": 1798810787.6057012,
+        "count": 96,
+        "peak": 19300312064
+      },
+      "sha256": "1922aee964f364826dc17f8517e4a51e2d223c42a42b2427a0ea552123b14d81",
+      "four_question_records": 5760,
+      "arms": {
+        "N": 384,
+        "one": 384,
+        "two": 384,
+        "A": 384,
+        "G": 384,
+        "restore_mean": 384,
+        "restore_diff": 384,
+        "restore_all": 384,
+        "wrong_query": 384,
+        "cut": 384,
+        "reopen": 384,
+        "mirror": 384,
+        "wrong": 384,
+        "format_direct": 384,
+        "format_two": 384
+      }
+    },
+    "dev_explicit": {
+      "record": {
+        "time": 1798807192.187583,
+        "count": 96,
+        "peak": 19300312064
+      },
+      "sha256": "6fa911241e0830d7ad5b6fecd81ba3cd4e3b308b17a793491efbbb1088f7d7b8",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    },
+    "dev_indent": {
+      "record": {
+        "time": 1798806958.549587,
+        "count": 96,
+        "peak": 19300312064
+      },
+      "sha256": "0b5f383f625330cb8fd73683000476b51f45d5fd7fd11647c56f913915c95640",
+      "four_question_records": 1920,
+      "arms": {
+        "N": 384,
+        "C4": 384,
+        "Row": 384,
+        "Digit": 384,
+        "Wrong": 384
+      }
+    },
+    "dev_newdigits": {
+      "record": {
+        "time": 1798806647.452393,
+        "count": 96,
+        "peak": 19300312064
+      },
+      "sha256": "c5eec4cbcd71ef8cd169546e00315874dc9c26bc2383f88bd0212c6bebc399cc",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    },
+    "dev_pad": {
+      "record": {
+        "time": 1798806803.1841319,
+        "count": 96,
+        "peak": 19300312064
+      },
+      "sha256": "89e7f384c2c7b52af5633efb63cf139e6f6131ac86fe0d88a8b664fcddbca5bf",
+      "four_question_records": 1920,
+      "arms": {
+        "N": 384,
+        "C4": 384,
+        "Row": 384,
+        "Digit": 384,
+        "Wrong": 384
+      }
+    },
+    "dev_repeat": {
+      "record": {
+        "time": 1798806410.3975906,
+        "count": 96,
+        "peak": 19300312064
+      },
+      "sha256": "720fb34abe3bddfaac614d3134e1baa680201120a17bc366f52f2c1224758b6f",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    },
+    "xfer_blank": {
+      "record": {
+        "time": 1798805970.9714115,
+        "count": 192,
+        "peak": 19300312064
+      },
+      "sha256": "f4b9cf9d32b9f87c7fb2901a654c12abb6cdb785b61b0ad3f242089a9516457c",
+      "four_question_records": 768,
+      "arms": {
+        "N": 768
+      }
+    },
+    "xfer_blank_askp": {
+      "record": {
+        "time": 1798805722.2988825,
+        "count": 192,
+        "peak": 19300312064
+      },
+      "sha256": "b7306f9417067dfe6c92c4745e1c973d1651b1e654bf97b8acb6f823045dd4b1",
+      "four_question_records": 768,
+      "arms": {
+        "N": 768
+      }
+    },
+    "xfer_full": {
+      "record": {
+        "time": 1798806178.3234699,
+        "count": 192,
+        "peak": 19300312064
+      },
+      "sha256": "58ebfd1dae5531a02738e5af9b5053bd345fcca90bdad7a3748e356d9b4fc527",
+      "four_question_records": 768,
+      "arms": {
+        "N": 768
+      }
+    },
+    "xfer_image_askp": {
+      "record": {
+        "time": 1798805521.0269206,
+        "count": 192,
+        "peak": 19300312064
+      },
+      "sha256": "09aa04f5caae8fa45e6c83b780bfdb94993739dab5ec750c5752e78e0b4d6412",
+      "four_question_records": 768,
+      "arms": {
+        "N": 768
+      }
+    }
+  },
+  "L": {
+    "dev_askp": {
+      "record": {
+        "time": 1798813867.7063403,
+        "count": 384,
+        "peak": 18469886976
+      },
+      "sha256": "022b7c135fad75c7456e6c36d1093d10102cb885d6295131fb74fa2f4cca6907",
+      "four_question_records": 1536,
+      "arms": {
+        "N": 1536
+      }
+    },
+    "dev_askv": {
+      "record": {
+        "time": 1798814002.3237002,
+        "count": 384,
+        "peak": 18469886976
+      },
+      "sha256": "64bbf8666a87624f913806087227d381729d8cddffd4b51443e200dda1a19215",
+      "four_question_records": 1536,
+      "arms": {
+        "N": 1536
+      }
+    },
+    "dev_bridge": {
+      "record": {
+        "time": 1798819312.4832015,
+        "count": 96,
+        "peak": 18469886976
+      },
+      "sha256": "6adf92c3b9d053863e8e55fa878b3ed08dc749e9d831094f1fe5c6dea563d2f4",
+      "four_question_records": 5760,
+      "arms": {
+        "N": 384,
+        "one": 384,
+        "two": 384,
+        "A": 384,
+        "G": 384,
+        "restore_mean": 384,
+        "restore_diff": 384,
+        "restore_all": 384,
+        "wrong_query": 384,
+        "cut": 384,
+        "reopen": 384,
+        "mirror": 384,
+        "wrong": 384,
+        "format_direct": 384,
+        "format_two": 384
+      }
+    },
+    "dev_explicit": {
+      "record": {
+        "time": 1798815497.6499345,
+        "count": 96,
+        "peak": 18469886976
+      },
+      "sha256": "1f1eedfe8f8679039f18eacee361955dea822de47ec2097ddcf7509ea39b4f44",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    },
+    "dev_indent": {
+      "record": {
+        "time": 1798815119.2504506,
+        "count": 96,
+        "peak": 18469886976
+      },
+      "sha256": "6dace47a1c7efb07e5893f3f56da9f138c42d129b521b0a8eae6ed705605c847",
+      "four_question_records": 1920,
+      "arms": {
+        "N": 384,
+        "C4": 384,
+        "Row": 384,
+        "Digit": 384,
+        "Wrong": 384
+      }
+    },
+    "dev_newdigits": {
+      "record": {
+        "time": 1798814645.2433972,
+        "count": 96,
+        "peak": 18469886976
+      },
+      "sha256": "1c239e7f8ab53006f24e6d6578e2300e47bf09596c12b226ce442b3a6ce2e1a6",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    },
+    "dev_pad": {
+      "record": {
+        "time": 1798814924.449373,
+        "count": 96,
+        "peak": 18469886976
+      },
+      "sha256": "9f9df2a24d3544601c6479127a9c15b7b96785f79c239c9db8f3afb11c7bf774",
+      "four_question_records": 1920,
+      "arms": {
+        "N": 384,
+        "C4": 384,
+        "Row": 384,
+        "Digit": 384,
+        "Wrong": 384
+      }
+    },
+    "dev_repeat": {
+      "record": {
+        "time": 1798814334.839909,
+        "count": 96,
+        "peak": 18469886976
+      },
+      "sha256": "5c9e9120284624770874eea76d5ac1497d40f9651df97a07dfcbcfab3fee758d",
+      "four_question_records": 2304,
+      "arms": {
+        "N": 384,
+        "A": 384,
+        "G": 384,
+        "W0": 384,
+        "Kswap": 384,
+        "Vswap": 384
+      }
+    }
+  }
+}
