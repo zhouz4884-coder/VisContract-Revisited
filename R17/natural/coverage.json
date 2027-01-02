@@ -1,0 +1,34 @@
+{
+  "BIRD_train_syntax_only": {
+    "join_keyword": 7212,
+    "strict_shape": 668,
+    "total": 9428
+  },
+  "Spider_train": {
+    "compatible_databases": 10,
+    "compatible_distinct_facts": 12,
+    "compatible_schemas": 12,
+    "declared_single_fk": 163,
+    "join_keyword": 2771,
+    "one_anchor_plus_five": 23,
+    "one_exact_link_and_answer": 64,
+    "short_ascii_clean": 57,
+    "strict_shape": 172,
+    "total": 7000
+  },
+  "constructed": {
+    "database_panel_counts": {
+      "1": 38,
+      "2": 5
+    },
+    "max_answer_characters": 27,
+    "n_anchors": 8,
+    "n_clusters": 42,
+    "n_databases": 43,
+    "n_integer_strings": 22,
+    "n_numeric_strings": 29,
+    "n_panels": 48,
+    "n_unique_checked_chains": 288,
+    "panels_sha256": "a52ad409b5d84244ee8076078842c34cd2609066fe23fb3c093928f97e578201"
+  }
+}

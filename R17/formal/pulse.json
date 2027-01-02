@@ -1,0 +1,10 @@
+{
+  "code": "0363bb54f7a4a7cf3320f5168ad6dc651af1b109a9acfdb046a52cdc0a171809",
+  "lock": {
+    "Q": "d34a212b24405c078ca10e23b147ac8d2b98e1b8d8f438430fab030110cd2337",
+    "E": "d34a212b24405c078ca10e23b147ac8d2b98e1b8d8f438430fab030110cd2337",
+    "L": "762046438d09f0a70b5a5f7e82dfe8408c8cb3cb1a58261a8879811da3be22d6"
+  },
+  "at": 1798860978.693862,
+  "design": "Exploratory after the registered Q and E summaries. No formal decision change. Use the same 48 deep parents and same CAL sets in all 3 backbones. Final prompt position only. Compare all K of 11 vs 00, focal K of 11 vs 01 and focal scores at the selected heads 11 vs 01. Pair induction with reversal in the same cell, also with both sources native correct, target-control and shifted question. No scanning, no extension or outcome filtering."
+}

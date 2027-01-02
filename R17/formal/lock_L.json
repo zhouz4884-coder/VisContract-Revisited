@@ -1,0 +1,694 @@
+{
+  "version": "R17.1",
+  "at": 1798840490.760112,
+  "seed": 170113,
+  "models": {
+    "L": {
+      "model": "L",
+      "layer": 22,
+      "heads": [
+        13,
+        15,
+        12,
+        14,
+        28,
+        29,
+        30,
+        1
+      ],
+      "controls": [
+        24,
+        9,
+        31,
+        25,
+        27,
+        18,
+        19,
+        11
+      ],
+      "n": 216,
+      "r": 71,
+      "w": 55,
+      "sigma": 0.022081925958725594,
+      "refs": {
+        "runtime/cal_L.json": "f6aad61e6dcc36003a9aade0722f2c390ff0850265410cab14548f206b8f5fc4",
+        "runtime/power_L.json": "47fd1901a7fca506dd015c5a76a907b255d9c40e81c44bffb286045f2f327d38",
+        "runtime/tokens_L_b.json": "7fc3f1836b0180907f99b80ca47408dede9ceede998c489fc010c06470f21adb"
+      },
+      "env": {
+        "tag": "L",
+        "model": "LlamaForCausalLM",
+        "tr": "4.57.6",
+        "torch": "2.9.1+cu128",
+        "source": "31bf660a663259134324bc65da4e155951dc89c5ca46471d2325a9938e859e26",
+        "load": 163.217383146286,
+        "alloc": 16060523008,
+        "gpu": "NVIDIA GeForce RTX 3090",
+        "eos": [
+          128001,
+          128008,
+          128009
+        ],
+        "rope": "{'factor': 8.0, 'low_freq_factor': 1.0, 'high_freq_factor': 4.0, 'original_max_position_embeddings': 8192, 'rope_type': 'llama3'}",
+        "cap": null,
+        "slots": [
+          {
+            "i": 0,
+            "owner": 0,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 1,
+            "owner": 1,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 2,
+            "owner": 2,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 3,
+            "owner": 3,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 4,
+            "owner": 4,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 5,
+            "owner": 5,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 6,
+            "owner": 6,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 7,
+            "owner": 7,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 8,
+            "owner": 8,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 9,
+            "owner": 9,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 10,
+            "owner": 10,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 11,
+            "owner": 11,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 12,
+            "owner": 12,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 13,
+            "owner": 13,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 14,
+            "owner": 14,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 15,
+            "owner": 15,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 16,
+            "owner": 16,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 17,
+            "owner": 17,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 18,
+            "owner": 18,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 19,
+            "owner": 19,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 20,
+            "owner": 20,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 21,
+            "owner": 21,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 22,
+            "owner": 22,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 23,
+            "owner": 23,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 24,
+            "owner": 24,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 25,
+            "owner": 25,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 26,
+            "owner": 26,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 27,
+            "owner": 27,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 28,
+            "owner": 28,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 29,
+            "owner": 29,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 30,
+            "owner": 30,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          },
+          {
+            "i": 31,
+            "owner": 31,
+            "type": "full_attention",
+            "scale": 0.08838834764831845,
+            "window": null,
+            "dim": 128,
+            "groups": 4,
+            "qnorm": false,
+            "knorm": false
+          }
+        ]
+      },
+      "dimensions": {
+        "letter": [
+          148,
+          148,
+          96
+        ],
+        "number": [
+          160,
+          160,
+          24
+        ],
+        "xfer": [
+          158,
+          158,
+          24
+        ],
+        "offset": [
+          154,
+          154,
+          24
+        ],
+        "offset_same": [
+          154,
+          154,
+          24
+        ],
+        "boxquery": [
+          145,
+          145,
+          24
+        ],
+        "natural": [
+          206,
+          304,
+          48
+        ],
+        "deep": [
+          148,
+          148,
+          48
+        ]
+      }
+    }
+  },
+  "external": "Llama-3.1-8B-Instruct: all nonvisual panels, same selection rule, no efficacy-based selection",
+  "files": {
+    "src/case17.py": "09e32460a66485a4a081e3c9b30f215329e6e62a3c9397f102ff23d100cbf20a",
+    "src/check17.py": "48d3793ff9d2e14874d2dd5c924d4e10e764307cf832c566e05340a870708d99",
+    "src/env.sh": "4ebce88b0aa2961ca77dc1838b7b1ae7d1bce36744329411e4942859ac6cbe41",
+    "src/forward17.py": "8d9f94ac84be0eb03cd177381fac856af2a8b8314e30bed36b9707d920da3512",
+    "src/geo17.py": "354e296453d069e3fd44efb5c8ab5f640f43ff63d36d7a5284633e8c46d7f965",
+    "src/heads17.py": "8a178c64cf73ef77efb9d2de394f494a35f7f6e98343f3a1ffe66686fec3738f",
+    "src/jobs17.py": "fbe05f501b9cb28c8e016ee7e82d0b82c5ccaeaa793e97b5e761c813e041efe0",
+    "src/llama16.py": "e056864cbedec5fe7de4b468625ac9fdd177ee31f4648ecc5127254f3f3e30e0",
+    "src/loader17.py": "a2ce288404f42df8b697e290d2a5578de163df9e9eba18cbd78bb58437630000",
+    "src/loader_L.py": "51e62d9f15e21b7222f403b2bbb674b181ce6893eaac1998830f353afc1af46b",
+    "src/lock17.py": "e70d054dc780ea6cbc71210702df53835b155b6bcf8e56dfe6024743b8dc0a2d",
+    "src/pilot17.py": "a153c90aef7a3fcf7bb4f1790414d986204f9a5757e9dd8e7a844a7b1e361f90",
+    "src/queue17.py": "da5c905fcfeeccb965e858bcb38fd8728417835ee33ba8f476921d34281c6831",
+    "src/read17.py": "693c64900ac6845ba88fdf59497f92ab20d6f9f266f3dcde4cf6e4e0b08c1408",
+    "src/readops.py": "850e9f5ed08049e52280c13edb4e4d8a2b55e50bcf82b9d892c9721f9458b0a6",
+    "src/render16.py": "461d5b9e58986cd31a452a4a75ee2d1852b8ba14411a7498038388344f51120e",
+    "src/stats17.py": "80c3385b5964d74101eb3d5c8beca6b8198f4e5de2716150d9049fb0e7e142a7",
+    "src/support17.py": "8223a1192cfd69ca48b97d914fad6f1530909efe71c668011069c6a1f0414220",
+    "src/tables17.py": "e81062d8ffd8fcd453ba763a10972203cefa8105ba278df1205d3aa42c8a2150",
+    "src/test17.py": "1598efa4c48f1543bf25afef2595b924c95c135560f2ca8fbabef1e8e3b7b7a4",
+    "src/worker17.py": "c3a6776df59e9ccb006ea993a35caa9ee1d899aa426134ac2464327a781a3538",
+    "protocol/backbone.json": "55b9dac860bdd1658f3d5335af7622454033f001711986304a6945b574c8d8bf",
+    "protocol/rules.json": "5dd495c03e395db6d584172f693d4672888301d9b48c3dc32560139850b70a24"
+  },
+  "panels": {
+    "letter": {
+      "arms": [
+        "00",
+        "Wnative",
+        "self",
+        "10",
+        "01",
+        "11",
+        "V",
+        "Vone",
+        "control",
+        "norm",
+        "fix0",
+        "fix1",
+        "fix2",
+        "fixctrl",
+        "full",
+        "full_repair",
+        "full_ctrl",
+        "isolated",
+        "segment",
+        "erase",
+        "directback"
+      ],
+      "n": 96,
+      "prediction": "f352f184d26504a2d15c7f555d33f8471dec9f992bb098b42b9bb77f96aacbf8",
+      "truth": "7b6174b1ef03015e73cf36e53ca27beb2ac2e41e2f18994ef6aeb235ea1c7313"
+    },
+    "deep": {
+      "arms": [
+        "00",
+        "Wnative",
+        "10",
+        "01",
+        "11",
+        "self",
+        "induce",
+        "induce_fixed",
+        "induce_wrong",
+        "induce_ctrl",
+        "block",
+        "block_fixed",
+        "block_wrong",
+        "block_ctrl",
+        "onlyperson",
+        "onlylink",
+        "fixed0",
+        "fixed1",
+        "anchor0"
+      ],
+      "n": 48,
+      "prediction": "afa9416571d5f3ab3745c82b9e4c618d637deb3a7c163e3d20330d88f90f9a07",
+      "truth": "3273e76ef1f8dd60d9707d4354b1361b2f28e9f5895cd776b022725cf0d5e8f8"
+    },
+    "number": {
+      "arms": [
+        "00",
+        "Wnative",
+        "10",
+        "01",
+        "11",
+        "V",
+        "Vone",
+        "full",
+        "isolated",
+        "fix0",
+        "fix1",
+        "fix2",
+        "fixctrl"
+      ],
+      "n": 24,
+      "prediction": "74e1f3f39bfdbf24bd7aeeabfeb446f19684d886a806af54ccecb42c7e5d9d21",
+      "truth": "aa8d0f994338b6d2275f85248bd2bc6cc53e0971903bf6738fffd57c1bf60d66"
+    },
+    "xfer": {
+      "arms": [
+        "00",
+        "Wnative",
+        "10",
+        "01",
+        "11",
+        "V",
+        "Vone",
+        "full",
+        "isolated",
+        "fix0",
+        "fix1",
+        "fix2",
+        "fixctrl"
+      ],
+      "n": 24,
+      "prediction": "2023b84763cd0177b483825b8fc4ef28f00f76ee6e0b64a2f568bd5b561d24a3",
+      "truth": "545e24cd16f321eba13aec532cf21ccd593d1edee595eb6182509c56d02f0391"
+    },
+    "offset": {
+      "arms": [
+        "00",
+        "Wnative",
+        "10",
+        "01",
+        "11",
+        "V",
+        "full"
+      ],
+      "n": 24,
+      "prediction": "34106ce569c07123e4ce132d58d07e1c03d0aefa2dd636219377c431963e36ab",
+      "truth": "60173ba0c5e0cb21a6211bdf406b02dca768d9d3b1a8b8e3784095fffa3807f4"
+    },
+    "offset_same": {
+      "arms": [
+        "00",
+        "Wnative",
+        "10",
+        "01",
+        "11",
+        "V",
+        "full"
+      ],
+      "n": 24,
+      "prediction": "f8e98f36c6830aaa012b81b49b75a4bb137f32bb2a50ebd7ca582e3a85ec4948",
+      "truth": "aa8d0f994338b6d2275f85248bd2bc6cc53e0971903bf6738fffd57c1bf60d66"
+    },
+    "boxquery": {
+      "arms": [
+        "00",
+        "Wnative",
+        "10",
+        "01",
+        "11",
+        "V",
+        "full"
+      ],
+      "n": 24,
+      "prediction": "b73204d749d4c83a03fa4317cfd7403378aa29d7b239f84a40dc11eb009e075c",
+      "truth": "aa8d0f994338b6d2275f85248bd2bc6cc53e0971903bf6738fffd57c1bf60d66"
+    },
+    "image": {
+      "arms": [
+        "00",
+        "Wnative",
+        "10",
+        "01",
+        "11",
+        "V",
+        "Vone",
+        "full",
+        "isolated",
+        "fix0",
+        "fix1",
+        "fix2",
+        "fixctrl"
+      ],
+      "n": 24,
+      "prediction": "ccc6ef498af376c553ef13d762f15e99ec79f283d8e7c563a3862a507db11d5f",
+      "truth": "aa8d0f994338b6d2275f85248bd2bc6cc53e0971903bf6738fffd57c1bf60d66"
+    },
+    "blank": {
+      "arms": [
+        "00",
+        "Wnative",
+        "10",
+        "01",
+        "11",
+        "V",
+        "full"
+      ],
+      "n": 24,
+      "prediction": "23bfffbfb026a9ebc0a8a77870df6c78988d54203077f24c431ba006bf91bf5f",
+      "truth": "aa8d0f994338b6d2275f85248bd2bc6cc53e0971903bf6738fffd57c1bf60d66"
+    },
+    "natural": {
+      "arms": [
+        "00",
+        "Wnative",
+        "self",
+        "exact",
+        "monolithic",
+        "segment",
+        "isolated",
+        "full",
+        "full_repair",
+        "full_ctrl",
+        "11"
+      ],
+      "n": 48,
+      "prediction": "2a1507c4fa5aa45fe39e4335083cdd20c491715678a02b9d0992392b4b423eef",
+      "truth": "c07f846d7391ac66c28a2bf2d258fdc4791dcb45283daf8cfcb0115c6ac2d49f"
+    }
+  },
+  "material": {
+    "cal_facts.jsonl": "a89cdadc156278fa31ae3c4d64981f4f0a16d2c44e5ca05b7523067f65867741",
+    "cal_prediction.jsonl": "7e24287273181ed06f880ae8672be583b08e1956f56f524f69e844cf13585b69",
+    "cal_truth.jsonl": "5483fe7a9a42d5c5bf0f401f7808366f24f0a1dc0b985b91c25fb1077d60d796",
+    "dev_facts.jsonl": "dd372bf6eb1e35905f2b72092548093157cbf7b8c63b0dc8bb190a53448fa1df",
+    "dev_prediction.jsonl": "543207feda910752e957adc454ef986a92d021e4d9b1b6d9c95ba51e460654d5",
+    "dev_truth.jsonl": "7b6174b1ef03015e73cf36e53ca27beb2ac2e41e2f18994ef6aeb235ea1c7313",
+    "xfer_facts.jsonl": "0bc17522a270ae3fc3ad54ef1d9089e2adfb2792e05eab4939986cc324b15f18",
+    "xfer_prediction.jsonl": "82eb992cc9e326e5e15c4e4254afa5a829063e6f4f03bd9255c2e733cb1c119d",
+    "xfer_truth.jsonl": "545e24cd16f321eba13aec532cf21ccd593d1edee595eb6182509c56d02f0391"
+  },
+  "real_digest": "a52ad409b5d84244ee8076078842c34cd2609066fe23fb3c093928f97e578201",
+  "rules": {
+    "objective": "Before seeing replies predict which queried entity will receive a fixed displaced value when the front records are reordered but all facts remain fixed.",
+    "logic": "A=(tr(H M H))/(n-1); six read and six write orders per fact; no outcome-conditioned sample exclusion. n=3. Role labels randomly assigned. Fixed field score and complete generation are separate outcomes.",
+    "primary": "Only Q/letter (Qwen2.5-VL-7B text) arm 11 average complete-answer A over three wrong values. Paired 50000 draws seed 170113 over parent facts; two-sided 95% lower limit > 0 with nonzero variation for support. Similar-sized effect means 8 pp reference, separate from sign test.",
+    "sizing": "Fixed 96 eligible parents before formal answers, two balanced 48-block batches generated with seeds 170114 and 170116. Calibration parent SD ~0.269, design for ~8 pp at 80% power, 2.80*0.269/sqrt(96).",
+    "confirm": "Require at least one independent text backbone in same direction with positive interval. Report each separately. No head selection from outcomes. Donor identity, signs and constraints frozen by generator.",
+    "secondary": "Report single-K arm 10 and 11 minus 01 focused A, V, controls and synchronized repair. Test selective restoration on unfiltered parents. Inspect nonidentity J, logit contrast, all directions and joint events together. No new primary tests. All secondary intervals descriptive. No equivalence by non-significance.",
+    "diagnostics": "Choose one layer by highest mean of top quartile heads ordered by mean CAL mass times signed focal alignment of native Q with independently crossed K. Head count floor(H/4); match controls greedily by mass. Last answer-prompt position. rho on each reader-head, no averaging before rank. Last-place read prompt recomputed in all arms.",
+    "panels": "Synthetic complete greedy up to 8 new tokens incl stop, exact stripped single character. Natural Spider training only, max 24, stripped NFKC casefold. All arms fully paired. Independent database clusters equal weighted. Repeats every eighth parent per panel all arms from identical cache paths, no deletion. Preserve failed attempts.",
+    "controls": "Nonfocal K, equal per-layer K norm among other reader contexts, V, non-target repair, anchored and isolated backgrounds, donor person or label only, direct box query, token-slot conflict, random second table, unseen entities, symbols and seven-row XFER on all text models. Visual first table and text second on Q/E. Use the same six-position factorial for a 48-parent derived database task; literal original questions are a small secondary sanity check.",
+    "decision": "Full pathway only if targeted effects survive scope controls, selective recovery, internal sufficiency, blocking and non-prefix whole-cache loss on new-source materials. Evidence of misbinding without local head attribution is functional. Matching or logit-only effects do not establish decision causality. Negative results are retained. No blind or reserve access."
+  },
+  "parent": "d34a212b24405c078ca10e23b147ac8d2b98e1b8d8f438430fab030110cd2337"
+}
